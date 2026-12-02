@@ -1,0 +1,262 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "packages/core/**"
+      - "packages/web/**"
+      - "scripts/serve-app.ts"
+      - "scripts/serve-app.test.ts"
+      - "package.json"
+      - "bun.lock"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  deployments: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    name: Build and upload release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Build static site
+        run: bun run --cwd packages/web build
+
+      - name: Verify the static output and server tests
+        run: |
+          test -s packages/web/build/index.html
+          bun test scripts/serve-app.test.ts
+
+      - name: Package release
+        run: |
+          mkdir -p dist
+          zip -rq dist/build.zip . \
+            -x './.git/*' './.github/*' './ops/*' \
+               './node_modules/*' '*/node_modules/*' \
+               './dist/*' '*/.svelte-kit/*' \
+               './.env*' '*/.env*'
+          unzip -tq dist/build.zip
+
+      - name: Upload release to object storage
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.STORAGE_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.STORAGE_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: ${{ secrets.STORAGE_REGION }}
+          STORAGE_ENDPOINT: ${{ secrets.STORAGE_ENDPOINT }}
+          STORAGE_BUCKET: ${{ secrets.STORAGE_BUCKET }}
+          STORAGE_OBJECT_PREFIX: ${{ secrets.STORAGE_OBJECT_PREFIX }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          for name in STORAGE_ACCESS_KEY_ID STORAGE_SECRET_ACCESS_KEY \
+            STORAGE_REGION STORAGE_ENDPOINT STORAGE_BUCKET STORAGE_OBJECT_PREFIX; do
+            if [[ -z "${!name}" ]]; then
+              echo "::error::${name} is required"
+              exit 1
+            fi
+          done
+          if [[ "$STORAGE_ENDPOINT" != https://* ]]; then
+            echo "::error::STORAGE_ENDPOINT must use HTTPS"
+            exit 1
+          fi
+          prefix="${STORAGE_OBJECT_PREFIX%/}"
+          if [[ -z "$prefix" || "$prefix" == /* ]]; then
+            echo "::error::STORAGE_OBJECT_PREFIX must be a non-empty relative path"
+            exit 1
+          fi
+          aws s3 cp --only-show-errors dist/build.zip \
+            "s3://${STORAGE_BUCKET}/${prefix}/${RUN_ID}/build.zip" \
+            --endpoint-url "${STORAGE_ENDPOINT}"
+
+  deploy:
+    name: Deploy release
+    runs-on: ubuntu-latest
+    needs: build
+    timeout-minutes: 20
+    steps:
+      - name: Validate deployment configuration
+        env:
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
+          DEPLOYMENT_API_TOKEN: ${{ secrets.DEPLOYMENT_API_TOKEN }}
+          DEPLOYMENT_SOURCE: ${{ secrets.DEPLOYMENT_SOURCE }}
+          DEPLOYMENT_ENVIRONMENT: ${{ secrets.DEPLOYMENT_ENVIRONMENT }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from urllib.parse import urlparse
+
+          for name in (
+              "WEBHOOK_SECRET",
+              "DEPLOYMENT_API_TOKEN",
+              "DEPLOYMENT_SOURCE",
+              "DEPLOYMENT_ENVIRONMENT",
+          ):
+              if not os.environ[name]:
+                  raise SystemExit(f"{name} is required")
+          url = urlparse(os.environ["WEBHOOK_URL"])
+          if url.scheme != "https" or not url.hostname or not url.path.startswith("/hooks/"):
+              raise SystemExit("WEBHOOK_URL must be an HTTPS /hooks/ endpoint")
+          PY
+
+      - name: Create GitHub deployment record
+        id: deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOY_SHA: ${{ github.sha }}
+          DEPLOYMENT_ENVIRONMENT: ${{ secrets.DEPLOYMENT_ENVIRONMENT }}
+        run: |
+          set -euo pipefail
+          response=$(curl -fsS --proto '=https' -X POST \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            -H "Content-Type: application/json" \
+            -d "$(jq -cn --arg ref "$DEPLOY_SHA" --arg env "$DEPLOYMENT_ENVIRONMENT" '{ref:$ref,environment:$env,auto_merge:false,required_contexts:[]}')" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/deployments")
+          deployment_id=$(jq -r '.id // empty' <<< "$response")
+          if [ -z "$deployment_id" ]; then
+            echo "::error::GitHub did not return a deployment ID"
+            exit 1
+          fi
+          echo "id=${deployment_id}" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger deployment endpoint
+        id: webhook
+        continue-on-error: true
+        env:
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
+          RUN_ID: ${{ github.run_id }}
+          DEPLOYMENT_SOURCE: ${{ secrets.DEPLOYMENT_SOURCE }}
+          STORAGE_OBJECT_PREFIX: ${{ secrets.STORAGE_OBJECT_PREFIX }}
+        run: |
+          set -euo pipefail
+          prefix="${STORAGE_OBJECT_PREFIX%/}"
+          if [[ -z "$prefix" || "$prefix" == /* ]]; then
+            echo "::error::STORAGE_OBJECT_PREFIX must be a non-empty relative path"
+            exit 1
+          fi
+          payload=$(jq -cn --arg id "$RUN_ID" \
+            --arg source "$DEPLOYMENT_SOURCE" \
+            --arg prefix "$prefix" \
+            '{run_id:$id,source:$source,object_key:($prefix + "/" + $id + "/build.zip")}')
+          code=$(curl --silent --show-error --proto '=https' --max-time 30 \
+            -X POST \
+            -H "Content-Type: application/json" \
+            -H "X-Webhook-Token: ${WEBHOOK_SECRET}" \
+            --data "$payload" \
+            -o webhook-response.txt -w '%{http_code}' \
+            "$WEBHOOK_URL")
+          case "$code" in
+            2*) echo "Webhook accepted the release." ;;
+            *) echo "::error::Webhook returned HTTP ${code}"; exit 1 ;;
+          esac
+          if grep -Fq "Hook rules were not satisfied" webhook-response.txt; then
+            echo "::error::Webhook rejected the configured token"
+            exit 1
+          fi
+
+      - name: Wait for deployment result
+        id: verdict
+        if: always()
+        env:
+          WEBHOOK_OUTCOME: ${{ steps.webhook.outcome }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          DEPLOYMENT_API_TOKEN: ${{ secrets.DEPLOYMENT_API_TOKEN }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          if [ "$WEBHOOK_OUTCOME" != "success" ]; then
+            echo "state=error" >> "$GITHUB_OUTPUT"
+            echo "description=Webhook request failed" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          api="${WEBHOOK_URL%/hooks/*}/deployments/${RUN_ID}"
+          deadline=$(( SECONDS + 900 ))
+          while :; do
+            body=$(curl -fsS --proto '=https' --max-time 15 \
+              -H "X-Deployment-Token: ${DEPLOYMENT_API_TOKEN}" \
+              "$api" 2>/dev/null || true)
+            status=$(jq -r '.status // empty' <<< "$body" 2>/dev/null || true)
+            warning=$(jq -r '.warning // empty' <<< "$body" 2>/dev/null || true)
+            case "$status" in
+              succeeded)
+                if [ -n "$warning" ]; then
+                  echo "state=error" >> "$GITHUB_OUTPUT"
+                  echo "::error::Deployment may be live, but the service recorded a warning; verify live traffic before retrying."
+                  echo "description=Deployment may be live; verify the warning before retrying" >> "$GITHUB_OUTPUT"
+                else
+                  echo "state=success" >> "$GITHUB_OUTPUT"
+                  echo "description=Deployment published" >> "$GITHUB_OUTPUT"
+                fi
+                exit 0
+                ;;
+              failed)
+                echo "state=error" >> "$GITHUB_OUTPUT"
+                echo "::error::Server reported a deployment failure; verify live traffic before retrying."
+                echo "description=Deployment failed; verify live traffic before retrying" >> "$GITHUB_OUTPUT"
+                exit 0
+                ;;
+              rolled_back)
+                echo "state=error" >> "$GITHUB_OUTPUT"
+                echo "::error::The deployment was rolled back."
+                echo "description=Deployment rolled back" >> "$GITHUB_OUTPUT"
+                exit 0
+                ;;
+            esac
+            if [ "$SECONDS" -ge "$deadline" ]; then
+              echo "state=error" >> "$GITHUB_OUTPUT"
+              echo "description=Server did not report a deployment result in time" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep 10
+          done
+
+      - name: Record GitHub deployment status
+        if: always() && steps.deployment.outputs.id != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOYMENT_ID: ${{ steps.deployment.outputs.id }}
+          DEPLOYMENT_STATE: ${{ steps.verdict.outputs.state }}
+          DESCRIPTION: ${{ steps.verdict.outputs.description }}
+        run: |
+          set -euo pipefail
+          state="${DEPLOYMENT_STATE:-error}"
+          description="${DESCRIPTION:-Deployment did not complete}"
+          payload=$(jq -cn --arg state "$state" --arg description "$description" \
+            --arg log_url "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" \
+            '{state:$state,description:$description,log_url:$log_url}')
+          curl -fsS --proto '=https' -X POST \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            -H "Content-Type: application/json" \
+            --data "$payload" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/deployments/${DEPLOYMENT_ID}/statuses"
+
+      - name: Fail if deployment did not succeed
+        if: always() && steps.verdict.outputs.state != 'success'
+        run: exit 1
