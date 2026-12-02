@@ -4,7 +4,7 @@
 
 Generated from each network’s canonical records and fares matrix after data sync. Do not edit by hand — re-run `bun run data:sync` (or `scripts/write-quality-report.ts`).
 
-_Updated 2026-10-24T10:27:23.741Z_
+_Updated 2026-12-02T18:12:20.040Z_
 
 ## 北京地铁 / Beijing Subway (`cn-beijing`)
 
@@ -13,8 +13,8 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Topology | ✅ Complete | official | 100% | official=1 |
 | Coordinates | ✅ Complete | official | 100% | official=411, derived=15 |
 | Names | ✅ Complete | official | 100% | official=426 |
-| Segment times | ✅ Complete | official | 100% | official=487, derived=27, default=1 |
-| Segment distances | ✅ Complete | official | 100% | official=515 |
+| Segment times | ✅ Complete | official | 100% | official=487, derived=28 |
+| Segment distances | 🟠 Derived | derived | 100% | official=73, derived=442 |
 | Transfer times | ✅ Complete | official | 100% | official=256 |
 | Timetables | ✅ Complete | official | 100% | official=1004 |
 | Schematic | ✅ Complete | official | 100% | official=543 |
@@ -39,13 +39,13 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Layer | Status | Precision | Coverage | Counts |
 | --- | --- | --- | --- | --- |
 | Topology | ✅ Complete | official | 100% | official=1 |
-| Coordinates | ✅ Complete | official | 100% | official=143 |
-| Names | ✅ Complete | official | 100% | official=143 |
-| Segment times | ✅ Complete | official | 100% | official=153, derived=1 |
-| Segment distances | ✅ Complete | official | 100% | official=153, derived=1 |
-| Transfer times | ✅ Complete | official | 100% | official=42 |
-| Timetables | ✅ Complete | official | 100% | official=334 |
-| Schematic | ✅ Complete | official | 100% | official=161 |
+| Coordinates | 🟡 Partial | official | 99% | official=149, derived=1, default=1 |
+| Names | ✅ Complete | official | 100% | official=151 |
+| Segment times | 🟡 Partial | official | 99% | official=159, derived=2, default=2 |
+| Segment distances | 🟡 Partial | official | 99% | official=159, derived=2, default=2 |
+| Transfer times | ✅ Complete | official | 100% | official=44 |
+| Timetables | ✅ Complete | official | 100% | official=352 |
+| Schematic | 🟡 Partial | official | 99% | official=168, default=2 |
 | Fares | 🟡 Partial | official | 96% | official=19460, default=846 |
 
 ## 成都轨道交通 / Chengdu Rail Transit (`cn-chengdu`)
@@ -53,14 +53,14 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Layer | Status | Precision | Coverage | Counts |
 | --- | --- | --- | --- | --- |
 | Topology | ✅ Complete | official | 100% | official=1 |
-| Coordinates | ✅ Complete | official | 100% | official=355, derived=34 |
-| Names | ✅ Complete | official | 100% | official=389 |
-| Segment times | ✅ Complete | official | 100% | official=457, derived=7 |
-| Segment distances | ✅ Complete | official | 100% | official=464 |
+| Coordinates | ✅ Complete | official | 100% | official=361, derived=35 |
+| Names | ✅ Complete | official | 100% | official=396 |
+| Segment times | ✅ Complete | official | 100% | official=459, derived=12 |
+| Segment distances | ✅ Complete | official | 100% | official=471 |
 | Transfer times | 🟡 Partial | official | 98% | official=196, default=4 |
-| Timetables | ✅ Complete | official | 100% | official=1018 |
-| Schematic | 🟡 Partial | official | 91% | official=437, default=44 |
-| Fares | ✅ Complete | official | 100% | official=150932 |
+| Timetables | ✅ Complete | official | 100% | official=1032 |
+| Schematic | 🟡 Partial | official | 90% | official=441, default=47 |
+| Fares | 🟡 Partial | official | 99% | official=155630, default=790 |
 
 ## 重庆轨道交通 / Chongqing Rail Transit (`cn-chongqing`)
 
@@ -69,7 +69,7 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Topology | ✅ Complete | official | 100% | official=1 |
 | Coordinates | ✅ Complete | official | 100% | official=270, derived=1 |
 | Names | ✅ Complete | official | 100% | official=271 |
-| Segment times | ✅ Complete | official | 100% | official=307, derived=5 |
+| Segment times | ✅ Complete | official | 100% | official=308, derived=4 |
 | Segment distances | 🟠 Derived | derived | 100% | official=1, derived=310, default=1 |
 | Transfer times | ✅ Complete | official | 100% | official=122 |
 | Timetables | ✅ Complete | official | 100% | official=626 |
@@ -86,7 +86,7 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Segment times | ✅ Complete | official | 100% | official=101 |
 | Segment distances | ✅ Complete | official | 100% | official=101 |
 | Transfer times | ✅ Complete | official | 100% | official=14 |
-| Timetables | ✅ Complete | official | 100% | official=201 |
+| Timetables | ✅ Complete | official | 100% | official=202 |
 | Schematic | ✅ Complete | official | 100% | official=107 |
 | Fares | ✅ Complete | official | 100% | official=9900 |
 
@@ -95,13 +95,13 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Layer | Status | Precision | Coverage | Counts |
 | --- | --- | --- | --- | --- |
 | Topology | ✅ Complete | official | 100% | official=1 |
-| Coordinates | ✅ Complete | official | 100% | official=101 |
-| Names | ✅ Complete | official | 100% | official=101 |
-| Segment times | ✅ Complete | official | 100% | official=110 |
-| Segment distances | 🟠 Derived | derived | 100% | derived=110 |
-| Transfer times | ✅ Complete | official | 100% | official=32 |
-| Timetables | ✅ Complete | official | 100% | official=232 |
-| Schematic | ✅ Complete | official | 100% | official=116 |
+| Coordinates | ✅ Complete | official | 100% | official=105 |
+| Names | ✅ Complete | official | 100% | official=105 |
+| Segment times | ✅ Complete | official | 100% | official=112, derived=3 |
+| Segment distances | 🟠 Derived | derived | 100% | derived=115 |
+| Transfer times | ✅ Complete | official | 100% | official=34 |
+| Timetables | ✅ Complete | official | 100% | official=242 |
+| Schematic | ✅ Complete | official | 100% | official=121 |
 | Fares | ✅ Complete | official | 100% | official=10100 |
 
 ## 广州地铁 / Guangzhou Metro (`cn-guangzhou`)
@@ -116,7 +116,7 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Transfer times | 🟡 Partial | derived | 45% | official=41, derived=105, default=178 |
 | Timetables | ✅ Complete | official | 100% | official=1277 |
 | Schematic | ❌ Unavailable | default | 0% | default=599 |
-| Fares | 🟡 Partial | official | 94% | official=236520, default=15986 |
+| Fares | 🟡 Partial | official | 99% | official=250212, default=2294 |
 
 ## 贵阳轨道交通 / Guiyang Rail Transit (`cn-guiyang`)
 
@@ -139,8 +139,8 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Topology | ✅ Complete | official | 100% | official=1 |
 | Coordinates | ✅ Complete | official | 100% | official=260, derived=1 |
 | Names | ✅ Complete | official | 100% | official=261 |
-| Segment times | ✅ Complete | official | 100% | official=294, derived=4, default=1 |
-| Segment distances | 🟠 Derived | derived | 100% | official=1, derived=297, default=1 |
+| Segment times | ✅ Complete | official | 100% | official=293, derived=6 |
+| Segment distances | 🟠 Derived | derived | 100% | derived=299 |
 | Transfer times | ✅ Complete | official | 100% | official=104 |
 | Timetables | ✅ Complete | official | 100% | official=749 |
 | Schematic | ✅ Complete | official | 100% | official=308, default=1 |
@@ -188,7 +188,7 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Schematic | ✅ Complete | official | 100% | official=44 |
 | Fares | ✅ Complete | official | 100% | official=1806 |
 
-## 港鐵 / Mass Transit Railway (`cn-hongkong`)
+## 港鐵 / Mass Transit Railway (Hong Kong) (`cn-hongkong`)
 
 | Layer | Status | Precision | Coverage | Counts |
 | --- | --- | --- | --- | --- |
@@ -198,7 +198,7 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Segment times | 🟠 Derived | derived | 100% | derived=110 |
 | Segment distances | 🟠 Derived | derived | 100% | derived=110 |
 | Transfer times | ❌ Unavailable | default | 0% | default=52 |
-| Timetables | ✅ Complete | official | 100% | official=311 |
+| Timetables | ✅ Complete | official | 100% | official=319 |
 | Schematic | ❌ Unavailable | default | 0% | default=120 |
 | Fares | 🟡 Partial | official | 96% | official=8944, default=368 |
 
@@ -224,9 +224,9 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Coordinates | ✅ Complete | official | 100% | official=103 |
 | Names | ✅ Complete | official | 100% | official=103 |
 | Segment times | ✅ Complete | official | 100% | official=109 |
-| Segment distances | ✅ Complete | official | 100% | official=109 |
+| Segment distances | ✅ Complete | official | 100% | official=108, derived=1 |
 | Transfer times | ✅ Complete | official | 100% | official=26 |
-| Timetables | ✅ Complete | official | 100% | official=218 |
+| Timetables | ✅ Complete | official | 100% | official=214 |
 | Schematic | ✅ Complete | official | 100% | official=115 |
 | Fares | ✅ Complete | official | 100% | official=10506 |
 
@@ -298,7 +298,7 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Transfer times | ✅ Complete | official | 100% | official=22 |
 | Timetables | ✅ Complete | official | 100% | official=202 |
 | Schematic | 🟡 Partial | official | 99% | official=106, default=1 |
-| Fares | ✅ Complete | official | 100% | official=9106, default=14 |
+| Fares | ✅ Complete | official | 100% | official=9118, default=2 |
 
 ## 宁波轨道交通 / Ningbo Rail Transit (`cn-ningbo`)
 
@@ -340,7 +340,7 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Transfer times | ✅ Complete | official | 100% | official=276 |
 | Timetables | ✅ Complete | official | 100% | official=1238 |
 | Schematic | ❌ Unavailable | default | 0% | default=530 |
-| Fares | 🟡 Partial | official | 99% | official=171212, default=2260 |
+| Fares | 🟡 Partial | official | 91% | official=157930, default=15542 |
 
 ## 沈阳地铁 / Shenyang Metro (`cn-shenyang`)
 
@@ -349,8 +349,8 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Topology | ✅ Complete | official | 100% | official=1 |
 | Coordinates | ✅ Complete | official | 100% | official=144 |
 | Names | ✅ Complete | official | 100% | official=144 |
-| Segment times | ✅ Complete | official | 100% | official=153 |
-| Segment distances | ✅ Complete | official | 100% | official=153 |
+| Segment times | ✅ Complete | official | 100% | official=152, derived=1 |
+| Segment distances | ✅ Complete | official | 100% | official=152, derived=1 |
 | Transfer times | ✅ Complete | official | 100% | official=30 |
 | Timetables | ✅ Complete | official | 100% | official=323 |
 | Schematic | ✅ Complete | official | 100% | official=159 |
@@ -361,12 +361,12 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Layer | Status | Precision | Coverage | Counts |
 | --- | --- | --- | --- | --- |
 | Topology | ✅ Complete | official | 100% | official=1 |
-| Coordinates | ✅ Complete | official | 100% | official=208, derived=142, default=1 |
+| Coordinates | ✅ Complete | official | 100% | official=351 |
 | Names | ✅ Complete | official | 100% | official=351 |
-| Segment times | 🟠 Derived | derived | 100% | derived=416 |
-| Segment distances | 🟠 Derived | derived | 100% | derived=414, default=2 |
-| Transfer times | ❌ Unavailable | default | 0% | default=194 |
-| Timetables | ✅ Complete | official | 100% | official=835 |
+| Segment times | ✅ Complete | official | 100% | official=416 |
+| Segment distances | 🟠 Derived | derived | 100% | derived=416 |
+| Transfer times | 🟡 Partial | official | 99% | official=192, default=2 |
+| Timetables | ✅ Complete | official | 100% | official=834 |
 | Schematic | ✅ Complete | official | 100% | official=433 |
 | Fares | 🟡 Partial | official | 99% | official=122150, default=700 |
 
@@ -389,7 +389,7 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Layer | Status | Precision | Coverage | Counts |
 | --- | --- | --- | --- | --- |
 | Topology | ✅ Complete | official | 100% | official=1 |
-| Coordinates | 🟡 Partial | official | 98% | official=231, derived=4, default=4 |
+| Coordinates | ✅ Complete | official | 100% | official=235, derived=4 |
 | Names | ✅ Complete | official | 100% | official=239 |
 | Segment times | ✅ Complete | official | 100% | official=266, derived=4 |
 | Segment distances | ✅ Complete | official | 100% | official=266, derived=4 |
@@ -444,15 +444,15 @@ _Updated 2026-10-24T10:27:23.741Z_
 
 | Layer | Status | Precision | Coverage | Counts |
 | --- | --- | --- | --- | --- |
-| Topology | ✅ Complete | official | 100% | official=1 |
-| Coordinates | ✅ Complete | official | 100% | official=289 |
-| Names | ✅ Complete | official | 100% | official=289 |
-| Segment times | ✅ Complete | official | 100% | official=322 |
-| Segment distances | 🟠 Derived | derived | 100% | derived=322 |
-| Transfer times | ✅ Complete | official | 100% | official=100 |
-| Timetables | ✅ Complete | official | 100% | official=682 |
-| Schematic | ✅ Complete | official | 100% | official=335 |
-| Fares | ✅ Complete | official | 100% | official=83232 |
+| Topology | ❌ Unavailable | default | 0% | default=1 |
+| Coordinates | ❌ Unavailable | default | 0% | — |
+| Names | ❌ Unavailable | default | 0% | — |
+| Segment times | ❌ Unavailable | default | 0% | — |
+| Segment distances | ❌ Unavailable | default | 0% | — |
+| Transfer times | ❌ Unavailable | default | 0% | — |
+| Timetables | ❌ Unavailable | default | 0% | default=1 |
+| Schematic | ❌ Unavailable | default | 0% | default=1 |
+| Fares | ✅ Complete | official | 100% | official=83220, default=12 |
 
 ## 无锡地铁 / Wuxi Metro (`cn-wuxi`)
 
@@ -475,7 +475,7 @@ _Updated 2026-10-24T10:27:23.741Z_
 | Topology | ✅ Complete | official | 100% | official=1 |
 | Coordinates | ✅ Complete | official | 100% | official=92 |
 | Names | ✅ Complete | official | 100% | official=92 |
-| Segment times | ✅ Complete | official | 100% | official=97 |
+| Segment times | ✅ Complete | official | 100% | official=96, derived=1 |
 | Segment distances | 🟠 Derived | derived | 100% | derived=97 |
 | Transfer times | ✅ Complete | official | 100% | official=20 |
 | Timetables | ✅ Complete | official | 100% | official=194 |

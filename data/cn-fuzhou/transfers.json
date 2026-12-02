@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/transfers.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-fuzhou",
-  "generated_at": "2026-10-11T12:26:33.226Z",
+  "generated_at": "2026-12-01T23:23:22.540Z",
   "source": [
     {
-      "name": "Baidu Direction Lite transit",
-      "url": "https://api.map.baidu.com/directionlite/v1/transit",
-      "version": "1",
-      "retrieved_at": "2026-10-11T12:26:33.226Z",
+      "name": "Baidu Direction v2 transit",
+      "url": "https://api.map.baidu.com/direction/v2/transit",
+      "version": "2",
+      "retrieved_at": "2026-12-01T23:23:22.540Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -16,6 +16,34 @@
     }
   ],
   "records": [
+    {
+      "id": "xfer-cn-fuzhou-binhai-central-business-unit-6-cn-fuzhou-binhai-central-business-unit-滨海快线",
+      "station_id": "cn-fuzhou-binhai-central-business-unit",
+      "from_line_id": "cn-fuzhou-line-6",
+      "to_line_id": "cn-fuzhou-line-eg37cz",
+      "from_stop_id": "cn-fuzhou-binhai-central-business-unit-6",
+      "to_stop_id": "cn-fuzhou-binhai-central-business-unit-滨海快线",
+      "walk_time_seconds": 148,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 177,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-fuzhou-binhai-central-business-unit-滨海快线-cn-fuzhou-binhai-central-business-unit-6",
+      "station_id": "cn-fuzhou-binhai-central-business-unit",
+      "from_line_id": "cn-fuzhou-line-eg37cz",
+      "to_line_id": "cn-fuzhou-line-6",
+      "from_stop_id": "cn-fuzhou-binhai-central-business-unit-滨海快线",
+      "to_stop_id": "cn-fuzhou-binhai-central-business-unit-6",
+      "walk_time_seconds": 148,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 177,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
     {
       "id": "xfer-cn-fuzhou-chengmen-1-cn-fuzhou-chengmen-4",
       "station_id": "cn-fuzhou-chengmen",
@@ -373,9 +401,9 @@
       "to_line_id": "cn-fuzhou-line-1",
       "from_stop_id": "cn-fuzhou-nanmendou-2",
       "to_stop_id": "cn-fuzhou-nanmendou-1",
-      "walk_time_seconds": 199,
+      "walk_time_seconds": 290,
       "source_id": "baidu-transit",
-      "walk_distance_meters": 236,
+      "walk_distance_meters": 348,
       "extras": {
         "walk_source": "baidu-transit"
       }
@@ -429,9 +457,9 @@
       "to_line_id": "cn-fuzhou-line-1",
       "from_stop_id": "cn-fuzhou-sanchajie-滨海快线",
       "to_stop_id": "cn-fuzhou-sanchajie-1",
-      "walk_time_seconds": 205,
+      "walk_time_seconds": 349,
       "source_id": "baidu-transit",
-      "walk_distance_meters": 246,
+      "walk_distance_meters": 412,
       "extras": {
         "walk_source": "baidu-transit"
       }

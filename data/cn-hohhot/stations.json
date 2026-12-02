@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/stations.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-hohhot",
-  "generated_at": "2026-10-22T14:54:59.646Z",
+  "generated_at": "2026-12-01T23:36:03.890Z",
   "source": [],
   "records": [
     {
@@ -51,8 +51,8 @@
         "en": "Affiliated Hospital"
       },
       "location": {
-        "lon": 111.655512,
-        "lat": 40.818873,
+        "lon": 111.655563,
+        "lat": 40.818882,
         "crs": "gcj02"
       },
       "schematic": {
@@ -191,45 +191,6 @@
           "1号线"
         ],
         "amap_name": "白塔西",
-        "location_source": "source",
-        "location_provider": "amap_subway",
-        "names_source": "source"
-      }
-    },
-    {
-      "id": "cn-hohhot-bayan-airport",
-      "name": "坝堰(机场)(国内航站楼)",
-      "names": {
-        "zh": "坝堰(机场)(国内航站楼)",
-        "en": "Bayan Airport"
-      },
-      "location": {
-        "lon": 111.824553,
-        "lat": 40.857728,
-        "crs": "gcj02"
-      },
-      "schematic": {
-        "x": 1757,
-        "y": 602,
-        "crs": "schematic"
-      },
-      "status": "operating",
-      "source_ids": [
-        {
-          "source": "amap-subway-1501",
-          "id": "坝堰(机场)"
-        },
-        {
-          "source": "amap-subway-1501",
-          "id": "BV10875467"
-        }
-      ],
-      "extras": {
-        "pinyin": "BaYan (JiChang)",
-        "lines": [
-          "1号线"
-        ],
-        "amap_name": "坝堰(机场)",
         "location_source": "source",
         "location_provider": "amap_subway",
         "names_source": "source"
@@ -548,8 +509,8 @@
         "en": "Hohhot East Railway Station"
       },
       "location": {
-        "lon": 111.767643,
-        "lat": 40.847519,
+        "lon": 111.767123,
+        "lat": 40.847403,
         "crs": "gcj02"
       },
       "schematic": {
@@ -770,44 +731,6 @@
       }
     },
     {
-      "id": "cn-hohhot-inner-mongolia-museum",
-      "name": "内蒙古博物院",
-      "names": {
-        "zh": "内蒙古博物院",
-        "en": "Inner Mongolia Museum"
-      },
-      "location": {
-        "lon": 111.731866,
-        "lat": 40.836071,
-        "crs": "gcj02"
-      },
-      "schematic": {
-        "x": 1026,
-        "y": 599,
-        "crs": "schematic"
-      },
-      "status": "operating",
-      "source_ids": [
-        {
-          "source": "amap-subway-1501",
-          "id": "内蒙古博物院"
-        },
-        {
-          "source": "amap-subway-1501",
-          "id": "BV11318184"
-        }
-      ],
-      "extras": {
-        "pinyin": "NeiMengGu BoWuYuan",
-        "lines": [
-          "1号线"
-        ],
-        "location_source": "subway",
-        "location_provider": "amap_subway",
-        "names_source": "source"
-      }
-    },
-    {
       "id": "cn-hohhot-jiangjunyashu",
       "name": "将军衙署",
       "names": {
@@ -815,8 +738,8 @@
         "en": "Jiangjunyashu"
       },
       "location": {
-        "lon": 111.6889,
-        "lat": 40.826185,
+        "lon": 111.690007,
+        "lat": 40.826343,
         "crs": "gcj02"
       },
       "schematic": {
@@ -915,6 +838,44 @@
         "pinyin": "LaMaYing",
         "lines": [
           "2号线"
+        ],
+        "location_source": "subway",
+        "location_provider": "amap_subway",
+        "names_source": "source"
+      }
+    },
+    {
+      "id": "cn-hohhot-nei-mongol-grand-theatre",
+      "name": "内蒙古大剧院",
+      "names": {
+        "zh": "内蒙古大剧院",
+        "en": "Nei Mongol Grand Theatre"
+      },
+      "location": {
+        "lon": 111.731866,
+        "lat": 40.836071,
+        "crs": "gcj02"
+      },
+      "schematic": {
+        "x": 1026,
+        "y": 599,
+        "crs": "schematic"
+      },
+      "status": "operating",
+      "source_ids": [
+        {
+          "source": "amap-subway-1501",
+          "id": "内蒙古大剧院"
+        },
+        {
+          "source": "amap-subway-1501",
+          "id": "BV09568493"
+        }
+      ],
+      "extras": {
+        "pinyin": "NeiMengGu DaJuYuan",
+        "lines": [
+          "1号线"
         ],
         "location_source": "subway",
         "location_provider": "amap_subway",
@@ -1265,6 +1226,44 @@
       }
     },
     {
+      "id": "cn-hohhot-white-tower",
+      "name": "白塔",
+      "names": {
+        "zh": "白塔",
+        "en": "White Tower"
+      },
+      "location": {
+        "lon": 111.824553,
+        "lat": 40.857728,
+        "crs": "gcj02"
+      },
+      "schematic": {
+        "x": 1757,
+        "y": 602,
+        "crs": "schematic"
+      },
+      "status": "operating",
+      "source_ids": [
+        {
+          "source": "amap-subway-1501",
+          "id": "白塔"
+        },
+        {
+          "source": "amap-subway-1501",
+          "id": "BV09568494"
+        }
+      ],
+      "extras": {
+        "pinyin": "BaiTa",
+        "lines": [
+          "1号线"
+        ],
+        "location_source": "subway",
+        "location_provider": "amap_subway",
+        "names_source": "source"
+      }
+    },
+    {
       "id": "cn-hohhot-wulanfu-memorial-hall",
       "name": "乌兰夫纪念馆",
       "names": {
@@ -1348,8 +1347,8 @@
         "en": "Xi'erhuanlu"
       },
       "location": {
-        "lon": 111.592055,
-        "lat": 40.794695,
+        "lon": 111.592102,
+        "lat": 40.795035,
         "crs": "gcj02"
       },
       "schematic": {

@@ -2,9 +2,79 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/timetables.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-fuzhou",
-  "generated_at": "2026-10-11T12:15:31.824Z",
+  "generated_at": "2026-12-01T23:22:03.879Z",
   "source": [],
   "records": [
+    {
+      "id": "cn-fuzhou-cn-fuzhou-18-kongzha-6-down",
+      "station_id": "cn-fuzhou-18-kongzha",
+      "stop_id": "cn-fuzhou-18-kongzha-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
+      "origin_stop_id": "cn-fuzhou-pandun-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "down",
+      "first_train": [
+        "06:53",
+        "06:53",
+        "06:53",
+        "06:53",
+        "06:53",
+        "06:53",
+        "06:53"
+      ],
+      "last_train": [
+        "22:40",
+        "22:40",
+        "22:40",
+        "22:40",
+        "22:40",
+        "22:40",
+        "22:40"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "十八孔闸"
+      }
+    },
+    {
+      "id": "cn-fuzhou-cn-fuzhou-18-kongzha-6-up",
+      "station_id": "cn-fuzhou-18-kongzha",
+      "stop_id": "cn-fuzhou-18-kongzha-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-pandun-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "up",
+      "first_train": [
+        "06:00",
+        "06:00",
+        "06:00",
+        "06:00",
+        "06:00",
+        "06:00",
+        "06:00"
+      ],
+      "last_train": [
+        "22:30",
+        "22:30",
+        "22:30",
+        "22:30",
+        "22:30",
+        "22:30",
+        "22:30"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "潘墩"
+      }
+    },
     {
       "id": "cn-fuzhou-cn-fuzhou-agriculture-and-forestry-university-5-down",
       "station_id": "cn-fuzhou-agriculture-and-forestry-university",
@@ -498,9 +568,79 @@
       }
     },
     {
-      "id": "cn-fuzhou-cn-fuzhou-binhai-cbd-滨海快线-down",
-      "station_id": "cn-fuzhou-binhai-cbd",
-      "stop_id": "cn-fuzhou-binhai-cbd-滨海快线",
+      "id": "cn-fuzhou-cn-fuzhou-binhai-central-business-unit-6-down",
+      "station_id": "cn-fuzhou-binhai-central-business-unit",
+      "stop_id": "cn-fuzhou-binhai-central-business-unit-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
+      "origin_stop_id": "cn-fuzhou-pandun-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "down",
+      "first_train": [
+        "06:47",
+        "06:47",
+        "06:47",
+        "06:47",
+        "06:47",
+        "06:47",
+        "06:47"
+      ],
+      "last_train": [
+        "22:34",
+        "22:34",
+        "22:34",
+        "22:34",
+        "22:34",
+        "22:34",
+        "22:34"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "十八孔闸"
+      }
+    },
+    {
+      "id": "cn-fuzhou-cn-fuzhou-binhai-central-business-unit-6-up",
+      "station_id": "cn-fuzhou-binhai-central-business-unit",
+      "stop_id": "cn-fuzhou-binhai-central-business-unit-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-pandun-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "up",
+      "first_train": [
+        "06:06",
+        "06:06",
+        "06:06",
+        "06:06",
+        "06:06",
+        "06:06",
+        "06:06"
+      ],
+      "last_train": [
+        "22:36",
+        "22:36",
+        "22:36",
+        "22:36",
+        "22:36",
+        "22:36",
+        "22:36"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "潘墩"
+      }
+    },
+    {
+      "id": "cn-fuzhou-cn-fuzhou-binhai-central-business-unit-滨海快线-down",
+      "station_id": "cn-fuzhou-binhai-central-business-unit",
+      "stop_id": "cn-fuzhou-binhai-central-business-unit-滨海快线",
       "line_id": "cn-fuzhou-line-eg37cz",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-wenling-滨海快线",
@@ -533,9 +673,9 @@
       }
     },
     {
-      "id": "cn-fuzhou-cn-fuzhou-binhai-cbd-滨海快线-up",
-      "station_id": "cn-fuzhou-binhai-cbd",
-      "stop_id": "cn-fuzhou-binhai-cbd-滨海快线",
+      "id": "cn-fuzhou-cn-fuzhou-binhai-central-business-unit-滨海快线-up",
+      "station_id": "cn-fuzhou-binhai-central-business-unit",
+      "stop_id": "cn-fuzhou-binhai-central-business-unit-滨海快线",
       "line_id": "cn-fuzhou-line-eg37cz",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-fuzhou-railway-station-滨海快线",
@@ -2401,7 +2541,7 @@
       "stop_id": "cn-fuzhou-hangcheng-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -2416,18 +2556,18 @@
         "06:21"
       ],
       "last_train": [
-        "22:51",
-        "22:51",
-        "22:51",
-        "22:51",
-        "22:51",
-        "22:51",
-        "22:51"
+        "22:06",
+        "22:06",
+        "22:06",
+        "22:06",
+        "22:06",
+        "22:06",
+        "22:06"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -2437,27 +2577,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:21",
-        "06:21",
-        "06:21",
-        "06:21",
-        "06:21",
-        "06:21",
-        "06:21"
+        "06:31",
+        "06:31",
+        "06:31",
+        "06:31",
+        "06:31",
+        "06:31",
+        "06:31"
       ],
       "last_train": [
-        "22:51",
-        "22:51",
-        "22:51",
-        "22:51",
-        "22:51",
-        "22:51",
-        "22:51"
+        "23:01",
+        "23:01",
+        "23:01",
+        "23:01",
+        "23:01",
+        "23:01",
+        "23:01"
       ],
       "extras": {
         "line_short_name": "6",
@@ -2541,7 +2681,7 @@
       "stop_id": "cn-fuzhou-heshang-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -2556,18 +2696,18 @@
         "06:31"
       ],
       "last_train": [
-        "23:01",
-        "23:01",
-        "23:01",
-        "23:01",
-        "23:01",
-        "23:01",
-        "23:01"
+        "22:16",
+        "22:16",
+        "22:16",
+        "22:16",
+        "22:16",
+        "22:16",
+        "22:16"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -2577,27 +2717,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:11",
-        "06:11",
-        "06:11",
-        "06:11",
-        "06:11",
-        "06:11",
-        "06:11"
+        "06:21",
+        "06:21",
+        "06:21",
+        "06:21",
+        "06:21",
+        "06:21",
+        "06:21"
       ],
       "last_train": [
-        "22:41",
-        "22:41",
-        "22:41",
-        "22:41",
-        "22:41",
-        "22:41",
-        "22:41"
+        "22:51",
+        "22:51",
+        "22:51",
+        "22:51",
+        "22:51",
+        "22:51",
+        "22:51"
       ],
       "extras": {
         "line_short_name": "6",
@@ -3801,7 +3941,7 @@
       "stop_id": "cn-fuzhou-liangcuo-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -3816,18 +3956,18 @@
         "06:08"
       ],
       "last_train": [
-        "22:38",
-        "22:38",
-        "22:38",
-        "22:38",
-        "22:38",
-        "22:38",
-        "22:38"
+        "21:53",
+        "21:53",
+        "21:53",
+        "21:53",
+        "21:53",
+        "21:53",
+        "21:53"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -3837,27 +3977,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:34",
-        "06:34",
-        "06:34",
-        "06:34",
-        "06:34",
-        "06:34",
-        "06:34"
+        "06:44",
+        "06:44",
+        "06:44",
+        "06:44",
+        "06:44",
+        "06:44",
+        "06:44"
       ],
       "last_train": [
-        "23:04",
-        "23:04",
-        "23:04",
-        "23:04",
-        "23:04",
-        "23:04",
-        "23:04"
+        "23:14",
+        "23:14",
+        "23:14",
+        "23:14",
+        "23:14",
+        "23:14",
+        "23:14"
       ],
       "extras": {
         "line_short_name": "6",
@@ -3941,7 +4081,7 @@
       "stop_id": "cn-fuzhou-linpu-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -3956,18 +4096,18 @@
         "06:02"
       ],
       "last_train": [
-        "22:32",
-        "22:32",
-        "22:32",
-        "22:32",
-        "22:32",
-        "22:32",
-        "22:32"
+        "21:47",
+        "21:47",
+        "21:47",
+        "21:47",
+        "21:47",
+        "21:47",
+        "21:47"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -3977,27 +4117,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:40",
-        "06:40",
-        "06:40",
-        "06:40",
-        "06:40",
-        "06:40",
-        "06:40"
+        "06:51",
+        "06:51",
+        "06:51",
+        "06:51",
+        "06:51",
+        "06:51",
+        "06:51"
       ],
       "last_train": [
-        "23:10",
-        "23:10",
-        "23:10",
-        "23:10",
-        "23:10",
-        "23:10",
-        "23:10"
+        "23:21",
+        "23:21",
+        "23:21",
+        "23:21",
+        "23:21",
+        "23:21",
+        "23:21"
       ],
       "extras": {
         "line_short_name": "6",
@@ -4852,7 +4992,7 @@
       "stop_id": "cn-fuzhou-pandun-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -4867,18 +5007,18 @@
         "06:00"
       ],
       "last_train": [
-        "22:30",
-        "22:30",
-        "22:30",
-        "22:30",
-        "22:30",
-        "22:30",
-        "22:30"
+        "21:45",
+        "21:45",
+        "21:45",
+        "21:45",
+        "21:45",
+        "21:45",
+        "21:45"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -4888,27 +5028,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:42",
-        "06:42",
-        "06:42",
-        "06:42",
-        "06:42",
-        "06:42",
-        "06:42"
+        "06:53",
+        "06:53",
+        "06:53",
+        "06:53",
+        "06:53",
+        "06:53",
+        "06:53"
       ],
       "last_train": [
-        "23:12",
-        "23:12",
-        "23:12",
-        "23:12",
-        "23:12",
-        "23:12",
-        "23:12"
+        "23:23",
+        "23:23",
+        "23:23",
+        "23:23",
+        "23:23",
+        "23:23",
+        "23:23"
       ],
       "extras": {
         "line_short_name": "6",
@@ -5834,7 +5974,7 @@
       "stop_id": "cn-fuzhou-shajing-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -5849,18 +5989,18 @@
         "06:33"
       ],
       "last_train": [
-        "23:03",
-        "23:03",
-        "23:03",
-        "23:03",
-        "23:03",
-        "23:03",
-        "23:03"
+        "22:18",
+        "22:18",
+        "22:18",
+        "22:18",
+        "22:18",
+        "22:18",
+        "22:18"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -5870,27 +6010,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:09",
-        "06:09",
-        "06:09",
-        "06:09",
-        "06:09",
-        "06:09",
-        "06:09"
+        "06:19",
+        "06:19",
+        "06:19",
+        "06:19",
+        "06:19",
+        "06:19",
+        "06:19"
       ],
       "last_train": [
-        "22:39",
-        "22:39",
-        "22:39",
-        "22:39",
-        "22:39",
-        "22:39",
-        "22:39"
+        "22:49",
+        "22:49",
+        "22:49",
+        "22:49",
+        "22:49",
+        "22:49",
+        "22:49"
       ],
       "extras": {
         "line_short_name": "6",
@@ -6109,12 +6249,82 @@
       }
     },
     {
+      "id": "cn-fuzhou-cn-fuzhou-shawei-6-down",
+      "station_id": "cn-fuzhou-shawei",
+      "stop_id": "cn-fuzhou-shawei-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
+      "origin_stop_id": "cn-fuzhou-pandun-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "down",
+      "first_train": [
+        "06:49",
+        "06:49",
+        "06:49",
+        "06:49",
+        "06:49",
+        "06:49",
+        "06:49"
+      ],
+      "last_train": [
+        "22:36",
+        "22:36",
+        "22:36",
+        "22:36",
+        "22:36",
+        "22:36",
+        "22:36"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "十八孔闸"
+      }
+    },
+    {
+      "id": "cn-fuzhou-cn-fuzhou-shawei-6-up",
+      "station_id": "cn-fuzhou-shawei",
+      "stop_id": "cn-fuzhou-shawei-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-pandun-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "up",
+      "first_train": [
+        "06:04",
+        "06:04",
+        "06:04",
+        "06:04",
+        "06:04",
+        "06:04",
+        "06:04"
+      ],
+      "last_train": [
+        "22:34",
+        "22:34",
+        "22:34",
+        "22:34",
+        "22:34",
+        "22:34",
+        "22:34"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "潘墩"
+      }
+    },
+    {
       "id": "cn-fuzhou-cn-fuzhou-shiyang-6-down",
       "station_id": "cn-fuzhou-shiyang",
       "stop_id": "cn-fuzhou-shiyang-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -6129,18 +6339,18 @@
         "06:25"
       ],
       "last_train": [
-        "22:55",
-        "22:55",
-        "22:55",
-        "22:55",
-        "22:55",
-        "22:55",
-        "22:55"
+        "22:10",
+        "22:10",
+        "22:10",
+        "22:10",
+        "22:10",
+        "22:10",
+        "22:10"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -6150,27 +6360,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:16",
-        "06:16",
-        "06:16",
-        "06:16",
-        "06:16",
-        "06:16",
-        "06:16"
+        "06:27",
+        "06:27",
+        "06:27",
+        "06:27",
+        "06:27",
+        "06:27",
+        "06:27"
       ],
       "last_train": [
-        "22:46",
-        "22:46",
-        "22:46",
-        "22:46",
-        "22:46",
-        "22:46",
-        "22:46"
+        "22:57",
+        "22:57",
+        "22:57",
+        "22:57",
+        "22:57",
+        "22:57",
+        "22:57"
       ],
       "extras": {
         "line_short_name": "6",
@@ -6529,59 +6739,94 @@
       }
     },
     {
-      "id": "cn-fuzhou-cn-fuzhou-wanshou-6-down",
-      "station_id": "cn-fuzhou-wanshou",
-      "stop_id": "cn-fuzhou-wanshou-6",
+      "id": "cn-fuzhou-cn-fuzhou-wansha-sanzhong-binhai-6-down",
+      "station_id": "cn-fuzhou-wansha-sanzhong-binhai",
+      "stop_id": "cn-fuzhou-wansha-sanzhong-binhai-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "down",
       "first_train": [
-        "06:42",
-        "06:42",
-        "06:42",
-        "06:42",
-        "06:42",
-        "06:42",
-        "06:42"
+        "06:45",
+        "06:45",
+        "06:45",
+        "06:45",
+        "06:45",
+        "06:45",
+        "06:45"
       ],
       "last_train": [
-        "23:12",
-        "23:12",
-        "23:12",
-        "23:12",
-        "23:12",
-        "23:12",
-        "23:12"
+        "22:32",
+        "22:32",
+        "22:32",
+        "22:32",
+        "22:32",
+        "22:32",
+        "22:32"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
-      "id": "cn-fuzhou-cn-fuzhou-wanshou-6-up",
-      "station_id": "cn-fuzhou-wanshou",
-      "stop_id": "cn-fuzhou-wanshou-6",
+      "id": "cn-fuzhou-cn-fuzhou-wansha-sanzhong-binhai-6-up",
+      "station_id": "cn-fuzhou-wansha-sanzhong-binhai",
+      "stop_id": "cn-fuzhou-wansha-sanzhong-binhai-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:00",
-        "06:00",
-        "06:00",
-        "06:00",
-        "06:00",
-        "06:00",
-        "06:00"
+        "06:08",
+        "06:08",
+        "06:08",
+        "06:08",
+        "06:08",
+        "06:08",
+        "06:08"
+      ],
+      "last_train": [
+        "22:38",
+        "22:38",
+        "22:38",
+        "22:38",
+        "22:38",
+        "22:38",
+        "22:38"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "潘墩"
+      }
+    },
+    {
+      "id": "cn-fuzhou-cn-fuzhou-wanshou-6-down",
+      "station_id": "cn-fuzhou-wanshou",
+      "stop_id": "cn-fuzhou-wanshou-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
+      "origin_stop_id": "cn-fuzhou-pandun-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "down",
+      "first_train": [
+        "06:43",
+        "06:43",
+        "06:43",
+        "06:43",
+        "06:43",
+        "06:43",
+        "06:43"
       ],
       "last_train": [
         "22:30",
@@ -6591,6 +6836,41 @@
         "22:30",
         "22:30",
         "22:30"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "十八孔闸"
+      }
+    },
+    {
+      "id": "cn-fuzhou-cn-fuzhou-wanshou-6-up",
+      "station_id": "cn-fuzhou-wanshou",
+      "stop_id": "cn-fuzhou-wanshou-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-pandun-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "up",
+      "first_train": [
+        "06:10",
+        "06:10",
+        "06:10",
+        "06:10",
+        "06:10",
+        "06:10",
+        "06:10"
+      ],
+      "last_train": [
+        "22:40",
+        "22:40",
+        "22:40",
+        "22:40",
+        "22:40",
+        "22:40",
+        "22:40"
       ],
       "extras": {
         "line_short_name": "6",
@@ -6671,12 +6951,82 @@
       }
     },
     {
+      "id": "cn-fuzhou-cn-fuzhou-wenwusha-international-school-6-down",
+      "station_id": "cn-fuzhou-wenwusha-international-school",
+      "stop_id": "cn-fuzhou-wenwusha-international-school-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
+      "origin_stop_id": "cn-fuzhou-pandun-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "down",
+      "first_train": [
+        "06:51",
+        "06:51",
+        "06:51",
+        "06:51",
+        "06:51",
+        "06:51",
+        "06:51"
+      ],
+      "last_train": [
+        "22:38",
+        "22:38",
+        "22:38",
+        "22:38",
+        "22:38",
+        "22:38",
+        "22:38"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "十八孔闸"
+      }
+    },
+    {
+      "id": "cn-fuzhou-cn-fuzhou-wenwusha-international-school-6-up",
+      "station_id": "cn-fuzhou-wenwusha-international-school",
+      "stop_id": "cn-fuzhou-wenwusha-international-school-6",
+      "line_id": "cn-fuzhou-line-6",
+      "source_id": "fzmtr-services-schedule",
+      "destination_stop_id": "cn-fuzhou-pandun-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
+      "pattern_id": "cn-fuzhou-pattern-6-primary",
+      "direction_type": "linear",
+      "direction_label": "up",
+      "first_train": [
+        "06:02",
+        "06:02",
+        "06:02",
+        "06:02",
+        "06:02",
+        "06:02",
+        "06:02"
+      ],
+      "last_train": [
+        "22:32",
+        "22:32",
+        "22:32",
+        "22:32",
+        "22:32",
+        "22:32",
+        "22:32"
+      ],
+      "extras": {
+        "line_short_name": "6",
+        "calendar": "all_days",
+        "destination_name": "潘墩"
+      }
+    },
+    {
       "id": "cn-fuzhou-cn-fuzhou-wuhang-6-down",
       "station_id": "cn-fuzhou-wuhang",
       "stop_id": "cn-fuzhou-wuhang-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -6691,18 +7041,18 @@
         "06:28"
       ],
       "last_train": [
-        "22:58",
-        "22:58",
-        "22:58",
-        "22:58",
-        "22:58",
-        "22:58",
-        "22:58"
+        "22:13",
+        "22:13",
+        "22:13",
+        "22:13",
+        "22:13",
+        "22:13",
+        "22:13"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -6712,27 +7062,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:14",
-        "06:14",
-        "06:14",
-        "06:14",
-        "06:14",
-        "06:14",
-        "06:14"
+        "06:24",
+        "06:24",
+        "06:24",
+        "06:24",
+        "06:24",
+        "06:24",
+        "06:24"
       ],
       "last_train": [
-        "22:44",
-        "22:44",
-        "22:44",
-        "22:44",
-        "22:44",
-        "22:44",
-        "22:44"
+        "22:54",
+        "22:54",
+        "22:54",
+        "22:54",
+        "22:54",
+        "22:54",
+        "22:54"
       ],
       "extras": {
         "line_short_name": "6",
@@ -7166,7 +7516,7 @@
       "stop_id": "cn-fuzhou-xiawu-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -7181,18 +7531,18 @@
         "06:38"
       ],
       "last_train": [
-        "23:08",
-        "23:08",
-        "23:08",
-        "23:08",
-        "23:08",
-        "23:08",
-        "23:08"
+        "22:23",
+        "22:23",
+        "22:23",
+        "22:23",
+        "22:23",
+        "22:23",
+        "22:23"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -7202,27 +7552,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:04",
-        "06:04",
-        "06:04",
-        "06:04",
-        "06:04",
-        "06:04",
-        "06:04"
+        "06:14",
+        "06:14",
+        "06:14",
+        "06:14",
+        "06:14",
+        "06:14",
+        "06:14"
       ],
       "last_train": [
-        "22:34",
-        "22:34",
-        "22:34",
-        "22:34",
-        "22:34",
-        "22:34",
-        "22:34"
+        "22:44",
+        "22:44",
+        "22:44",
+        "22:44",
+        "22:44",
+        "22:44",
+        "22:44"
       ],
       "extras": {
         "line_short_name": "6",
@@ -7306,7 +7656,7 @@
       "stop_id": "cn-fuzhou-xiayang-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -7321,18 +7671,18 @@
         "06:10"
       ],
       "last_train": [
-        "22:40",
-        "22:40",
-        "22:40",
-        "22:40",
-        "22:40",
-        "22:40",
-        "22:40"
+        "21:55",
+        "21:55",
+        "21:55",
+        "21:55",
+        "21:55",
+        "21:55",
+        "21:55"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -7342,27 +7692,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:32",
-        "06:32",
-        "06:32",
-        "06:32",
-        "06:32",
-        "06:32",
-        "06:32"
+        "06:42",
+        "06:42",
+        "06:42",
+        "06:42",
+        "06:42",
+        "06:42",
+        "06:42"
       ],
       "last_train": [
-        "23:02",
-        "23:02",
-        "23:02",
-        "23:02",
-        "23:02",
-        "23:02",
-        "23:02"
+        "23:12",
+        "23:12",
+        "23:12",
+        "23:12",
+        "23:12",
+        "23:12",
+        "23:12"
       ],
       "extras": {
         "line_short_name": "6",
@@ -7656,7 +8006,7 @@
       "stop_id": "cn-fuzhou-yingqian-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -7671,18 +8021,18 @@
         "06:18"
       ],
       "last_train": [
-        "22:48",
-        "22:48",
-        "22:48",
-        "22:48",
-        "22:48",
-        "22:48",
-        "22:48"
+        "22:03",
+        "22:03",
+        "22:03",
+        "22:03",
+        "22:03",
+        "22:03",
+        "22:03"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -7692,27 +8042,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:24",
-        "06:24",
-        "06:24",
-        "06:24",
-        "06:24",
-        "06:24",
-        "06:24"
+        "06:34",
+        "06:34",
+        "06:34",
+        "06:34",
+        "06:34",
+        "06:34",
+        "06:34"
       ],
       "last_train": [
-        "22:54",
-        "22:54",
-        "22:54",
-        "22:54",
-        "22:54",
-        "22:54",
-        "22:54"
+        "23:04",
+        "23:04",
+        "23:04",
+        "23:04",
+        "23:04",
+        "23:04",
+        "23:04"
       ],
       "extras": {
         "line_short_name": "6",
@@ -7796,7 +8146,7 @@
       "stop_id": "cn-fuzhou-zhanglan-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -7811,18 +8161,18 @@
         "06:05"
       ],
       "last_train": [
-        "22:35",
-        "22:35",
-        "22:35",
-        "22:35",
-        "22:35",
-        "22:35",
-        "22:35"
+        "21:50",
+        "21:50",
+        "21:50",
+        "21:50",
+        "21:50",
+        "21:50",
+        "21:50"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -7832,27 +8182,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:37",
-        "06:37",
-        "06:37",
-        "06:37",
-        "06:37",
-        "06:37",
-        "06:37"
+        "06:48",
+        "06:48",
+        "06:48",
+        "06:48",
+        "06:48",
+        "06:48",
+        "06:48"
       ],
       "last_train": [
-        "23:07",
-        "23:07",
-        "23:07",
-        "23:07",
-        "23:07",
-        "23:07",
-        "23:07"
+        "23:18",
+        "23:18",
+        "23:18",
+        "23:18",
+        "23:18",
+        "23:18",
+        "23:18"
       ],
       "extras": {
         "line_short_name": "6",
@@ -7936,7 +8286,7 @@
       "stop_id": "cn-fuzhou-zhenghe-6",
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
-      "destination_stop_id": "cn-fuzhou-wanshou-6",
+      "destination_stop_id": "cn-fuzhou-18-kongzha-6",
       "origin_stop_id": "cn-fuzhou-pandun-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
@@ -7951,18 +8301,18 @@
         "06:23"
       ],
       "last_train": [
-        "22:53",
-        "22:53",
-        "22:53",
-        "22:53",
-        "22:53",
-        "22:53",
-        "22:53"
+        "22:08",
+        "22:08",
+        "22:08",
+        "22:08",
+        "22:08",
+        "22:08",
+        "22:08"
       ],
       "extras": {
         "line_short_name": "6",
         "calendar": "all_days",
-        "destination_name": "万寿"
+        "destination_name": "十八孔闸"
       }
     },
     {
@@ -7972,27 +8322,27 @@
       "line_id": "cn-fuzhou-line-6",
       "source_id": "fzmtr-services-schedule",
       "destination_stop_id": "cn-fuzhou-pandun-6",
-      "origin_stop_id": "cn-fuzhou-wanshou-6",
+      "origin_stop_id": "cn-fuzhou-18-kongzha-6",
       "pattern_id": "cn-fuzhou-pattern-6-primary",
       "direction_type": "linear",
       "direction_label": "up",
       "first_train": [
-        "06:18",
-        "06:18",
-        "06:18",
-        "06:18",
-        "06:18",
-        "06:18",
-        "06:18"
+        "06:29",
+        "06:29",
+        "06:29",
+        "06:29",
+        "06:29",
+        "06:29",
+        "06:29"
       ],
       "last_train": [
-        "22:48",
-        "22:48",
-        "22:48",
-        "22:48",
-        "22:48",
-        "22:48",
-        "22:48"
+        "22:59",
+        "22:59",
+        "22:59",
+        "22:59",
+        "22:59",
+        "22:59",
+        "22:59"
       ],
       "extras": {
         "line_short_name": "6",

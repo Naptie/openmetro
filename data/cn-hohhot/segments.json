@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-hohhot",
-  "generated_at": "2026-10-22T15:38:08.336Z",
+  "generated_at": "2026-12-01T23:36:27.101Z",
   "source": [
     {
       "name": "Baidu Direction v2 transit",
       "url": "https://api.map.baidu.com/direction/v2/transit",
       "version": "2",
-      "retrieved_at": "2026-10-22T15:38:08.336Z",
+      "retrieved_at": "2026-12-01T23:36:27.101Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -68,12 +68,12 @@
       }
     },
     {
-      "id": "cn-hohhot-seg-cn-hohhot-baita-west-1-cn-hohhot-bayan-airport-1",
+      "id": "cn-hohhot-seg-cn-hohhot-baita-west-1-cn-hohhot-white-tower-1",
       "line_id": "cn-hohhot-line-1",
       "from_stop_id": "cn-hohhot-baita-west-1",
-      "to_stop_id": "cn-hohhot-bayan-airport-1",
+      "to_stop_id": "cn-hohhot-white-tower-1",
       "from_station_id": "cn-hohhot-baita-west",
-      "to_station_id": "cn-hohhot-bayan-airport",
+      "to_station_id": "cn-hohhot-white-tower",
       "direction": "both",
       "source_id": "amap-subway-1501",
       "travel_time_seconds": 120,
@@ -306,34 +306,17 @@
       }
     },
     {
-      "id": "cn-hohhot-seg-cn-hohhot-inner-mongolia-exhibition-hall-1-cn-hohhot-inner-mongolia-museum-1",
+      "id": "cn-hohhot-seg-cn-hohhot-inner-mongolia-exhibition-hall-1-cn-hohhot-nei-mongol-grand-theatre-1",
       "line_id": "cn-hohhot-line-1",
       "from_stop_id": "cn-hohhot-inner-mongolia-exhibition-hall-1",
-      "to_stop_id": "cn-hohhot-inner-mongolia-museum-1",
+      "to_stop_id": "cn-hohhot-nei-mongol-grand-theatre-1",
       "from_station_id": "cn-hohhot-inner-mongolia-exhibition-hall",
-      "to_station_id": "cn-hohhot-inner-mongolia-museum",
+      "to_station_id": "cn-hohhot-nei-mongol-grand-theatre",
       "direction": "both",
       "source_id": "amap-subway-1501",
       "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "distance_km": 1.018,
-      "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
-      }
-    },
-    {
-      "id": "cn-hohhot-seg-cn-hohhot-inner-mongolia-museum-1-cn-hohhot-city-government-1",
-      "line_id": "cn-hohhot-line-1",
-      "from_stop_id": "cn-hohhot-inner-mongolia-museum-1",
-      "to_stop_id": "cn-hohhot-city-government-1",
-      "from_station_id": "cn-hohhot-inner-mongolia-museum",
-      "to_station_id": "cn-hohhot-city-government",
-      "direction": "both",
-      "source_id": "amap-subway-1501",
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
-      "distance_km": 1.345,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -350,7 +333,7 @@
       "source_id": "amap-subway-1501",
       "travel_time_seconds": 120,
       "travel_time_source": "planner",
-      "distance_km": 0.858,
+      "distance_km": 0.859,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -385,6 +368,23 @@
       "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "distance_km": 1.448,
+      "extras": {
+        "distance_source": "baidu-transit-distance",
+        "planner_time_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "cn-hohhot-seg-cn-hohhot-nei-mongol-grand-theatre-1-cn-hohhot-city-government-1",
+      "line_id": "cn-hohhot-line-1",
+      "from_stop_id": "cn-hohhot-nei-mongol-grand-theatre-1",
+      "to_stop_id": "cn-hohhot-city-government-1",
+      "from_station_id": "cn-hohhot-nei-mongol-grand-theatre",
+      "to_station_id": "cn-hohhot-city-government",
+      "direction": "both",
+      "source_id": "amap-subway-1501",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 1.345,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -452,7 +452,7 @@
       "source_id": "amap-subway-1501",
       "travel_time_seconds": 120,
       "travel_time_source": "planner",
-      "distance_km": 1.194,
+      "distance_km": 1.193,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
