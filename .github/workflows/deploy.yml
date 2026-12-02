@@ -69,8 +69,8 @@ jobs:
           RUN_ID: ${{ github.run_id }}
         run: |
           set -euo pipefail
-          for name in STORAGE_ACCESS_KEY_ID STORAGE_SECRET_ACCESS_KEY \
-            STORAGE_REGION STORAGE_ENDPOINT STORAGE_BUCKET STORAGE_OBJECT_PREFIX; do
+          for name in AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY \
+            AWS_DEFAULT_REGION STORAGE_ENDPOINT STORAGE_BUCKET STORAGE_OBJECT_PREFIX; do
             if [[ -z "${!name}" ]]; then
               echo "::error::${name} is required"
               exit 1
