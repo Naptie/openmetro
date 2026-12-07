@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-fuzhou",
-  "generated_at": "2026-10-11T12:26:33.225Z",
+  "generated_at": "2026-12-07T13:57:49.120Z",
   "source": [
     {
-      "name": "Baidu Direction Lite transit",
-      "url": "https://api.map.baidu.com/directionlite/v1/transit",
-      "version": "1",
-      "retrieved_at": "2026-10-11T12:26:33.225Z",
+      "name": "Baidu Direction v2 transit",
+      "url": "https://api.map.baidu.com/direction/v2/transit",
+      "version": "2",
+      "retrieved_at": "2026-12-07T13:57:49.120Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -136,17 +136,34 @@
       }
     },
     {
-      "id": "cn-fuzhou-seg-cn-fuzhou-binhai-cbd-滨海快线-cn-fuzhou-airport-滨海快线",
+      "id": "cn-fuzhou-seg-cn-fuzhou-binhai-central-business-unit-6-cn-fuzhou-shawei-6",
+      "line_id": "cn-fuzhou-line-6",
+      "from_stop_id": "cn-fuzhou-binhai-central-business-unit-6",
+      "to_stop_id": "cn-fuzhou-shawei-6",
+      "from_station_id": "cn-fuzhou-binhai-central-business-unit",
+      "to_station_id": "cn-fuzhou-shawei",
+      "direction": "both",
+      "source_id": "fzmtr-services-schedule",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 0.708,
+      "extras": {
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "cn-fuzhou-seg-cn-fuzhou-binhai-central-business-unit-滨海快线-cn-fuzhou-airport-滨海快线",
       "line_id": "cn-fuzhou-line-eg37cz",
-      "from_stop_id": "cn-fuzhou-binhai-cbd-滨海快线",
+      "from_stop_id": "cn-fuzhou-binhai-central-business-unit-滨海快线",
       "to_stop_id": "cn-fuzhou-airport-滨海快线",
-      "from_station_id": "cn-fuzhou-binhai-cbd",
+      "from_station_id": "cn-fuzhou-binhai-central-business-unit",
       "to_station_id": "cn-fuzhou-airport",
       "direction": "both",
       "source_id": "fzmtr-services-schedule",
       "travel_time_seconds": 420,
       "travel_time_source": "planner",
-      "distance_km": 8.167,
+      "distance_km": 8.235,
       "extras": {
         "distance_source": "haversine",
         "planner_time_source": "baidu-transit"
@@ -221,17 +238,17 @@
       }
     },
     {
-      "id": "cn-fuzhou-seg-cn-fuzhou-dashuju-滨海快线-cn-fuzhou-binhai-cbd-滨海快线",
+      "id": "cn-fuzhou-seg-cn-fuzhou-dashuju-滨海快线-cn-fuzhou-binhai-central-business-unit-滨海快线",
       "line_id": "cn-fuzhou-line-eg37cz",
       "from_stop_id": "cn-fuzhou-dashuju-滨海快线",
-      "to_stop_id": "cn-fuzhou-binhai-cbd-滨海快线",
+      "to_stop_id": "cn-fuzhou-binhai-central-business-unit-滨海快线",
       "from_station_id": "cn-fuzhou-dashuju",
-      "to_station_id": "cn-fuzhou-binhai-cbd",
+      "to_station_id": "cn-fuzhou-binhai-central-business-unit",
       "direction": "both",
       "source_id": "fzmtr-services-schedule",
       "travel_time_seconds": 120,
       "travel_time_source": "planner",
-      "distance_km": 1.444,
+      "distance_km": 1.471,
       "extras": {
         "distance_source": "haversine",
         "planner_time_source": "baidu-transit"
@@ -536,11 +553,14 @@
       "direction": "both",
       "source_id": "fzmtr-services-schedule",
       "travel_time_seconds": 120,
-      "travel_time_source": "planner",
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-fuzhou-cn-fuzhou-guangminggang-4-down",
+        "cn-fuzhou-cn-fuzhou-aofengzhou-4-down"
+      ],
       "distance_km": 1.153,
       "extras": {
-        "distance_source": "haversine",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine"
       }
     },
     {
@@ -1284,11 +1304,14 @@
       "direction": "both",
       "source_id": "fzmtr-services-schedule",
       "travel_time_seconds": 120,
-      "travel_time_source": "planner",
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-fuzhou-cn-fuzhou-qianyu-4-down",
+        "cn-fuzhou-cn-fuzhou-guangminggang-4-down"
+      ],
       "distance_km": 0.855,
       "extras": {
-        "distance_source": "haversine",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine"
       }
     },
     {
@@ -1445,6 +1468,23 @@
       }
     },
     {
+      "id": "cn-fuzhou-seg-cn-fuzhou-shawei-6-cn-fuzhou-wenwusha-international-school-6",
+      "line_id": "cn-fuzhou-line-6",
+      "from_stop_id": "cn-fuzhou-shawei-6",
+      "to_stop_id": "cn-fuzhou-wenwusha-international-school-6",
+      "from_station_id": "cn-fuzhou-shawei",
+      "to_station_id": "cn-fuzhou-wenwusha-international-school",
+      "direction": "both",
+      "source_id": "fzmtr-services-schedule",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 0.715,
+      "extras": {
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
+      }
+    },
+    {
       "id": "cn-fuzhou-seg-cn-fuzhou-shiyang-6-cn-fuzhou-wuhang-6",
       "line_id": "cn-fuzhou-line-6",
       "from_stop_id": "cn-fuzhou-shiyang-6",
@@ -1547,6 +1587,57 @@
       }
     },
     {
+      "id": "cn-fuzhou-seg-cn-fuzhou-wansha-sanzhong-binhai-6-cn-fuzhou-binhai-central-business-unit-6",
+      "line_id": "cn-fuzhou-line-6",
+      "from_stop_id": "cn-fuzhou-wansha-sanzhong-binhai-6",
+      "to_stop_id": "cn-fuzhou-binhai-central-business-unit-6",
+      "from_station_id": "cn-fuzhou-wansha-sanzhong-binhai",
+      "to_station_id": "cn-fuzhou-binhai-central-business-unit",
+      "direction": "both",
+      "source_id": "fzmtr-services-schedule",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 1.311,
+      "extras": {
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "cn-fuzhou-seg-cn-fuzhou-wanshou-6-cn-fuzhou-wansha-sanzhong-binhai-6",
+      "line_id": "cn-fuzhou-line-6",
+      "from_stop_id": "cn-fuzhou-wanshou-6",
+      "to_stop_id": "cn-fuzhou-wansha-sanzhong-binhai-6",
+      "from_station_id": "cn-fuzhou-wanshou",
+      "to_station_id": "cn-fuzhou-wansha-sanzhong-binhai",
+      "direction": "both",
+      "source_id": "fzmtr-services-schedule",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 0.929,
+      "extras": {
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "cn-fuzhou-seg-cn-fuzhou-wenwusha-international-school-6-cn-fuzhou-18-kongzha-6",
+      "line_id": "cn-fuzhou-line-6",
+      "from_stop_id": "cn-fuzhou-wenwusha-international-school-6",
+      "to_stop_id": "cn-fuzhou-18-kongzha-6",
+      "from_station_id": "cn-fuzhou-wenwusha-international-school",
+      "to_station_id": "cn-fuzhou-18-kongzha",
+      "direction": "both",
+      "source_id": "fzmtr-services-schedule",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 1.787,
+      "extras": {
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
+      }
+    },
+    {
       "id": "cn-fuzhou-seg-cn-fuzhou-wuhang-6-cn-fuzhou-heshang-6",
       "line_id": "cn-fuzhou-line-6",
       "from_stop_id": "cn-fuzhou-wuhang-6",
@@ -1573,11 +1664,14 @@
       "direction": "both",
       "source_id": "fzmtr-services-schedule",
       "travel_time_seconds": 180,
-      "travel_time_source": "planner",
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-fuzhou-cn-fuzhou-wuliting-2-down",
+        "cn-fuzhou-cn-fuzhou-qianyu-2-down"
+      ],
       "distance_km": 1.04,
       "extras": {
-        "distance_source": "haversine",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine"
       }
     },
     {

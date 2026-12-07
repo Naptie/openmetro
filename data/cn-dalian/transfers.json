@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/transfers.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-dalian",
-  "generated_at": "2026-10-22T21:11:51.804Z",
+  "generated_at": "2026-12-07T14:05:01.938Z",
   "source": [
     {
       "name": "Baidu Direction v2 transit",
       "url": "https://api.map.baidu.com/direction/v2/transit",
       "version": "2",
-      "retrieved_at": "2026-10-22T21:11:51.804Z",
+      "retrieved_at": "2026-12-07T14:05:01.938Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -51,12 +51,8 @@
       "to_line_id": "cn-dalian-line-5",
       "from_stop_id": "cn-dalian-dalian-railway-station-3",
       "to_stop_id": "cn-dalian-dalian-railway-station-5",
-      "walk_time_seconds": 381,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 457,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
+      "walk_time_seconds": 180,
+      "source_id": "dlmetro-routing-default"
     },
     {
       "id": "xfer-cn-dalian-dalian-railway-station-5-cn-dalian-dalian-railway-station-3",
@@ -65,12 +61,8 @@
       "to_line_id": "cn-dalian-line-3",
       "from_stop_id": "cn-dalian-dalian-railway-station-5",
       "to_stop_id": "cn-dalian-dalian-railway-station-3",
-      "walk_time_seconds": 381,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 457,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
+      "walk_time_seconds": 180,
+      "source_id": "dlmetro-routing-default"
     },
     {
       "id": "xfer-cn-dalian-hekou-1-cn-dalian-hekou-12",

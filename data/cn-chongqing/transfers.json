@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/transfers.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-chongqing",
-  "generated_at": "2026-10-23T12:52:56.641Z",
+  "generated_at": "2026-12-07T13:54:46.785Z",
   "source": [
     {
       "name": "Baidu Direction v2 transit",
       "url": "https://api.map.baidu.com/direction/v2/transit",
       "version": "2",
-      "retrieved_at": "2026-10-23T12:52:56.641Z",
+      "retrieved_at": "2026-12-07T13:54:46.785Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -152,6 +152,118 @@
       "walk_time_seconds": 337,
       "source_id": "baidu-transit",
       "walk_distance_meters": 404,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-chongqing-chongqing-north-station-north-square-10-cn-chongqing-chongqing-north-station-north-square-4",
+      "station_id": "cn-chongqing-chongqing-north-station-north-square",
+      "from_line_id": "cn-chongqing-line-10",
+      "to_line_id": "cn-chongqing-line-4",
+      "from_stop_id": "cn-chongqing-chongqing-north-station-north-square-10",
+      "to_stop_id": "cn-chongqing-chongqing-north-station-north-square-4",
+      "walk_time_seconds": 193,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 231,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-chongqing-chongqing-north-station-north-square-4-cn-chongqing-chongqing-north-station-north-square-10",
+      "station_id": "cn-chongqing-chongqing-north-station-north-square",
+      "from_line_id": "cn-chongqing-line-4",
+      "to_line_id": "cn-chongqing-line-10",
+      "from_stop_id": "cn-chongqing-chongqing-north-station-north-square-4",
+      "to_stop_id": "cn-chongqing-chongqing-north-station-north-square-10",
+      "walk_time_seconds": 193,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 231,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-chongqing-chongqing-north-station-south-square-10-cn-chongqing-chongqing-north-station-south-square-3",
+      "station_id": "cn-chongqing-chongqing-north-station-south-square",
+      "from_line_id": "cn-chongqing-line-10",
+      "to_line_id": "cn-chongqing-line-3",
+      "from_stop_id": "cn-chongqing-chongqing-north-station-south-square-10",
+      "to_stop_id": "cn-chongqing-chongqing-north-station-south-square-3",
+      "walk_time_seconds": 193,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 231,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-chongqing-chongqing-north-station-south-square-10-cn-chongqing-chongqing-north-station-south-square-环",
+      "station_id": "cn-chongqing-chongqing-north-station-south-square",
+      "from_line_id": "cn-chongqing-line-10",
+      "to_line_id": "cn-chongqing-line-kdf4",
+      "from_stop_id": "cn-chongqing-chongqing-north-station-south-square-10",
+      "to_stop_id": "cn-chongqing-chongqing-north-station-south-square-环",
+      "walk_time_seconds": 193,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 231,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-chongqing-chongqing-north-station-south-square-3-cn-chongqing-chongqing-north-station-south-square-10",
+      "station_id": "cn-chongqing-chongqing-north-station-south-square",
+      "from_line_id": "cn-chongqing-line-3",
+      "to_line_id": "cn-chongqing-line-10",
+      "from_stop_id": "cn-chongqing-chongqing-north-station-south-square-3",
+      "to_stop_id": "cn-chongqing-chongqing-north-station-south-square-10",
+      "walk_time_seconds": 193,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 231,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-chongqing-chongqing-north-station-south-square-3-cn-chongqing-chongqing-north-station-south-square-环",
+      "station_id": "cn-chongqing-chongqing-north-station-south-square",
+      "from_line_id": "cn-chongqing-line-3",
+      "to_line_id": "cn-chongqing-line-kdf4",
+      "from_stop_id": "cn-chongqing-chongqing-north-station-south-square-3",
+      "to_stop_id": "cn-chongqing-chongqing-north-station-south-square-环",
+      "walk_time_seconds": 225,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 270,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-chongqing-chongqing-north-station-south-square-环-cn-chongqing-chongqing-north-station-south-square-10",
+      "station_id": "cn-chongqing-chongqing-north-station-south-square",
+      "from_line_id": "cn-chongqing-line-kdf4",
+      "to_line_id": "cn-chongqing-line-10",
+      "from_stop_id": "cn-chongqing-chongqing-north-station-south-square-环",
+      "to_stop_id": "cn-chongqing-chongqing-north-station-south-square-10",
+      "walk_time_seconds": 193,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 231,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-chongqing-chongqing-north-station-south-square-环-cn-chongqing-chongqing-north-station-south-square-3",
+      "station_id": "cn-chongqing-chongqing-north-station-south-square",
+      "from_line_id": "cn-chongqing-line-kdf4",
+      "to_line_id": "cn-chongqing-line-3",
+      "from_stop_id": "cn-chongqing-chongqing-north-station-south-square-环",
+      "to_stop_id": "cn-chongqing-chongqing-north-station-south-square-3",
+      "walk_time_seconds": 225,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 270,
       "extras": {
         "walk_source": "baidu-transit"
       }
@@ -605,12 +717,12 @@
       }
     },
     {
-      "id": "xfer-cn-chongqing-min-an-ave-4-cn-chongqing-min-an-ave-环",
-      "station_id": "cn-chongqing-min-an-ave",
+      "id": "xfer-cn-chongqing-minan-ave-4-cn-chongqing-minan-ave-环",
+      "station_id": "cn-chongqing-minan-ave",
       "from_line_id": "cn-chongqing-line-4",
       "to_line_id": "cn-chongqing-line-kdf4",
-      "from_stop_id": "cn-chongqing-min-an-ave-4",
-      "to_stop_id": "cn-chongqing-min-an-ave-环",
+      "from_stop_id": "cn-chongqing-minan-ave-4",
+      "to_stop_id": "cn-chongqing-minan-ave-环",
       "walk_time_seconds": 193,
       "source_id": "baidu-transit",
       "walk_distance_meters": 231,
@@ -619,12 +731,12 @@
       }
     },
     {
-      "id": "xfer-cn-chongqing-min-an-ave-环-cn-chongqing-min-an-ave-4",
-      "station_id": "cn-chongqing-min-an-ave",
+      "id": "xfer-cn-chongqing-minan-ave-环-cn-chongqing-minan-ave-4",
+      "station_id": "cn-chongqing-minan-ave",
       "from_line_id": "cn-chongqing-line-kdf4",
       "to_line_id": "cn-chongqing-line-4",
-      "from_stop_id": "cn-chongqing-min-an-ave-环",
-      "to_stop_id": "cn-chongqing-min-an-ave-4",
+      "from_stop_id": "cn-chongqing-minan-ave-环",
+      "to_stop_id": "cn-chongqing-minan-ave-4",
       "walk_time_seconds": 193,
       "source_id": "baidu-transit",
       "walk_distance_meters": 231,
@@ -684,34 +796,6 @@
       "walk_time_seconds": 337,
       "source_id": "baidu-transit",
       "walk_distance_meters": 404,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
-    },
-    {
-      "id": "xfer-cn-chongqing-north-square-of-chongqingbei-railway-station-10-cn-chongqing-north-square-of-chongqingbei-railway-station-4",
-      "station_id": "cn-chongqing-north-square-of-chongqingbei-railway-station",
-      "from_line_id": "cn-chongqing-line-10",
-      "to_line_id": "cn-chongqing-line-4",
-      "from_stop_id": "cn-chongqing-north-square-of-chongqingbei-railway-station-10",
-      "to_stop_id": "cn-chongqing-north-square-of-chongqingbei-railway-station-4",
-      "walk_time_seconds": 193,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 231,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
-    },
-    {
-      "id": "xfer-cn-chongqing-north-square-of-chongqingbei-railway-station-4-cn-chongqing-north-square-of-chongqingbei-railway-station-10",
-      "station_id": "cn-chongqing-north-square-of-chongqingbei-railway-station",
-      "from_line_id": "cn-chongqing-line-4",
-      "to_line_id": "cn-chongqing-line-10",
-      "from_stop_id": "cn-chongqing-north-square-of-chongqingbei-railway-station-4",
-      "to_stop_id": "cn-chongqing-north-square-of-chongqingbei-railway-station-10",
-      "walk_time_seconds": 193,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 231,
       "extras": {
         "walk_source": "baidu-transit"
       }
@@ -1053,90 +1137,6 @@
       }
     },
     {
-      "id": "xfer-cn-chongqing-south-square-of-chongqingbei-railway-station-10-cn-chongqing-south-square-of-chongqingbei-railway-station-3",
-      "station_id": "cn-chongqing-south-square-of-chongqingbei-railway-station",
-      "from_line_id": "cn-chongqing-line-10",
-      "to_line_id": "cn-chongqing-line-3",
-      "from_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-10",
-      "to_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-3",
-      "walk_time_seconds": 193,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 231,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
-    },
-    {
-      "id": "xfer-cn-chongqing-south-square-of-chongqingbei-railway-station-10-cn-chongqing-south-square-of-chongqingbei-railway-station-环",
-      "station_id": "cn-chongqing-south-square-of-chongqingbei-railway-station",
-      "from_line_id": "cn-chongqing-line-10",
-      "to_line_id": "cn-chongqing-line-kdf4",
-      "from_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-10",
-      "to_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-环",
-      "walk_time_seconds": 193,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 231,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
-    },
-    {
-      "id": "xfer-cn-chongqing-south-square-of-chongqingbei-railway-station-3-cn-chongqing-south-square-of-chongqingbei-railway-station-10",
-      "station_id": "cn-chongqing-south-square-of-chongqingbei-railway-station",
-      "from_line_id": "cn-chongqing-line-3",
-      "to_line_id": "cn-chongqing-line-10",
-      "from_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-3",
-      "to_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-10",
-      "walk_time_seconds": 193,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 231,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
-    },
-    {
-      "id": "xfer-cn-chongqing-south-square-of-chongqingbei-railway-station-3-cn-chongqing-south-square-of-chongqingbei-railway-station-环",
-      "station_id": "cn-chongqing-south-square-of-chongqingbei-railway-station",
-      "from_line_id": "cn-chongqing-line-3",
-      "to_line_id": "cn-chongqing-line-kdf4",
-      "from_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-3",
-      "to_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-环",
-      "walk_time_seconds": 225,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 270,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
-    },
-    {
-      "id": "xfer-cn-chongqing-south-square-of-chongqingbei-railway-station-环-cn-chongqing-south-square-of-chongqingbei-railway-station-10",
-      "station_id": "cn-chongqing-south-square-of-chongqingbei-railway-station",
-      "from_line_id": "cn-chongqing-line-kdf4",
-      "to_line_id": "cn-chongqing-line-10",
-      "from_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-环",
-      "to_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-10",
-      "walk_time_seconds": 193,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 231,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
-    },
-    {
-      "id": "xfer-cn-chongqing-south-square-of-chongqingbei-railway-station-环-cn-chongqing-south-square-of-chongqingbei-railway-station-3",
-      "station_id": "cn-chongqing-south-square-of-chongqingbei-railway-station",
-      "from_line_id": "cn-chongqing-line-kdf4",
-      "to_line_id": "cn-chongqing-line-3",
-      "from_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-环",
-      "to_stop_id": "cn-chongqing-south-square-of-chongqingbei-railway-station-3",
-      "walk_time_seconds": 225,
-      "source_id": "baidu-transit",
-      "walk_distance_meters": 270,
-      "extras": {
-        "walk_source": "baidu-transit"
-      }
-    },
-    {
       "id": "xfer-cn-chongqing-terminal-2-of-jiangbei-airport-10-cn-chongqing-terminal-2-of-jiangbei-airport-3",
       "station_id": "cn-chongqing-terminal-2-of-jiangbei-airport",
       "from_line_id": "cn-chongqing-line-10",
@@ -1171,8 +1171,8 @@
       "to_line_id": "cn-chongqing-line-5",
       "from_stop_id": "cn-chongqing-the-expo-garden-3",
       "to_stop_id": "cn-chongqing-the-expo-garden-center-5",
-      "walk_time_seconds": 337,
-      "walk_distance_meters": 404,
+      "walk_time_seconds": 293,
+      "walk_distance_meters": 351,
       "is_out_of_station": true,
       "source_id": "baidu-transit",
       "extras": {
@@ -1493,9 +1493,9 @@
       "to_line_id": "cn-chongqing-line-kdf4",
       "from_stop_id": "cn-chongqing-xiejiawan-2",
       "to_stop_id": "cn-chongqing-xiejiawan-环",
-      "walk_time_seconds": 293,
+      "walk_time_seconds": 337,
       "source_id": "baidu-transit",
-      "walk_distance_meters": 351,
+      "walk_distance_meters": 404,
       "extras": {
         "walk_source": "baidu-transit"
       }
@@ -1507,9 +1507,9 @@
       "to_line_id": "cn-chongqing-line-2",
       "from_stop_id": "cn-chongqing-xiejiawan-环",
       "to_stop_id": "cn-chongqing-xiejiawan-2",
-      "walk_time_seconds": 293,
+      "walk_time_seconds": 337,
       "source_id": "baidu-transit",
-      "walk_distance_meters": 351,
+      "walk_distance_meters": 404,
       "extras": {
         "walk_source": "baidu-transit"
       }

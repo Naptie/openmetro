@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-dalian",
-  "generated_at": "2026-10-22T21:11:51.804Z",
+  "generated_at": "2026-12-07T14:05:01.937Z",
   "source": [
     {
       "name": "Baidu Direction v2 transit",
       "url": "https://api.map.baidu.com/direction/v2/transit",
       "version": "2",
-      "retrieved_at": "2026-10-22T21:11:51.804Z",
+      "retrieved_at": "2026-12-07T14:05:01.937Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -144,12 +144,15 @@
       "to_station_id": "cn-dalian-free-trade-zone",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner",
-      "distance_km": 2.622,
+      "travel_time_seconds": 360,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-dalian-development-area-3-down",
+        "cn-dalian-cn-dalian-free-trade-zone-3-down"
+      ],
+      "distance_km": 2.481,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -250,12 +253,15 @@
       "to_station_id": "cn-dalian-xianglujiao",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 240,
-      "travel_time_source": "planner",
-      "distance_km": 2.488,
+      "travel_time_seconds": 480,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-dalian-railway-station-3-down",
+        "cn-dalian-cn-dalian-xianglujiao-3-down"
+      ],
+      "distance_km": 2.28,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -284,12 +290,15 @@
       "to_station_id": "cn-dalian-jinma-road",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 240,
-      "travel_time_source": "planner",
-      "distance_km": 3.574,
+      "travel_time_seconds": 480,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-dalianwan-3-down",
+        "cn-dalian-cn-dalian-jinma-road-3-down"
+      ],
+      "distance_km": 3.308,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -301,12 +310,15 @@
       "to_station_id": "cn-dalian-xiaoyaowan",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 240,
-      "travel_time_source": "planner",
-      "distance_km": 2.772,
+      "travel_time_seconds": 480,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-dd-port-3-down",
+        "cn-dalian-cn-dalian-xiaoyaowan-3-down"
+      ],
+      "distance_km": 2.781,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -407,12 +419,15 @@
       "to_station_id": "cn-dalian-dd-port",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 360,
-      "travel_time_source": "planner",
-      "distance_km": 6.09,
+      "travel_time_seconds": 720,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-free-trade-zone-3-down",
+        "cn-dalian-cn-dalian-dd-port-3-down"
+      ],
+      "distance_km": 5.993,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -679,12 +694,15 @@
       "to_station_id": "cn-dalian-dalianwan",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 360,
-      "travel_time_source": "planner",
-      "distance_km": 6.566,
+      "travel_time_seconds": 720,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-houyan-3-down",
+        "cn-dalian-cn-dalian-dalianwan-3-down"
+      ],
+      "distance_km": 6.436,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -781,12 +799,15 @@
       "to_station_id": "cn-dalian-quanshui",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 300,
-      "travel_time_source": "planner",
-      "distance_km": 4.225,
+      "travel_time_seconds": 600,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-jinjia-street-3-down",
+        "cn-dalian-cn-dalian-quanshui-3-down"
+      ],
+      "distance_km": 3.955,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -798,12 +819,15 @@
       "to_station_id": "cn-dalian-dalian-development-area",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 240,
-      "travel_time_source": "planner",
-      "distance_km": 2.761,
+      "travel_time_seconds": 480,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-jinma-road-3-down",
+        "cn-dalian-cn-dalian-dalian-development-area-3-down"
+      ],
+      "distance_km": 2.723,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -1125,12 +1149,15 @@
       "to_station_id": "cn-dalian-houyan",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 240,
-      "travel_time_source": "planner",
-      "distance_km": 3.429,
+      "travel_time_seconds": 480,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-quanshui-3-down",
+        "cn-dalian-cn-dalian-houyan-3-down"
+      ],
+      "distance_km": 2.851,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -1511,12 +1538,15 @@
       "to_station_id": "cn-dalian-jinjia-street",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "travel_time_seconds": 300,
-      "travel_time_source": "planner",
-      "distance_km": 4.425,
+      "travel_time_seconds": 600,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-dalian-cn-dalian-xianglujiao-3-down",
+        "cn-dalian-cn-dalian-jinjia-street-3-down"
+      ],
+      "distance_km": 4.362,
       "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
+        "distance_source": "haversine-detour"
       }
     },
     {
@@ -1528,17 +1558,20 @@
       "to_station_id": "cn-dalian-golden-pebble-beach",
       "direction": "both",
       "source_id": "amap-subway-2102",
-      "distance_km": 9.772,
+      "distance_km": 9.299,
       "extras": {
-        "distance_source": "baidu-transit-distance",
+        "distance_source": "haversine-detour",
         "time_estimate": "distance_time_affine",
         "speed_kmh": 34.8,
         "a_s_per_km": 75.1,
-        "b_s": 265.1,
-        "planner_time_source": "baidu-transit"
+        "b_s": 265.1
       },
-      "travel_time_seconds": 540,
-      "travel_time_source": "planner"
+      "travel_time_seconds": 963,
+      "travel_time_source": "estimated",
+      "travel_time_derived_from": [
+        "distance_haversine",
+        "affine_time_model"
+      ]
     },
     {
       "id": "cn-dalian-seg-cn-dalian-xinggong-street-1-cn-dalian-xian-road-1",

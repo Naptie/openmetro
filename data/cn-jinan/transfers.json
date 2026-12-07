@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/transfers.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-jinan",
-  "generated_at": "2026-10-11T11:16:33.417Z",
+  "generated_at": "2026-12-07T14:29:59.692Z",
   "source": [
     {
-      "name": "Baidu Direction Lite transit",
-      "url": "https://api.map.baidu.com/directionlite/v1/transit",
-      "version": "1",
-      "retrieved_at": "2026-10-11T11:16:33.417Z",
+      "name": "Baidu Direction v2 transit",
+      "url": "https://api.map.baidu.com/direction/v2/transit",
+      "version": "2",
+      "retrieved_at": "2026-12-07T14:29:59.692Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -331,10 +331,10 @@
       "to_line_id": "cn-jinan-line-yb",
       "from_stop_id": "cn-jinan-licheng-no-2-high-school-tangye-campus-4",
       "to_stop_id": "cn-jinan-licheng-no-2-high-school-tangye-campus-sky-shuttle-YB",
-      "walk_time_seconds": 462,
-      "walk_distance_meters": 554,
+      "walk_time_seconds": 176,
+      "walk_distance_meters": 112,
       "is_out_of_station": true,
-      "source_id": "baidu-transit",
+      "source_id": "auto-xfer/v1/NAME_EXACT/cn-jinan-licheng-no-2-high-school-tangye-campus__cn-jinan-licheng-no-2-high-school-tangye-campus-sky-shuttle",
       "extras": {
         "rule": "NAME_EXACT",
         "rules_fired": [
@@ -343,8 +343,7 @@
           "HUB_NEAR"
         ],
         "dist_m": 112,
-        "walk_model": "auto-v1",
-        "walk_source": "baidu-transit"
+        "walk_model": "auto-v1"
       }
     },
     {
@@ -615,9 +614,9 @@
       "to_line_id": "cn-jinan-line-2",
       "from_stop_id": "cn-jinan-wangfuzhuang-1",
       "to_stop_id": "cn-jinan-wangfuzhuang-2",
-      "walk_time_seconds": 225,
+      "walk_time_seconds": 193,
       "source_id": "baidu-transit",
-      "walk_distance_meters": 270,
+      "walk_distance_meters": 231,
       "extras": {
         "walk_source": "baidu-transit"
       }

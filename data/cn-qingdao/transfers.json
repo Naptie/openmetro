@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/transfers.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-qingdao",
-  "generated_at": "2026-10-12T07:28:30.334Z",
+  "generated_at": "2026-12-07T14:50:00.108Z",
   "source": [
     {
-      "name": "Baidu Direction Lite transit",
-      "url": "https://api.map.baidu.com/directionlite/v1/transit",
-      "version": "1",
-      "retrieved_at": "2026-10-12T07:28:30.334Z",
+      "name": "Baidu Direction v2 transit",
+      "url": "https://api.map.baidu.com/direction/v2/transit",
+      "version": "2",
+      "retrieved_at": "2026-12-07T14:50:00.108Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -65,9 +65,9 @@
       "to_line_id": "cn-qingdao-line-1",
       "from_stop_id": "cn-qingdao-guanxiangshan-qingdao-municipal-hospital-4",
       "to_stop_id": "cn-qingdao-guanxiangshan-qingdao-municipal-hospital-1",
-      "walk_time_seconds": 337,
+      "walk_time_seconds": 293,
       "source_id": "baidu-transit",
-      "walk_distance_meters": 404,
+      "walk_distance_meters": 351,
       "extras": {
         "walk_source": "baidu-transit"
       }
@@ -485,9 +485,9 @@
       "to_line_id": "cn-qingdao-line-2",
       "from_stop_id": "cn-qingdao-taishan-rd-4",
       "to_stop_id": "cn-qingdao-taishan-rd-2",
-      "walk_time_seconds": 381,
+      "walk_time_seconds": 225,
       "source_id": "baidu-transit",
-      "walk_distance_meters": 457,
+      "walk_distance_meters": 270,
       "extras": {
         "walk_source": "baidu-transit"
       }
