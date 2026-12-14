@@ -2,16 +2,16 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/timetables.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-wuxi",
-  "generated_at": "2026-10-23T21:34:54.678Z",
+  "generated_at": "2026-12-14T20:39:03.040Z",
   "source": [],
   "records": [
     {
-      "id": "cn-wuxi-cn-wuxi-baizhuang-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-baizhuang-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-baizhuang",
       "stop_id": "cn-wuxi-baizhuang-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -52,29 +52,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-beizhakou-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-beizhakou",
-      "stop_id": "cn-wuxi-beizhakou-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:14"
-      ],
-      "last_train": [
-        "23:00"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-beizhakou-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-beizhakou",
       "stop_id": "cn-wuxi-beizhakou-3",
@@ -94,6 +71,29 @@
         "line_short_name": "3",
         "direction": "up",
         "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-beizhakou-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-beizhakou",
+      "stop_id": "cn-wuxi-beizhakou-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:14"
+      ],
+      "last_train": [
+        "23:00"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -213,15 +213,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-civic-center-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-civic-center-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-civic-center",
       "stop_id": "cn-wuxi-civic-center-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:35"
       ],
@@ -231,7 +231,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -282,12 +282,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-dawangji-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-dawangji-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-dawangji",
       "stop_id": "cn-wuxi-dawangji-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -328,29 +328,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-dongfeng-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-dongfeng",
-      "stop_id": "cn-wuxi-dongfeng-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:23"
-      ],
-      "last_train": [
-        "23:10"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-dongfeng-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-dongfeng",
       "stop_id": "cn-wuxi-dongfeng-3",
@@ -374,12 +351,35 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-donglin-plaza-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-dongfeng-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-dongfeng",
+      "stop_id": "cn-wuxi-dongfeng-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:23"
+      ],
+      "last_train": [
+        "23:10"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-donglin-plaza-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-donglin-plaza",
       "stop_id": "cn-wuxi-donglin-plaza-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -420,12 +420,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-dongting-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-dongting-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-dongting",
       "stop_id": "cn-wuxi-dongting-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -466,6 +466,52 @@
       }
     },
     {
+      "id": "cn-wuxi-cn-wuxi-east-gaolang-road-3-to-cn-wuxi-sumiao-3",
+      "station_id": "cn-wuxi-east-gaolang-road",
+      "stop_id": "cn-wuxi-east-gaolang-road-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sumiao-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "苏庙方向",
+      "first_train": [
+        "05:57"
+      ],
+      "last_train": [
+        "22:47"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "up",
+        "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-east-gaolang-road-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-east-gaolang-road",
+      "stop_id": "cn-wuxi-east-gaolang-road-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:37"
+      ],
+      "last_train": [
+        "23:23"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
       "id": "cn-wuxi-cn-wuxi-fengrun-road-4-to-cn-wuxi-liutan-4",
       "station_id": "cn-wuxi-fengrun-road",
       "stop_id": "cn-wuxi-fengrun-road-4",
@@ -489,17 +535,17 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-fengrun-road-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-fengrun-road-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-fengrun-road",
       "stop_id": "cn-wuxi-fengrun-road-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
-        "06:40"
+        "06:39"
       ],
       "last_train": [
         "23:09"
@@ -507,53 +553,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
-      "id": "cn-wuxi-cn-wuxi-gaolang-east-road-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-gaolang-east-road",
-      "stop_id": "cn-wuxi-gaolang-east-road-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:37"
-      ],
-      "last_train": [
-        "23:23"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
-      "id": "cn-wuxi-cn-wuxi-gaolang-east-road-3-to-cn-wuxi-sumiao-3",
-      "station_id": "cn-wuxi-gaolang-east-road",
-      "stop_id": "cn-wuxi-gaolang-east-road-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-sumiao-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "苏庙方向",
-      "first_train": [
-        "05:57"
-      ],
-      "last_train": [
-        "22:47"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "up",
-        "destination_name": "苏庙",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -604,29 +604,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-guangrui-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-guangrui",
-      "stop_id": "cn-wuxi-guangrui-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:19"
-      ],
-      "last_train": [
-        "23:05"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-guangrui-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-guangrui",
       "stop_id": "cn-wuxi-guangrui-3",
@@ -650,6 +627,29 @@
       }
     },
     {
+      "id": "cn-wuxi-cn-wuxi-guangrui-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-guangrui",
+      "stop_id": "cn-wuxi-guangrui-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:19"
+      ],
+      "last_train": [
+        "23:05"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
       "id": "cn-wuxi-cn-wuxi-guangshi-road-4-to-cn-wuxi-liutan-4",
       "station_id": "cn-wuxi-guangshi-road",
       "stop_id": "cn-wuxi-guangshi-road-4",
@@ -660,7 +660,7 @@
       "direction_type": "linear",
       "direction_label": "刘潭方向",
       "first_train": [
-        "06:40"
+        "06:39"
       ],
       "last_train": [
         "23:20"
@@ -673,15 +673,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-guangshi-road-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-guangshi-road-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-guangshi-road",
       "stop_id": "cn-wuxi-guangshi-road-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:02"
       ],
@@ -691,17 +691,17 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-guangyi-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-guangyi-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-guangyi",
       "stop_id": "cn-wuxi-guangyi-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -742,12 +742,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-heliekou-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-heliekou-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-heliekou",
       "stop_id": "cn-wuxi-heliekou-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -811,15 +811,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-heliekou-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-heliekou-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-heliekou",
       "stop_id": "cn-wuxi-heliekou-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:15"
       ],
@@ -829,30 +829,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
-      "id": "cn-wuxi-cn-wuxi-huangshan-road-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-huangshan-road",
-      "stop_id": "cn-wuxi-huangshan-road-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:35"
-      ],
-      "last_train": [
-        "23:21"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -880,6 +857,29 @@
       }
     },
     {
+      "id": "cn-wuxi-cn-wuxi-huangshan-road-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-huangshan-road",
+      "stop_id": "cn-wuxi-huangshan-road-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:35"
+      ],
+      "last_train": [
+        "23:21"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
       "id": "cn-wuxi-cn-wuxi-huangxiang-4-to-cn-wuxi-liutan-4",
       "station_id": "cn-wuxi-huangxiang",
       "stop_id": "cn-wuxi-huangxiang-4",
@@ -890,7 +890,7 @@
       "direction_type": "linear",
       "direction_label": "刘潭方向",
       "first_train": [
-        "06:36"
+        "06:35"
       ],
       "last_train": [
         "23:16"
@@ -903,15 +903,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-huangxiang-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-huangxiang-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-huangxiang",
       "stop_id": "cn-wuxi-huangxiang-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:06"
       ],
@@ -921,7 +921,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -972,6 +972,52 @@
       }
     },
     {
+      "id": "cn-wuxi-cn-wuxi-huazhuang-4-to-cn-wuxi-liutan-4",
+      "station_id": "cn-wuxi-huazhuang",
+      "stop_id": "cn-wuxi-huazhuang-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-liutan-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "刘潭方向",
+      "first_train": [
+        "06:09"
+      ],
+      "last_train": [
+        "22:35"
+      ],
+      "extras": {
+        "line_short_name": "4",
+        "direction": "up",
+        "destination_name": "刘潭",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-huazhuang-4-to-cn-wuxi-xishi-road-4",
+      "station_id": "cn-wuxi-huazhuang",
+      "stop_id": "cn-wuxi-huazhuang-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "锡士路方向",
+      "first_train": [
+        "06:45"
+      ],
+      "last_train": [
+        "23:15"
+      ],
+      "extras": {
+        "line_short_name": "4",
+        "direction": "down",
+        "destination_name": "锡士路",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
       "id": "cn-wuxi-cn-wuxi-huishan-ancient-town-4-to-cn-wuxi-liutan-4",
       "station_id": "cn-wuxi-huishan-ancient-town",
       "stop_id": "cn-wuxi-huishan-ancient-town-4",
@@ -995,15 +1041,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-huishan-ancient-town-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-huishan-ancient-town-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-huishan-ancient-town",
       "stop_id": "cn-wuxi-huishan-ancient-town-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:11"
       ],
@@ -1013,7 +1059,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -1179,12 +1225,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-jinghai-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-jinghai-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-jinghai",
       "stop_id": "cn-wuxi-jinghai-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -1225,29 +1271,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-jinghai-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-jinghai",
-      "stop_id": "cn-wuxi-jinghai-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:21"
-      ],
-      "last_train": [
-        "23:07"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-jinghai-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-jinghai",
       "stop_id": "cn-wuxi-jinghai-3",
@@ -1267,6 +1290,29 @@
         "line_short_name": "3",
         "direction": "up",
         "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-jinghai-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-jinghai",
+      "stop_id": "cn-wuxi-jinghai-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:21"
+      ],
+      "last_train": [
+        "23:07"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -1317,12 +1363,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-jiulihe-park-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-jiulihe-park-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-jiulihe-park",
       "stop_id": "cn-wuxi-jiulihe-park-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -1363,12 +1409,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-liangxidaqiao-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-liangxidaqiao-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-liangxidaqiao",
       "stop_id": "cn-wuxi-liangxidaqiao-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -1432,15 +1478,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-lihudaqiao-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-lihudaqiao-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-lihudaqiao",
       "stop_id": "cn-wuxi-lihudaqiao-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:24"
       ],
@@ -1450,7 +1496,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -1501,15 +1547,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-liutan-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-liutan-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-liutan",
       "stop_id": "cn-wuxi-liutan-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:00"
       ],
@@ -1519,30 +1565,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
-      "id": "cn-wuxi-cn-wuxi-longshanshao-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-longshanshao",
-      "stop_id": "cn-wuxi-longshanshao-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:04"
-      ],
-      "last_train": [
-        "22:50"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -1566,6 +1589,29 @@
         "line_short_name": "3",
         "direction": "up",
         "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-longshanshao-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-longshanshao",
+      "stop_id": "cn-wuxi-longshanshao-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:04"
+      ],
+      "last_train": [
+        "22:50"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -1616,9 +1662,9 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-meiyuan-kaiyuan-temple-2-to-cn-wuxi-wuxi-east-railway-station-2",
-      "station_id": "cn-wuxi-meiyuan-kaiyuan-temple",
-      "stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-meiyuankaiyuan-temple-2-to-cn-wuxi-wuxi-east-railway-station-2",
+      "station_id": "cn-wuxi-meiyuankaiyuan-temple",
+      "stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
       "destination_stop_id": "cn-wuxi-wuxi-east-railway-station-2",
@@ -1938,29 +1984,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-qianqiao-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-qianqiao",
-      "stop_id": "cn-wuxi-qianqiao-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:01"
-      ],
-      "last_train": [
-        "22:48"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-qianqiao-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-qianqiao",
       "stop_id": "cn-wuxi-qianqiao-3",
@@ -1980,6 +2003,29 @@
         "line_short_name": "3",
         "direction": "up",
         "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-qianqiao-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-qianqiao",
+      "stop_id": "cn-wuxi-qianqiao-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:01"
+      ],
+      "last_train": [
+        "22:48"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -2099,15 +2145,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-qingshanwan-rongjun-hospital-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-qingshanwan-rongjun-hospital-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-qingshanwan-rongjun-hospital",
       "stop_id": "cn-wuxi-qingshanwan-rongjun-hospital-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:13"
       ],
@@ -2117,7 +2163,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -2168,12 +2214,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-rongxiang-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-rongxiang-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-rongxiang",
       "stop_id": "cn-wuxi-rongxiang-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -2210,6 +2256,52 @@
         "line_short_name": "2",
         "direction": "up",
         "destination_name": "无锡东站",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-ruijing-road-4-to-cn-wuxi-liutan-4",
+      "station_id": "cn-wuxi-ruijing-road",
+      "stop_id": "cn-wuxi-ruijing-road-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-liutan-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "刘潭方向",
+      "first_train": [
+        "06:11"
+      ],
+      "last_train": [
+        "22:37"
+      ],
+      "extras": {
+        "line_short_name": "4",
+        "direction": "up",
+        "destination_name": "刘潭",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-ruijing-road-4-to-cn-wuxi-xishi-road-4",
+      "station_id": "cn-wuxi-ruijing-road",
+      "stop_id": "cn-wuxi-ruijing-road-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "锡士路方向",
+      "first_train": [
+        "06:44"
+      ],
+      "last_train": [
+        "23:13"
+      ],
+      "extras": {
+        "line_short_name": "4",
+        "direction": "down",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -2260,12 +2352,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-sanyang-plaza-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-sanyang-plaza-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-sanyang-plaza",
       "stop_id": "cn-wuxi-sanyang-plaza-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -2306,12 +2398,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-shangmadun-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-shangmadun-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-shangmadun",
       "stop_id": "cn-wuxi-shangmadun-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -2352,29 +2444,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-shengan-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-shengan",
-      "stop_id": "cn-wuxi-shengan-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:09"
-      ],
-      "last_train": [
-        "22:55"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-shengan-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-shengan",
       "stop_id": "cn-wuxi-shengan-3",
@@ -2398,6 +2467,29 @@
       }
     },
     {
+      "id": "cn-wuxi-cn-wuxi-shengan-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-shengan",
+      "stop_id": "cn-wuxi-shengan-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:09"
+      ],
+      "last_train": [
+        "22:55"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
       "id": "cn-wuxi-cn-wuxi-shengan-4-to-cn-wuxi-liutan-4",
       "station_id": "cn-wuxi-shengan",
       "stop_id": "cn-wuxi-shengan-4",
@@ -2408,7 +2500,7 @@
       "direction_type": "linear",
       "direction_label": "刘潭方向",
       "first_train": [
-        "06:34"
+        "06:33"
       ],
       "last_train": [
         "23:13"
@@ -2421,15 +2513,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-shengan-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-shengan-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-shengan",
       "stop_id": "cn-wuxi-shengan-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:08"
       ],
@@ -2439,7 +2531,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -2490,29 +2582,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-shimen-road-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-shimen-road",
-      "stop_id": "cn-wuxi-shimen-road-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:07"
-      ],
-      "last_train": [
-        "22:53"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-shimen-road-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-shimen-road",
       "stop_id": "cn-wuxi-shimen-road-3",
@@ -2536,43 +2605,20 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-shuofang-airport-3-to-cn-wuxi-sumiao-3",
-      "station_id": "cn-wuxi-shuofang-airport",
-      "stop_id": "cn-wuxi-shuofang-airport-3",
+      "id": "cn-wuxi-cn-wuxi-shimen-road-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-shimen-road",
+      "stop_id": "cn-wuxi-shimen-road-3",
       "line_id": "cn-wuxi-line-3",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-sumiao-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "苏庙方向",
-      "first_train": [
-        "05:45"
-      ],
-      "last_train": [
-        "22:34"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "up",
-        "destination_name": "苏庙",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
-      "id": "cn-wuxi-cn-wuxi-south-changjiang-road-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-south-changjiang-road",
-      "stop_id": "cn-wuxi-south-changjiang-road-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
       "pattern_id": "cn-wuxi-line-3-pattern-primary",
       "direction_type": "linear",
       "direction_label": "硕放机场方向",
       "first_train": [
-        "06:45"
+        "06:07"
       ],
       "last_train": [
-        "23:31"
+        "22:53"
       ],
       "extras": {
         "line_short_name": "3",
@@ -2605,12 +2651,35 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-sumiao-3-to-cn-wuxi-shuofang-airport-3",
+      "id": "cn-wuxi-cn-wuxi-south-changjiang-road-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-south-changjiang-road",
+      "stop_id": "cn-wuxi-south-changjiang-road-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:45"
+      ],
+      "last_train": [
+        "23:31"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-sumiao-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
       "station_id": "cn-wuxi-sumiao",
       "stop_id": "cn-wuxi-sumiao-3",
       "line_id": "cn-wuxi-line-3",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
       "pattern_id": "cn-wuxi-line-3-pattern-primary",
       "direction_type": "linear",
       "direction_label": "硕放机场方向",
@@ -2628,32 +2697,78 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-taihu-garden-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-taihu-garden",
-      "stop_id": "cn-wuxi-taihu-garden-3",
+      "id": "cn-wuxi-cn-wuxi-sunan-shuofang-international-airport-3-to-cn-wuxi-sumiao-3",
+      "station_id": "cn-wuxi-sunan-shuofang-international-airport",
+      "stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
       "line_id": "cn-wuxi-line-3",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
+      "destination_stop_id": "cn-wuxi-sumiao-3",
       "pattern_id": "cn-wuxi-line-3-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "硕放机场方向",
+      "direction_label": "苏庙方向",
       "first_train": [
-        "06:28"
+        "05:45"
       ],
       "last_train": [
-        "23:14"
+        "22:34"
       ],
       "extras": {
         "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
+        "direction": "up",
+        "destination_name": "苏庙",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-taihu-garden-3-to-cn-wuxi-sumiao-3",
-      "station_id": "cn-wuxi-taihu-garden",
-      "stop_id": "cn-wuxi-taihu-garden-3",
+      "id": "cn-wuxi-cn-wuxi-symphony-hall-4-to-cn-wuxi-liutan-4",
+      "station_id": "cn-wuxi-symphony-hall",
+      "stop_id": "cn-wuxi-symphony-hall-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-liutan-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "刘潭方向",
+      "first_train": [
+        "06:07"
+      ],
+      "last_train": [
+        "22:32"
+      ],
+      "extras": {
+        "line_short_name": "4",
+        "direction": "up",
+        "destination_name": "刘潭",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-symphony-hall-4-to-cn-wuxi-xishi-road-4",
+      "station_id": "cn-wuxi-symphony-hall",
+      "stop_id": "cn-wuxi-symphony-hall-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "锡士路方向",
+      "first_train": [
+        "06:48"
+      ],
+      "last_train": [
+        "23:17"
+      ],
+      "extras": {
+        "line_short_name": "4",
+        "direction": "down",
+        "destination_name": "锡士路",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-taihu-huayuan-3-to-cn-wuxi-sumiao-3",
+      "station_id": "cn-wuxi-taihu-huayuan",
+      "stop_id": "cn-wuxi-taihu-huayuan-3",
       "line_id": "cn-wuxi-line-3",
       "source_id": "baidu-transit",
       "destination_stop_id": "cn-wuxi-sumiao-3",
@@ -2670,6 +2785,29 @@
         "line_short_name": "3",
         "direction": "up",
         "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-taihu-huayuan-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-taihu-huayuan",
+      "stop_id": "cn-wuxi-taihu-huayuan-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:28"
+      ],
+      "last_train": [
+        "23:14"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -2858,29 +2996,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wangzhuang-road-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-wangzhuang-road",
-      "stop_id": "cn-wuxi-wangzhuang-road-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:32"
-      ],
-      "last_train": [
-        "23:18"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-wangzhuang-road-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-wangzhuang-road",
       "stop_id": "cn-wuxi-wangzhuang-road-3",
@@ -2904,12 +3019,35 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wuai-plaza-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-wangzhuang-road-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-wangzhuang-road",
+      "stop_id": "cn-wuxi-wangzhuang-road-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:32"
+      ],
+      "last_train": [
+        "23:18"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-wuai-plaza-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-wuai-plaza",
       "stop_id": "cn-wuxi-wuai-plaza-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -2973,15 +3111,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wudu-road-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-wudu-road-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-wudu-road",
       "stop_id": "cn-wuxi-wudu-road-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:37"
       ],
@@ -2991,7 +3129,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -3019,15 +3157,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wuhu-avenue-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-wuhu-avenue-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-wuhu-avenue",
       "stop_id": "cn-wuxi-wuhu-avenue-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:30"
       ],
@@ -3037,30 +3175,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
-      "id": "cn-wuxi-cn-wuxi-wuqiao-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-wuqiao",
-      "stop_id": "cn-wuxi-wuqiao-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:12"
-      ],
-      "last_train": [
-        "22:58"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -3088,12 +3203,35 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wuxi-east-railway-station-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-wuqiao-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-wuqiao",
+      "stop_id": "cn-wuxi-wuqiao-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:12"
+      ],
+      "last_train": [
+        "22:58"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-wuxi-east-railway-station-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-wuxi-east-railway-station",
       "stop_id": "cn-wuxi-wuxi-east-railway-station-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -3134,15 +3272,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wuxi-grand-theatre-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-wuxi-grand-theatre-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-wuxi-grand-theatre",
       "stop_id": "cn-wuxi-wuxi-grand-theatre-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:27"
       ],
@@ -3152,17 +3290,40 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wuxi-new-district-railway-station-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-wuxi-new-district-railway-station",
-      "stop_id": "cn-wuxi-wuxi-new-district-railway-station-3",
+      "id": "cn-wuxi-cn-wuxi-wuxi-new-district-station-3-to-cn-wuxi-sumiao-3",
+      "station_id": "cn-wuxi-wuxi-new-district-station",
+      "stop_id": "cn-wuxi-wuxi-new-district-station-3",
       "line_id": "cn-wuxi-line-3",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
+      "destination_stop_id": "cn-wuxi-sumiao-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "苏庙方向",
+      "first_train": [
+        "05:51"
+      ],
+      "last_train": [
+        "22:41"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "up",
+        "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-wuxi-new-district-station-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-wuxi-new-district-station",
+      "stop_id": "cn-wuxi-wuxi-new-district-station-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
       "pattern_id": "cn-wuxi-line-3-pattern-primary",
       "direction_type": "linear",
       "direction_label": "硕放机场方向",
@@ -3180,25 +3341,48 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wuxi-new-district-railway-station-3-to-cn-wuxi-sumiao-3",
-      "station_id": "cn-wuxi-wuxi-new-district-railway-station",
-      "stop_id": "cn-wuxi-wuxi-new-district-railway-station-3",
-      "line_id": "cn-wuxi-line-3",
+      "id": "cn-wuxi-cn-wuxi-wuxi-new-district-station-4-to-cn-wuxi-liutan-4",
+      "station_id": "cn-wuxi-wuxi-new-district-station",
+      "stop_id": "cn-wuxi-wuxi-new-district-station-4",
+      "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-sumiao-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "destination_stop_id": "cn-wuxi-liutan-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "苏庙方向",
+      "direction_label": "刘潭方向",
       "first_train": [
-        "05:51"
+        "06:02"
       ],
       "last_train": [
-        "22:41"
+        "22:27"
       ],
       "extras": {
-        "line_short_name": "3",
+        "line_short_name": "4",
         "direction": "up",
-        "destination_name": "苏庙",
+        "destination_name": "刘潭",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-wuxi-new-district-station-4-to-cn-wuxi-xishi-road-4",
+      "station_id": "cn-wuxi-wuxi-new-district-station",
+      "stop_id": "cn-wuxi-wuxi-new-district-station-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "锡士路方向",
+      "first_train": [
+        "06:53"
+      ],
+      "last_train": [
+        "23:24"
+      ],
+      "extras": {
+        "line_short_name": "4",
+        "direction": "down",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -3249,29 +3433,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wuxi-railway-station-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-wuxi-railway-station",
-      "stop_id": "cn-wuxi-wuxi-railway-station-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:16"
-      ],
-      "last_train": [
-        "23:02"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-wuxi-railway-station-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-wuxi-railway-station",
       "stop_id": "cn-wuxi-wuxi-railway-station-3",
@@ -3291,6 +3452,29 @@
         "line_short_name": "3",
         "direction": "up",
         "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-wuxi-railway-station-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-wuxi-railway-station",
+      "stop_id": "cn-wuxi-wuxi-railway-station-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:16"
+      ],
+      "last_train": [
+        "23:02"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -3318,15 +3502,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-wuxi-sports-center-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-wuxi-sports-center-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-wuxi-sports-center",
       "stop_id": "cn-wuxi-wuxi-sports-center-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:20"
       ],
@@ -3336,7 +3520,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -3364,6 +3548,29 @@
       }
     },
     {
+      "id": "cn-wuxi-cn-wuxi-wuxi-taihu-international-expo-center-4-to-cn-wuxi-xishi-road-4",
+      "station_id": "cn-wuxi-wuxi-taihu-international-expo-center",
+      "stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "锡士路方向",
+      "first_train": [
+        "06:41"
+      ],
+      "last_train": [
+        "23:10"
+      ],
+      "extras": {
+        "line_short_name": "4",
+        "direction": "down",
+        "destination_name": "锡士路",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
       "id": "cn-wuxi-cn-wuxi-xiajiabian-4-to-cn-wuxi-liutan-4",
       "station_id": "cn-wuxi-xiajiabian",
       "stop_id": "cn-wuxi-xiajiabian-4",
@@ -3387,15 +3594,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-xiajiabian-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-xiajiabian-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-xiajiabian",
       "stop_id": "cn-wuxi-xiajiabian-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:22"
       ],
@@ -3405,17 +3612,17 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-xiaotaoyuan-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-xiaotaoyuan-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-xiaotaoyuan",
       "stop_id": "cn-wuxi-xiaotaoyuan-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -3502,25 +3709,48 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-xinguang-road-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-xinguang-road",
-      "stop_id": "cn-wuxi-xinguang-road-3",
-      "line_id": "cn-wuxi-line-3",
+      "id": "cn-wuxi-cn-wuxi-xinan-4-to-cn-wuxi-liutan-4",
+      "station_id": "cn-wuxi-xinan",
+      "stop_id": "cn-wuxi-xinan-4",
+      "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "destination_stop_id": "cn-wuxi-liutan-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "硕放机场方向",
+      "direction_label": "刘潭方向",
       "first_train": [
-        "06:30"
+        "06:05"
       ],
       "last_train": [
-        "23:16"
+        "22:30"
       ],
       "extras": {
-        "line_short_name": "3",
+        "line_short_name": "4",
+        "direction": "up",
+        "destination_name": "刘潭",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-xinan-4-to-cn-wuxi-xishi-road-4",
+      "station_id": "cn-wuxi-xinan",
+      "stop_id": "cn-wuxi-xinan-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "锡士路方向",
+      "first_train": [
+        "06:50"
+      ],
+      "last_train": [
+        "23:20"
+      ],
+      "extras": {
+        "line_short_name": "4",
         "direction": "down",
-        "destination_name": "硕放机场",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -3548,6 +3778,52 @@
       }
     },
     {
+      "id": "cn-wuxi-cn-wuxi-xinguang-road-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-xinguang-road",
+      "stop_id": "cn-wuxi-xinguang-road-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:30"
+      ],
+      "last_train": [
+        "23:16"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-xishi-road-4-to-cn-wuxi-liutan-4",
+      "station_id": "cn-wuxi-xishi-road",
+      "stop_id": "cn-wuxi-xishi-road-4",
+      "line_id": "cn-wuxi-line-4",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-liutan-4",
+      "pattern_id": "cn-wuxi-line-4-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "刘潭方向",
+      "first_train": [
+        "06:00"
+      ],
+      "last_train": [
+        "22:25"
+      ],
+      "extras": {
+        "line_short_name": "4",
+        "direction": "up",
+        "destination_name": "刘潭",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
       "id": "cn-wuxi-cn-wuxi-xiyuanlong-4-to-cn-wuxi-liutan-4",
       "station_id": "cn-wuxi-xiyuanlong",
       "stop_id": "cn-wuxi-xiyuanlong-4",
@@ -3571,15 +3847,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-xiyuanlong-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-xiyuanlong-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-xiyuanlong",
       "stop_id": "cn-wuxi-xiyuanlong-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:18"
       ],
@@ -3589,7 +3865,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -3686,29 +3962,6 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-xufeng-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-xufeng",
-      "stop_id": "cn-wuxi-xufeng-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:26"
-      ],
-      "last_train": [
-        "23:12"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
       "id": "cn-wuxi-cn-wuxi-xufeng-3-to-cn-wuxi-sumiao-3",
       "station_id": "cn-wuxi-xufeng",
       "stop_id": "cn-wuxi-xufeng-3",
@@ -3728,6 +3981,29 @@
         "line_short_name": "3",
         "direction": "up",
         "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-xufeng-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-xufeng",
+      "stop_id": "cn-wuxi-xufeng-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:26"
+      ],
+      "last_train": [
+        "23:12"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -3824,12 +4100,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-yingbin-square-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-yingbin-square-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-yingbin-square",
       "stop_id": "cn-wuxi-yingbin-square-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -3870,12 +4146,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-yingyuehu-park-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-yingyuehu-park-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-yingyuehu-park",
       "stop_id": "cn-wuxi-yingyuehu-park-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -3916,12 +4192,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-yunlin-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-yunlin-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-yunlin",
       "stop_id": "cn-wuxi-yunlin-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -3962,12 +4238,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-zhaqiao-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-zhaqiao-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-zhaqiao",
       "stop_id": "cn-wuxi-zhaqiao-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",
@@ -4054,32 +4330,9 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-zhoujing-alley-3-to-cn-wuxi-shuofang-airport-3",
-      "station_id": "cn-wuxi-zhoujing-alley",
-      "stop_id": "cn-wuxi-zhoujing-alley-3",
-      "line_id": "cn-wuxi-line-3",
-      "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-shuofang-airport-3",
-      "pattern_id": "cn-wuxi-line-3-pattern-primary",
-      "direction_type": "linear",
-      "direction_label": "硕放机场方向",
-      "first_train": [
-        "06:39"
-      ],
-      "last_train": [
-        "23:26"
-      ],
-      "extras": {
-        "line_short_name": "3",
-        "direction": "down",
-        "destination_name": "硕放机场",
-        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
-      }
-    },
-    {
-      "id": "cn-wuxi-cn-wuxi-zhoujing-alley-3-to-cn-wuxi-sumiao-3",
-      "station_id": "cn-wuxi-zhoujing-alley",
-      "stop_id": "cn-wuxi-zhoujing-alley-3",
+      "id": "cn-wuxi-cn-wuxi-zhoujingxiang-3-to-cn-wuxi-sumiao-3",
+      "station_id": "cn-wuxi-zhoujingxiang",
+      "stop_id": "cn-wuxi-zhoujingxiang-3",
       "line_id": "cn-wuxi-line-3",
       "source_id": "baidu-transit",
       "destination_stop_id": "cn-wuxi-sumiao-3",
@@ -4096,6 +4349,29 @@
         "line_short_name": "3",
         "direction": "up",
         "destination_name": "苏庙",
+        "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
+      }
+    },
+    {
+      "id": "cn-wuxi-cn-wuxi-zhoujingxiang-3-to-cn-wuxi-sunan-shuofang-international-airport-3",
+      "station_id": "cn-wuxi-zhoujingxiang",
+      "stop_id": "cn-wuxi-zhoujingxiang-3",
+      "line_id": "cn-wuxi-line-3",
+      "source_id": "baidu-transit",
+      "destination_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
+      "pattern_id": "cn-wuxi-line-3-pattern-primary",
+      "direction_type": "linear",
+      "direction_label": "硕放机场方向",
+      "first_train": [
+        "06:39"
+      ],
+      "last_train": [
+        "23:26"
+      ],
+      "extras": {
+        "line_short_name": "3",
+        "direction": "down",
+        "destination_name": "硕放机场",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -4123,15 +4399,15 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-zhouxinyuan-4-to-cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "id": "cn-wuxi-cn-wuxi-zhouxinyuan-4-to-cn-wuxi-xishi-road-4",
       "station_id": "cn-wuxi-zhouxinyuan",
       "stop_id": "cn-wuxi-zhouxinyuan-4",
       "line_id": "cn-wuxi-line-4",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "destination_stop_id": "cn-wuxi-xishi-road-4",
       "pattern_id": "cn-wuxi-line-4-pattern-primary",
       "direction_type": "linear",
-      "direction_label": "博览中心方向",
+      "direction_label": "锡士路方向",
       "first_train": [
         "06:32"
       ],
@@ -4141,7 +4417,7 @@
       "extras": {
         "line_short_name": "4",
         "direction": "down",
-        "destination_name": "博览中心",
+        "destination_name": "锡士路",
         "source_note": "逐站首末班由百度路径规划 direction/v2/transit 实测采集（运营方官网只以图片发布时刻表，无结构化接口；本适配器不做 OCR）。已按线路过滤规划器返回的多条交路腿——否则同城换乘站会取到短交路列车的窗口。在官网 4 号线时刻表（18 站 × 双向 = 66 格）上逐格复核：66/66 与官方值相差不超过 2 分钟，其中 33 格完全一致。"
       }
     },
@@ -4192,12 +4468,12 @@
       }
     },
     {
-      "id": "cn-wuxi-cn-wuxi-zhuangqiao-2-to-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-cn-wuxi-zhuangqiao-2-to-cn-wuxi-meiyuankaiyuan-temple-2",
       "station_id": "cn-wuxi-zhuangqiao",
       "stop_id": "cn-wuxi-zhuangqiao-2",
       "line_id": "cn-wuxi-line-2",
       "source_id": "baidu-transit",
-      "destination_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "destination_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "pattern_id": "cn-wuxi-line-2-pattern-primary",
       "direction_type": "linear",
       "direction_label": "梅园开原寺方向",

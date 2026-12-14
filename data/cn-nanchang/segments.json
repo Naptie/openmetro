@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-nanchang",
-  "generated_at": "2026-10-23T12:35:48.347Z",
+  "generated_at": "2026-12-14T20:18:28.874Z",
   "source": [],
   "records": [
     {
@@ -54,11 +54,11 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-badashanren-3-cn-nanchang-shiyao-3",
+      "id": "cn-nanchang-seg-cn-nanchang-badashanren-memorial-3-cn-nanchang-shiyao-3",
       "line_id": "cn-nanchang-line-3",
-      "from_stop_id": "cn-nanchang-badashanren-3",
+      "from_stop_id": "cn-nanchang-badashanren-memorial-3",
       "to_stop_id": "cn-nanchang-shiyao-3",
-      "from_station_id": "cn-nanchang-badashanren",
+      "from_station_id": "cn-nanchang-badashanren-memorial",
       "to_station_id": "cn-nanchang-shiyao",
       "direction": "both",
       "travel_time_seconds": 180,
@@ -262,12 +262,12 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-dengbu-3-cn-nanchang-badashanren-3",
+      "id": "cn-nanchang-seg-cn-nanchang-dengbu-3-cn-nanchang-badashanren-memorial-3",
       "line_id": "cn-nanchang-line-3",
       "from_stop_id": "cn-nanchang-dengbu-3",
-      "to_stop_id": "cn-nanchang-badashanren-3",
+      "to_stop_id": "cn-nanchang-badashanren-memorial-3",
       "from_station_id": "cn-nanchang-dengbu",
-      "to_station_id": "cn-nanchang-badashanren",
+      "to_station_id": "cn-nanchang-badashanren-memorial",
       "direction": "both",
       "travel_time_seconds": 120,
       "travel_time_source": "source",
@@ -502,12 +502,12 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-guanshan-1-cn-nanchang-nanchang-gear-factory-1",
+      "id": "cn-nanchang-seg-cn-nanchang-guanshan-1-cn-nanchang-nanchanggear-factory-1",
       "line_id": "cn-nanchang-line-1",
       "from_stop_id": "cn-nanchang-guanshan-1",
-      "to_stop_id": "cn-nanchang-nanchang-gear-factory-1",
+      "to_stop_id": "cn-nanchang-nanchanggear-factory-1",
       "from_station_id": "cn-nanchang-guanshan",
-      "to_station_id": "cn-nanchang-nanchang-gear-factory",
+      "to_station_id": "cn-nanchang-nanchanggear-factory",
       "direction": "both",
       "travel_time_seconds": 120,
       "travel_time_source": "source",
@@ -726,11 +726,11 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-jiangling-3-cn-nanchang-jingjiashan-3",
+      "id": "cn-nanchang-seg-cn-nanchang-jiangling-motors-3-cn-nanchang-jingjiashan-3",
       "line_id": "cn-nanchang-line-3",
-      "from_stop_id": "cn-nanchang-jiangling-3",
+      "from_stop_id": "cn-nanchang-jiangling-motors-3",
       "to_stop_id": "cn-nanchang-jingjiashan-3",
-      "from_station_id": "cn-nanchang-jiangling",
+      "from_station_id": "cn-nanchang-jiangling-motors",
       "to_station_id": "cn-nanchang-jingjiashan",
       "direction": "both",
       "travel_time_seconds": 120,
@@ -774,12 +774,12 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-jingjiashan-3-cn-nanchang-shizijie-3",
+      "id": "cn-nanchang-seg-cn-nanchang-jingjiashan-3-cn-nanchang-shizi-street-3",
       "line_id": "cn-nanchang-line-3",
       "from_stop_id": "cn-nanchang-jingjiashan-3",
-      "to_stop_id": "cn-nanchang-shizijie-3",
+      "to_stop_id": "cn-nanchang-shizi-street-3",
       "from_station_id": "cn-nanchang-jingjiashan",
-      "to_station_id": "cn-nanchang-shizijie",
+      "to_station_id": "cn-nanchang-shizi-street",
       "direction": "both",
       "travel_time_seconds": 180,
       "travel_time_source": "source",
@@ -790,11 +790,11 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-jiulong-lake-south-2-cn-nanchang-civic-center-2",
+      "id": "cn-nanchang-seg-cn-nanchang-jiulonghu-lake-south-2-cn-nanchang-civic-center-2",
       "line_id": "cn-nanchang-line-2",
-      "from_stop_id": "cn-nanchang-jiulong-lake-south-2",
+      "from_stop_id": "cn-nanchang-jiulonghu-lake-south-2",
       "to_stop_id": "cn-nanchang-civic-center-2",
-      "from_station_id": "cn-nanchang-jiulong-lake-south",
+      "from_station_id": "cn-nanchang-jiulonghu-lake-south",
       "to_station_id": "cn-nanchang-civic-center",
       "direction": "both",
       "travel_time_seconds": 120,
@@ -817,6 +817,22 @@
       "travel_time_source": "source",
       "source_id": "ncmtr-route-planner",
       "distance_km": 3.069,
+      "extras": {
+        "distance_source": "baidu-transit-distance"
+      }
+    },
+    {
+      "id": "cn-nanchang-seg-cn-nanchang-l-yin-road-1-cn-nanchang-weidong-1",
+      "line_id": "cn-nanchang-line-1",
+      "from_stop_id": "cn-nanchang-l-yin-road-1",
+      "to_stop_id": "cn-nanchang-weidong-1",
+      "from_station_id": "cn-nanchang-l-yin-road",
+      "to_station_id": "cn-nanchang-weidong",
+      "direction": "both",
+      "travel_time_seconds": 120,
+      "travel_time_source": "source",
+      "source_id": "ncmtr-route-planner",
+      "distance_km": 1.175,
       "extras": {
         "distance_source": "baidu-transit-distance"
       }
@@ -966,22 +982,6 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-luyin-road-1-cn-nanchang-weidong-1",
-      "line_id": "cn-nanchang-line-1",
-      "from_stop_id": "cn-nanchang-luyin-road-1",
-      "to_stop_id": "cn-nanchang-weidong-1",
-      "from_station_id": "cn-nanchang-luyin-road",
-      "to_station_id": "cn-nanchang-weidong",
-      "direction": "both",
-      "travel_time_seconds": 120,
-      "travel_time_source": "source",
-      "source_id": "ncmtr-route-planner",
-      "distance_km": 1.175,
-      "extras": {
-        "distance_source": "baidu-transit-distance"
-      }
-    },
-    {
       "id": "cn-nanchang-seg-cn-nanchang-metro-central-1-cn-nanchang-qiushui-square-1",
       "line_id": "cn-nanchang-line-1",
       "from_stop_id": "cn-nanchang-metro-central-1",
@@ -1062,27 +1062,11 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-nanchang-gear-factory-1-cn-nanchang-fang-zhimin-avenue-1",
-      "line_id": "cn-nanchang-line-1",
-      "from_stop_id": "cn-nanchang-nanchang-gear-factory-1",
-      "to_stop_id": "cn-nanchang-fang-zhimin-avenue-1",
-      "from_station_id": "cn-nanchang-nanchang-gear-factory",
-      "to_station_id": "cn-nanchang-fang-zhimin-avenue",
-      "direction": "both",
-      "travel_time_seconds": 120,
-      "travel_time_source": "source",
-      "source_id": "ncmtr-route-planner",
-      "distance_km": 0.85,
-      "extras": {
-        "distance_source": "baidu-transit-distance"
-      }
-    },
-    {
-      "id": "cn-nanchang-seg-cn-nanchang-nanchang-middle-school-2-cn-nanchang-shengmi-2",
+      "id": "cn-nanchang-seg-cn-nanchang-nanchang-high-school-2-cn-nanchang-shengmi-2",
       "line_id": "cn-nanchang-line-2",
-      "from_stop_id": "cn-nanchang-nanchang-middle-school-2",
+      "from_stop_id": "cn-nanchang-nanchang-high-school-2",
       "to_stop_id": "cn-nanchang-shengmi-2",
-      "from_station_id": "cn-nanchang-nanchang-middle-school",
+      "from_station_id": "cn-nanchang-nanchang-high-school",
       "to_station_id": "cn-nanchang-shengmi",
       "direction": "both",
       "travel_time_seconds": 120,
@@ -1126,12 +1110,28 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-nanlu-2-cn-nanchang-nanchang-middle-school-2",
+      "id": "cn-nanchang-seg-cn-nanchang-nanchanggear-factory-1-cn-nanchang-fang-zhimin-avenue-1",
+      "line_id": "cn-nanchang-line-1",
+      "from_stop_id": "cn-nanchang-nanchanggear-factory-1",
+      "to_stop_id": "cn-nanchang-fang-zhimin-avenue-1",
+      "from_station_id": "cn-nanchang-nanchanggear-factory",
+      "to_station_id": "cn-nanchang-fang-zhimin-avenue",
+      "direction": "both",
+      "travel_time_seconds": 120,
+      "travel_time_source": "source",
+      "source_id": "ncmtr-route-planner",
+      "distance_km": 0.85,
+      "extras": {
+        "distance_source": "baidu-transit-distance"
+      }
+    },
+    {
+      "id": "cn-nanchang-seg-cn-nanchang-nanlu-2-cn-nanchang-nanchang-high-school-2",
       "line_id": "cn-nanchang-line-2",
       "from_stop_id": "cn-nanchang-nanlu-2",
-      "to_stop_id": "cn-nanchang-nanchang-middle-school-2",
+      "to_stop_id": "cn-nanchang-nanchang-high-school-2",
       "from_station_id": "cn-nanchang-nanlu",
-      "to_station_id": "cn-nanchang-nanchang-middle-school",
+      "to_station_id": "cn-nanchang-nanchang-high-school",
       "direction": "both",
       "travel_time_seconds": 60,
       "travel_time_source": "source",
@@ -1398,12 +1398,12 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-shengmi-2-cn-nanchang-jiulong-lake-south-2",
+      "id": "cn-nanchang-seg-cn-nanchang-shengmi-2-cn-nanchang-jiulonghu-lake-south-2",
       "line_id": "cn-nanchang-line-2",
       "from_stop_id": "cn-nanchang-shengmi-2",
-      "to_stop_id": "cn-nanchang-jiulong-lake-south-2",
+      "to_stop_id": "cn-nanchang-jiulonghu-lake-south-2",
       "from_station_id": "cn-nanchang-shengmi",
-      "to_station_id": "cn-nanchang-jiulong-lake-south",
+      "to_station_id": "cn-nanchang-jiulonghu-lake-south",
       "direction": "both",
       "travel_time_seconds": 120,
       "travel_time_source": "source",
@@ -1446,12 +1446,12 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-shiyao-3-cn-nanchang-jiangling-3",
+      "id": "cn-nanchang-seg-cn-nanchang-shiyao-3-cn-nanchang-jiangling-motors-3",
       "line_id": "cn-nanchang-line-3",
       "from_stop_id": "cn-nanchang-shiyao-3",
-      "to_stop_id": "cn-nanchang-jiangling-3",
+      "to_stop_id": "cn-nanchang-jiangling-motors-3",
       "from_station_id": "cn-nanchang-shiyao",
-      "to_station_id": "cn-nanchang-jiangling",
+      "to_station_id": "cn-nanchang-jiangling-motors",
       "direction": "both",
       "travel_time_seconds": 120,
       "travel_time_source": "source",
@@ -1462,11 +1462,11 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-shizijie-3-cn-nanchang-shengjin-pagoda-3",
+      "id": "cn-nanchang-seg-cn-nanchang-shizi-street-3-cn-nanchang-shengjin-pagoda-3",
       "line_id": "cn-nanchang-line-3",
-      "from_stop_id": "cn-nanchang-shizijie-3",
+      "from_stop_id": "cn-nanchang-shizi-street-3",
       "to_stop_id": "cn-nanchang-shengjin-pagoda-3",
-      "from_station_id": "cn-nanchang-shizijie",
+      "from_station_id": "cn-nanchang-shizi-street",
       "to_station_id": "cn-nanchang-shengjin-pagoda",
       "direction": "both",
       "travel_time_seconds": 120,
@@ -1510,12 +1510,12 @@
       }
     },
     {
-      "id": "cn-nanchang-seg-cn-nanchang-south-lushan-avenue-1-cn-nanchang-luyin-road-1",
+      "id": "cn-nanchang-seg-cn-nanchang-south-lushan-avenue-1-cn-nanchang-l-yin-road-1",
       "line_id": "cn-nanchang-line-1",
       "from_stop_id": "cn-nanchang-south-lushan-avenue-1",
-      "to_stop_id": "cn-nanchang-luyin-road-1",
+      "to_stop_id": "cn-nanchang-l-yin-road-1",
       "from_station_id": "cn-nanchang-south-lushan-avenue",
-      "to_station_id": "cn-nanchang-luyin-road",
+      "to_station_id": "cn-nanchang-l-yin-road",
       "direction": "both",
       "travel_time_seconds": 120,
       "travel_time_source": "source",

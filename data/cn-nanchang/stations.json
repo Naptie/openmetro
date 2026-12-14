@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/stations.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-nanchang",
-  "generated_at": "2026-10-23T12:35:48.342Z",
+  "generated_at": "2026-12-14T20:18:28.871Z",
   "source": [],
   "records": [
     {
@@ -155,11 +155,11 @@
       }
     },
     {
-      "id": "cn-nanchang-badashanren",
+      "id": "cn-nanchang-badashanren-memorial",
       "name": "八大山人",
       "names": {
         "zh": "八大山人",
-        "en": "Badashanren"
+        "en": "Badashanren Memorial"
       },
       "location": {
         "lon": 115.908447,
@@ -297,32 +297,23 @@
           "900000068673001"
         ],
         "exits": [
-          "1口",
-          "3口",
-          "3口",
-          "4口",
-          "4口"
+          "2-1号口",
+          "2-2号口",
+          "3号口",
+          "4号口"
         ],
         "bus_interchange": [
           {
-            "stop": "南镇谢村站",
-            "routes": "209路、802路"
+            "stop": "白马山地铁站",
+            "routes": "508路、望城新区需求响应式公交"
           },
           {
-            "stop": "青湖村站",
-            "routes": "12路、535路"
+            "stop": "白马山地铁站",
+            "routes": "望城新区需求响应式公交"
           },
           {
-            "stop": "上海北路国泰路口站",
-            "routes": "12路、535路"
-          },
-          {
-            "stop": "南大附中站（西）",
-            "routes": "535路"
-          },
-          {
-            "stop": "南大附中站（东）",
-            "routes": "535路、802路"
+            "stop": "白马山地铁站",
+            "routes": "望城新区需求响应式公交"
           }
         ],
         "location_source": "subway"
@@ -2389,11 +2380,11 @@
       }
     },
     {
-      "id": "cn-nanchang-jiangling",
+      "id": "cn-nanchang-jiangling-motors",
       "name": "江铃",
       "names": {
         "zh": "江铃",
-        "en": "Jiangling"
+        "en": "Jiangling Motors"
       },
       "location": {
         "lon": 115.907392,
@@ -2674,11 +2665,11 @@
       }
     },
     {
-      "id": "cn-nanchang-jiulong-lake-south",
+      "id": "cn-nanchang-jiulonghu-lake-south",
       "name": "九龙湖南",
       "names": {
         "zh": "九龙湖南",
-        "en": "Jiulong Lake South"
+        "en": "Jiulonghu Lake South"
       },
       "location": {
         "lon": 115.793412,
@@ -2781,6 +2772,112 @@
         "exits": [
           "3号口",
           "4号口"
+        ],
+        "location_source": "subway"
+      }
+    },
+    {
+      "id": "cn-nanchang-l-yin-road",
+      "name": "绿茵路",
+      "names": {
+        "zh": "绿茵路",
+        "en": "Lüyin Road"
+      },
+      "location": {
+        "lon": 115.858056,
+        "lat": 28.697587,
+        "crs": "gcj02"
+      },
+      "schematic": {
+        "x": 413,
+        "y": 454,
+        "crs": "schematic"
+      },
+      "status": "operating",
+      "source_ids": [
+        {
+          "source": "ncmtr-allline",
+          "id": "绿茵路站"
+        },
+        {
+          "source": "amap-subway-3601",
+          "id": "360100020431007"
+        }
+      ],
+      "extras": {
+        "pinyin": "LvYin Lu",
+        "official_name": "绿茵路站",
+        "official_station_codes": [
+          "360100020431007"
+        ],
+        "exits": [
+          "1号口",
+          "1号口",
+          "1号口",
+          "2号口",
+          "2号口",
+          "2号口",
+          "3号口",
+          "3号口",
+          "3号口",
+          "3号口",
+          "4号口",
+          "4号口",
+          "4号口"
+        ],
+        "bus_interchange": [
+          {
+            "stop": "红谷世纪花园D区",
+            "routes": "213路、214路区间车、228路、229路 269路"
+          },
+          {
+            "stop": "红谷滩新区管委会",
+            "routes": "258路、820短班、820长班"
+          },
+          {
+            "stop": "公安红谷滩分局",
+            "routes": "221路、252路、K252路"
+          },
+          {
+            "stop": "绿茵路地铁站西",
+            "routes": "228路、229路、213路、214路"
+          },
+          {
+            "stop": "红谷滩新区管委会",
+            "routes": "258路、820短班、820长班"
+          },
+          {
+            "stop": "新二中",
+            "routes": "229路、258路"
+          },
+          {
+            "stop": "凤凰中大道绿茵路口",
+            "routes": "820短班、820长班、258路"
+          },
+          {
+            "stop": "新二中",
+            "routes": "229路、258路"
+          },
+          {
+            "stop": "绿茵路地铁站西",
+            "routes": "228路、229路、213路、214路"
+          },
+          {
+            "stop": "沙井路绿茵路口",
+            "routes": "217路、22路、247路、257路、503路、512路、503路长班"
+          },
+          {
+            "stop": "凤凰大道绿茵路口",
+            "routes": "820短班、820长班"
+          },
+          {
+            "stop": "红谷世纪花园D区",
+            "routes": "213路、214路区间车、228路、229路、269路"
+          },
+          {
+            "stop": "金融大街",
+            "routes": "22路"
+          }
         ],
         "location_source": "subway"
       }
@@ -3295,112 +3392,6 @@
       }
     },
     {
-      "id": "cn-nanchang-luyin-road",
-      "name": "绿茵路",
-      "names": {
-        "zh": "绿茵路",
-        "en": "Luyin Road"
-      },
-      "location": {
-        "lon": 115.858056,
-        "lat": 28.697587,
-        "crs": "gcj02"
-      },
-      "schematic": {
-        "x": 413,
-        "y": 454,
-        "crs": "schematic"
-      },
-      "status": "operating",
-      "source_ids": [
-        {
-          "source": "ncmtr-allline",
-          "id": "绿茵路站"
-        },
-        {
-          "source": "amap-subway-3601",
-          "id": "360100020431007"
-        }
-      ],
-      "extras": {
-        "pinyin": "LvYin Lu",
-        "official_name": "绿茵路站",
-        "official_station_codes": [
-          "360100020431007"
-        ],
-        "exits": [
-          "1号口",
-          "1号口",
-          "1号口",
-          "2号口",
-          "2号口",
-          "2号口",
-          "3号口",
-          "3号口",
-          "3号口",
-          "3号口",
-          "4号口",
-          "4号口",
-          "4号口"
-        ],
-        "bus_interchange": [
-          {
-            "stop": "红谷世纪花园D区",
-            "routes": "213路、214路区间车、228路、229路 269路"
-          },
-          {
-            "stop": "红谷滩新区管委会",
-            "routes": "258路、820短班、820长班"
-          },
-          {
-            "stop": "公安红谷滩分局",
-            "routes": "221路、252路、K252路"
-          },
-          {
-            "stop": "绿茵路地铁站西",
-            "routes": "228路、229路、213路、214路"
-          },
-          {
-            "stop": "红谷滩新区管委会",
-            "routes": "258路、820短班、820长班"
-          },
-          {
-            "stop": "新二中",
-            "routes": "229路、258路"
-          },
-          {
-            "stop": "凤凰中大道绿茵路口",
-            "routes": "820短班、820长班、258路"
-          },
-          {
-            "stop": "新二中",
-            "routes": "229路、258路"
-          },
-          {
-            "stop": "绿茵路地铁站西",
-            "routes": "228路、229路、213路、214路"
-          },
-          {
-            "stop": "沙井路绿茵路口",
-            "routes": "217路、22路、247路、257路、503路、512路、503路长班"
-          },
-          {
-            "stop": "凤凰大道绿茵路口",
-            "routes": "820短班、820长班"
-          },
-          {
-            "stop": "红谷世纪花园D区",
-            "routes": "213路、214路区间车、228路、229路、269路"
-          },
-          {
-            "stop": "金融大街",
-            "routes": "22路"
-          }
-        ],
-        "location_source": "subway"
-      }
-    },
-    {
       "id": "cn-nanchang-maqiu",
       "name": "麻丘",
       "names": {
@@ -3789,72 +3780,11 @@
       }
     },
     {
-      "id": "cn-nanchang-nanchang-gear-factory",
-      "name": "南齿",
-      "names": {
-        "zh": "南齿",
-        "en": "Nanchang Gear Factory"
-      },
-      "location": {
-        "lon": 115.851141,
-        "lat": 28.765791,
-        "crs": "gcj02"
-      },
-      "schematic": {
-        "x": 148,
-        "y": 206,
-        "crs": "schematic"
-      },
-      "status": "operating",
-      "source_ids": [
-        {
-          "source": "ncmtr-allline",
-          "id": "南齿站"
-        },
-        {
-          "source": "amap-subway-3601",
-          "id": "360100020431031"
-        }
-      ],
-      "extras": {
-        "pinyin": "NanChi",
-        "official_name": "南齿站",
-        "official_station_codes": [
-          "360100020431031"
-        ],
-        "exits": [
-          "1号口",
-          "2号口",
-          "3号口",
-          "4号口"
-        ],
-        "bus_interchange": [
-          {
-            "stop": "南齿站",
-            "routes": "143路,882路,K210路,地铁接驳微循环线1"
-          },
-          {
-            "stop": "蛟桥",
-            "routes": "118路,131路(A线),131路(B线长班)131路(B线短班),131路(C线长班),132路，137路,210路"
-          },
-          {
-            "stop": "蛟桥",
-            "routes": "118路,131路(A线),131路(B线长班)131路(B线短班),131路(C线长班)，131路(C线短班),132路,137路,210路"
-          },
-          {
-            "stop": "南齿站",
-            "routes": "143路,882路,K210路,地铁接驳微循环线1"
-          }
-        ],
-        "location_source": "subway"
-      }
-    },
-    {
-      "id": "cn-nanchang-nanchang-middle-school",
+      "id": "cn-nanchang-nanchang-high-school",
       "name": "南昌中学",
       "names": {
         "zh": "南昌中学",
-        "en": "Nanchang Middle School"
+        "en": "Nanchang High School"
       },
       "location": {
         "lon": 115.789363,
@@ -3971,23 +3901,65 @@
         "official_station_codes": [
           "360100020563002"
         ],
+        "location_source": "subway"
+      }
+    },
+    {
+      "id": "cn-nanchang-nanchanggear-factory",
+      "name": "南齿",
+      "names": {
+        "zh": "南齿",
+        "en": "NanchangGear Factory"
+      },
+      "location": {
+        "lon": 115.851141,
+        "lat": 28.765791,
+        "crs": "gcj02"
+      },
+      "schematic": {
+        "x": 148,
+        "y": 206,
+        "crs": "schematic"
+      },
+      "status": "operating",
+      "source_ids": [
+        {
+          "source": "ncmtr-allline",
+          "id": "南齿站"
+        },
+        {
+          "source": "amap-subway-3601",
+          "id": "360100020431031"
+        }
+      ],
+      "extras": {
+        "pinyin": "NanChi",
+        "official_name": "南齿站",
+        "official_station_codes": [
+          "360100020431031"
+        ],
         "exits": [
-          "无",
-          "无",
-          "无"
+          "1号口",
+          "2号口",
+          "3号口",
+          "4号口"
         ],
         "bus_interchange": [
           {
-            "stop": "南昌西站公交东枢纽地面层",
-            "routes": "168路、886路、233路、39路短班、707路、522路、728路"
+            "stop": "南齿站",
+            "routes": "143路,882路,K210路,地铁接驳微循环线1"
           },
           {
-            "stop": "南昌西站公交西枢纽地面层",
-            "routes": "836路、863路、261路、50路、512路、880路、高铁巴士7线、高铁巴士8线、高铁巴士9线"
+            "stop": "蛟桥",
+            "routes": "118路,131路(A线),131路(B线长班)131路(B线短班),131路(C线长班),132路，137路,210路"
           },
           {
-            "stop": "南昌西站公交西枢纽负一层",
-            "routes": "136快线、708路、高铁巴士1线、高铁巴士4线、机场巴士3线、西客站至莲塘定制线"
+            "stop": "蛟桥",
+            "routes": "118路,131路(A线),131路(B线长班)131路(B线短班),131路(C线长班)，131路(C线短班),132路,137路,210路"
+          },
+          {
+            "stop": "南齿站",
+            "routes": "143路,882路,K210路,地铁接驳微循环线1"
           }
         ],
         "location_source": "subway"
@@ -5089,11 +5061,11 @@
       }
     },
     {
-      "id": "cn-nanchang-shizijie",
+      "id": "cn-nanchang-shizi-street",
       "name": "十字街",
       "names": {
         "zh": "十字街",
-        "en": "Shizijie"
+        "en": "Shizi Street"
       },
       "location": {
         "lon": 115.905827,

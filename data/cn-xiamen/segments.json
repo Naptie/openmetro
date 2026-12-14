@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-xiamen",
-  "generated_at": "2026-10-11T11:35:56.047Z",
+  "generated_at": "2026-12-14T20:44:23.812Z",
   "source": [
     {
-      "name": "Baidu Direction Lite transit",
-      "url": "https://api.map.baidu.com/directionlite/v1/transit",
-      "version": "1",
-      "retrieved_at": "2026-10-11T11:35:56.047Z",
+      "name": "Baidu Direction v2 transit",
+      "url": "https://api.map.baidu.com/direction/v2/transit",
+      "version": "2",
+      "retrieved_at": "2026-12-14T20:44:23.812Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -59,13 +59,17 @@
       "to_station_id": "cn-xiamen-xingbin",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 135,
-      "travel_time_source": "planner",
       "distance_km": 1.117,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 30.2,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 135,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-bingzhou-4-cn-xiamen-chengchang-4",
@@ -93,17 +97,13 @@
       "to_station_id": "cn-xiamen-gudishi",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.042,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 30.5,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-chengchang-4-cn-xiamen-hongkeng-4",
@@ -169,9 +169,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 32.9,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
+        "speed_kmh": 35.5,
+        "a_s_per_km": 38.2,
+        "b_s": 86.1,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 149,
@@ -186,13 +186,17 @@
       "to_station_id": "cn-xiamen-maluan-zhongxin",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 149,
-      "travel_time_source": "planner",
       "distance_km": 1.361,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 32.4,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 149,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-dongfu-2-cn-xiamen-dongyao-2",
@@ -207,9 +211,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 36.5,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
+        "speed_kmh": 48.1,
+        "a_s_per_km": 38.2,
+        "b_s": 86.1,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 180,
@@ -241,13 +245,17 @@
       "to_station_id": "cn-xiamen-guanren",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 206,
-      "travel_time_source": "planner",
       "distance_km": 1.901,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 36,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 206,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-dongyao-2-cn-xiamen-dingmei-2",
@@ -262,9 +270,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 32.5,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
+        "speed_kmh": 34.4,
+        "a_s_per_km": 38.2,
+        "b_s": 86.1,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 180,
@@ -279,17 +287,13 @@
       "to_station_id": "cn-xiamen-liangan-jinrong-zhongxin",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 60,
+      "travel_time_source": "planner",
       "distance_km": 0.696,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 26.7,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 60,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-gaoqi-1-cn-xiamen-jimei-xuecun-1",
@@ -334,13 +338,17 @@
       "to_station_id": "cn-xiamen-xinglinwan",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 195,
-      "travel_time_source": "planner",
       "distance_km": 1.906,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 36.1,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 195,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-guanxun-4-cn-xiamen-bingzhou-4",
@@ -351,13 +359,17 @@
       "to_station_id": "cn-xiamen-bingzhou",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 288,
-      "travel_time_source": "planner",
       "distance_km": 2.946,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 37,
+        "a_s_per_km": 93.9,
+        "b_s": 10,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 288,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-guanyinshan-2-cn-xiamen-dongzhai-2",
@@ -368,17 +380,13 @@
       "to_station_id": "cn-xiamen-dongzhai",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.637,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 25.8,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-gudishi-2-cn-xiamen-lingdou-2",
@@ -389,17 +397,13 @@
       "to_station_id": "cn-xiamen-lingdou",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.044,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 30.6,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-guluo-3-cn-xiamen-xiangan-shimin-gongyuan-3",
@@ -444,17 +448,13 @@
       "to_station_id": "cn-xiamen-haicangwan-gongyuan",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.182,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 31.8,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-haicang-xingzheng-zhongxin-2-cn-xiamen-haicang-shangwu-zhongxin-2",
@@ -465,17 +465,13 @@
       "to_station_id": "cn-xiamen-haicang-shangwu-zhongxin",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.973,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 29.9,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-haicangwan-gongyuan-2-cn-xiamen-youlun-zhongxin-2",
@@ -486,17 +482,13 @@
       "to_station_id": "cn-xiamen-youlun-zhongxin",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
       "distance_km": 2.719,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 37.4,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-hecuo-2-cn-xiamen-guanyinshan-2",
@@ -507,17 +499,13 @@
       "to_station_id": "cn-xiamen-guanyinshan",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.928,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 29.6,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-hongkeng-3-cn-xiamen-linqian-3",
@@ -545,17 +533,13 @@
       "to_station_id": "cn-xiamen-qianwu",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 306,
+      "travel_time_source": "planner",
       "distance_km": 2.979,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 37,
-        "a_s_per_km": 90.7,
-        "b_s": 20.1,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 306,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-houcun-3-cn-xiamen-caicuo-3",
@@ -587,17 +571,13 @@
       "to_station_id": "cn-xiamen-caitang",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.826,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 28.3,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-houxi-4-cn-xiamen-xiamen-beizhan-4",
@@ -608,13 +588,17 @@
       "to_station_id": "cn-xiamen-xiamen-beizhan",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 278,
-      "travel_time_source": "planner",
       "distance_km": 2.849,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 36.9,
+        "a_s_per_km": 93.9,
+        "b_s": 10,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 278,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-huarong-lu-3-cn-xiamen-huojuyuan-3",
@@ -676,17 +660,13 @@
       "to_station_id": "cn-xiamen-tiyuzhongxin",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.187,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 31.7,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-huli-chuangxinyuan-3-cn-xiamen-wuyuan-wan-3",
@@ -782,17 +762,13 @@
       "to_station_id": "cn-xiamen-houpu",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.851,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 28.6,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-jianye-lu-2-cn-xiamen-hubin-zhonglu-2",
@@ -803,17 +779,13 @@
       "to_station_id": "cn-xiamen-hubin-zhonglu",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.155,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 31.5,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-jiao-meidong-6-cn-xiamen-yinong-6",
@@ -824,13 +796,17 @@
       "to_station_id": "cn-xiamen-yinong",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 306,
-      "travel_time_source": "planner",
       "distance_km": 2.915,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 39.9,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 306,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-jiaohai-lu-6-cn-xiamen-jiao-meidong-6",
@@ -926,13 +902,17 @@
       "to_station_id": "cn-xiamen-houxi",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 165,
-      "travel_time_source": "planner",
       "distance_km": 1.485,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 35.9,
+        "a_s_per_km": 93.9,
+        "b_s": 10,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 167,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-jimei-xuecun-1-cn-xiamen-yuanboyuan-1",
@@ -977,17 +957,13 @@
       "to_station_id": "cn-xiamen-wutong",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.818,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 28.3,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-lianhua-lukou-1-cn-xiamen-lvcuo-1",
@@ -1015,13 +991,17 @@
       "to_station_id": "cn-xiamen-dingmei",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 195,
-      "travel_time_source": "planner",
       "distance_km": 1.746,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 35.1,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 195,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-lingdou-2-cn-xiamen-ruanjianyuan-erqi-2",
@@ -1032,17 +1012,13 @@
       "to_station_id": "cn-xiamen-ruanjianyuan-erqi",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.219,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 31.8,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-linqian-3-cn-xiamen-guluo-3",
@@ -1087,17 +1063,13 @@
       "to_station_id": "cn-xiamen-jiangtou",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.023,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 30.4,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-maluan-zhongxin-2-cn-xiamen-xinyang-dadao-2",
@@ -1112,9 +1084,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 32.1,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
+        "speed_kmh": 33.6,
+        "a_s_per_km": 38.2,
+        "b_s": 86.1,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 180,
@@ -1129,13 +1101,17 @@
       "to_station_id": "cn-xiamen-xibin",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 426,
-      "travel_time_source": "planner",
       "distance_km": 3.919,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 42.1,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 426,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-maqing-lu-2-cn-xiamen-haicang-xingzheng-zhongxin-2",
@@ -1146,17 +1122,13 @@
       "to_station_id": "cn-xiamen-haicang-xingzheng-zhongxin",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.767,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 27.6,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-neimao-6-cn-xiamen-dongren-6",
@@ -1167,13 +1139,17 @@
       "to_station_id": "cn-xiamen-dongren",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 116,
-      "travel_time_source": "planner",
       "distance_km": 0.892,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 27.4,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 116,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-pubian-3-cn-xiamen-houcun-3",
@@ -1222,17 +1198,13 @@
       "to_station_id": "cn-xiamen-hecuo",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.921,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 29.3,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-shidi-gongyuan-2-cn-xiamen-zhongzhai-2",
@@ -1243,17 +1215,13 @@
       "to_station_id": "cn-xiamen-zhongzhai",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.351,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 32.6,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-tangbian-1-cn-xiamen-huojuyuan-1",
@@ -1302,9 +1270,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 34.7,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
+        "speed_kmh": 41.1,
+        "a_s_per_km": 38.2,
+        "b_s": 86.1,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 120,
@@ -1319,17 +1287,13 @@
       "to_station_id": "cn-xiamen-yuxiu-donglu",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.762,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 27.7,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-tiyuzhongxin-3-cn-xiamen-rencai-zhongxin-3",
@@ -1357,17 +1321,13 @@
       "to_station_id": "cn-xiamen-maqing-lu",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 300,
+      "travel_time_source": "planner",
       "distance_km": 3.921,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 38.9,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 300,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-wenpu-lu-6-cn-xiamen-jiaohai-lu-6",
@@ -1429,17 +1389,13 @@
       "to_station_id": "cn-xiamen-shidi-gongyuan",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.812,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 28.1,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-wuyuan-wan-3-cn-xiamen-guoji-bolan-zhongxin-3",
@@ -1488,13 +1444,17 @@
       "to_station_id": "cn-xiamen-guanxun",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 709,
-      "travel_time_source": "planner",
       "distance_km": 7.751,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 37.8,
+        "a_s_per_km": 93.9,
+        "b_s": 10,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 709,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-xiamen-huochezhan-3-cn-xiamen-hubin-donglu-3",
@@ -1556,13 +1516,17 @@
       "to_station_id": "cn-xiamen-beitou",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 117,
-      "travel_time_source": "planner",
       "distance_km": 0.927,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 28,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 117,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-xinan-2-cn-xiamen-wengjiao-lu-2",
@@ -1573,17 +1537,13 @@
       "to_station_id": "cn-xiamen-wengjiao-lu",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.009,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 30.3,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-xingbin-6-cn-xiamen-neimao-6",
@@ -1594,13 +1554,17 @@
       "to_station_id": "cn-xiamen-neimao",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 105,
-      "travel_time_source": "planner",
       "distance_km": 0.806,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 26.1,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 105,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-xingjin-lu-1-cn-xiamen-guanren-1",
@@ -1649,9 +1613,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 30.9,
-        "a_s_per_km": 95.7,
-        "b_s": 32,
+        "speed_kmh": 33.9,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 177,
@@ -1666,17 +1630,13 @@
       "to_station_id": "cn-xiamen-xinan",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.289,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 32.5,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-yinong-6-cn-xiamen-lindai-6",
@@ -1687,13 +1647,17 @@
       "to_station_id": "cn-xiamen-lindai",
       "direction": "both",
       "source_id": "amap-subway-3502",
-      "travel_time_seconds": 137,
-      "travel_time_source": "planner",
       "distance_km": 1.206,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 31,
+        "a_s_per_km": 72.2,
+        "b_s": 52.5,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 137,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-youlun-zhongxin-2-cn-xiamen-jianye-lu-2",
@@ -1704,17 +1668,13 @@
       "to_station_id": "cn-xiamen-jianye-lu",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
       "distance_km": 1.006,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 30.2,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-yuanboyuan-1-cn-xiamen-xinglincun-1",
@@ -1742,17 +1702,13 @@
       "to_station_id": "cn-xiamen-lvcuo",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.613,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 34.2,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-xiamen-seg-cn-xiamen-zhenhai-lu-1-cn-xiamen-zhongshan-gongyuan-1",
@@ -1797,17 +1753,16 @@
       "to_station_id": "cn-xiamen-wuyuan-wan",
       "direction": "both",
       "source_id": "amap-subway-3502",
+      "travel_time_seconds": 60,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-xiamen-cn-xiamen-wuyuan-wan-2-up",
+        "cn-xiamen-cn-xiamen-zhongzhai-2-up"
+      ],
       "distance_km": 1.126,
       "extras": {
-        "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 31.2,
-        "a_s_per_km": 83.3,
-        "b_s": 36,
-        "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+        "distance_source": "haversine"
+      }
     }
   ]
 }

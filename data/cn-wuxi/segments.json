@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-wuxi",
-  "generated_at": "2026-10-23T21:35:48.668Z",
+  "generated_at": "2026-12-14T20:40:01.651Z",
   "source": [
     {
       "name": "Baidu Direction v2 transit",
       "url": "https://api.map.baidu.com/direction/v2/transit",
       "version": "2",
-      "retrieved_at": "2026-10-23T21:35:48.668Z",
+      "retrieved_at": "2026-12-14T20:40:01.651Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -92,7 +92,7 @@
       "from_station_id": "cn-wuxi-civic-center",
       "to_station_id": "cn-wuxi-wudu-road",
       "direction": "both",
-      "distance_km": 1.099,
+      "distance_km": 1.1,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -143,7 +143,7 @@
       "from_station_id": "cn-wuxi-dongfeng",
       "to_station_id": "cn-wuxi-xufeng",
       "direction": "both",
-      "distance_km": 0.956,
+      "distance_km": 0.955,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -187,6 +187,23 @@
       "travel_time_source": "planner"
     },
     {
+      "id": "cn-wuxi-seg-cn-wuxi-east-gaolang-road-3-cn-wuxi-zhoujingxiang-3",
+      "line_id": "cn-wuxi-line-3",
+      "from_stop_id": "cn-wuxi-east-gaolang-road-3",
+      "to_stop_id": "cn-wuxi-zhoujingxiang-3",
+      "from_station_id": "cn-wuxi-east-gaolang-road",
+      "to_station_id": "cn-wuxi-zhoujingxiang",
+      "direction": "both",
+      "distance_km": 1.416,
+      "extras": {
+        "distance_source": "baidu-transit-distance",
+        "planner_time_source": "baidu-transit"
+      },
+      "source_id": "amap-subway-3202",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner"
+    },
+    {
       "id": "cn-wuxi-seg-cn-wuxi-fengrun-road-4-cn-wuxi-wuxi-taihu-international-expo-center-4",
       "line_id": "cn-wuxi-line-4",
       "from_stop_id": "cn-wuxi-fengrun-road-4",
@@ -197,31 +214,10 @@
       "distance_km": 1.036,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 29.8,
-        "a_s_per_km": 55.6,
-        "b_s": 67.8,
         "planner_time_source": "baidu-transit"
       },
       "source_id": "amap-subway-3202",
       "travel_time_seconds": 120,
-      "travel_time_source": "planner"
-    },
-    {
-      "id": "cn-wuxi-seg-cn-wuxi-gaolang-east-road-3-cn-wuxi-zhoujing-alley-3",
-      "line_id": "cn-wuxi-line-3",
-      "from_stop_id": "cn-wuxi-gaolang-east-road-3",
-      "to_stop_id": "cn-wuxi-zhoujing-alley-3",
-      "from_station_id": "cn-wuxi-gaolang-east-road",
-      "to_station_id": "cn-wuxi-zhoujing-alley",
-      "direction": "both",
-      "distance_km": 1.416,
-      "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
-      },
-      "source_id": "amap-subway-3202",
-      "travel_time_seconds": 180,
       "travel_time_source": "planner"
     },
     {
@@ -321,7 +317,7 @@
       "from_station_id": "cn-wuxi-heliekou",
       "to_station_id": "cn-wuxi-xiyuanlong",
       "direction": "both",
-      "distance_km": 1.468,
+      "distance_km": 1.469,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -331,12 +327,12 @@
       "travel_time_source": "planner"
     },
     {
-      "id": "cn-wuxi-seg-cn-wuxi-huangshan-road-3-cn-wuxi-gaolang-east-road-3",
+      "id": "cn-wuxi-seg-cn-wuxi-huangshan-road-3-cn-wuxi-east-gaolang-road-3",
       "line_id": "cn-wuxi-line-3",
       "from_stop_id": "cn-wuxi-huangshan-road-3",
-      "to_stop_id": "cn-wuxi-gaolang-east-road-3",
+      "to_stop_id": "cn-wuxi-east-gaolang-road-3",
       "from_station_id": "cn-wuxi-huangshan-road",
-      "to_station_id": "cn-wuxi-gaolang-east-road",
+      "to_station_id": "cn-wuxi-east-gaolang-road",
       "direction": "both",
       "distance_km": 0.931,
       "extras": {
@@ -373,6 +369,23 @@
       "to_station_id": "cn-wuxi-yangming",
       "direction": "both",
       "distance_km": 1.612,
+      "extras": {
+        "distance_source": "baidu-transit-distance",
+        "planner_time_source": "baidu-transit"
+      },
+      "source_id": "amap-subway-3202",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner"
+    },
+    {
+      "id": "cn-wuxi-seg-cn-wuxi-huazhuang-4-cn-wuxi-symphony-hall-4",
+      "line_id": "cn-wuxi-line-4",
+      "from_stop_id": "cn-wuxi-huazhuang-4",
+      "to_stop_id": "cn-wuxi-symphony-hall-4",
+      "from_station_id": "cn-wuxi-huazhuang",
+      "to_station_id": "cn-wuxi-symphony-hall",
+      "direction": "both",
+      "distance_km": 1.519,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -474,7 +487,7 @@
       "from_station_id": "cn-wuxi-jinghai",
       "to_station_id": "cn-wuxi-dongfeng",
       "direction": "both",
-      "distance_km": 1.102,
+      "distance_km": 1.103,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -542,7 +555,7 @@
       "from_station_id": "cn-wuxi-lihudaqiao",
       "to_station_id": "cn-wuxi-wuxi-grand-theatre",
       "direction": "both",
-      "distance_km": 2.075,
+      "distance_km": 2.074,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -729,7 +742,7 @@
       "from_station_id": "cn-wuxi-qianqiao",
       "to_station_id": "cn-wuxi-longshanshao",
       "direction": "both",
-      "distance_km": 1.464,
+      "distance_km": 1.463,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -780,7 +793,7 @@
       "from_station_id": "cn-wuxi-qingshanwan-rongjun-hospital",
       "to_station_id": "cn-wuxi-heliekou",
       "direction": "both",
-      "distance_km": 1.176,
+      "distance_km": 1.175,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -807,12 +820,12 @@
       "travel_time_source": "planner"
     },
     {
-      "id": "cn-wuxi-seg-cn-wuxi-rongxiang-2-cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "id": "cn-wuxi-seg-cn-wuxi-rongxiang-2-cn-wuxi-meiyuankaiyuan-temple-2",
       "line_id": "cn-wuxi-line-2",
       "from_stop_id": "cn-wuxi-rongxiang-2",
-      "to_stop_id": "cn-wuxi-meiyuan-kaiyuan-temple-2",
+      "to_stop_id": "cn-wuxi-meiyuankaiyuan-temple-2",
       "from_station_id": "cn-wuxi-rongxiang",
-      "to_station_id": "cn-wuxi-meiyuan-kaiyuan-temple",
+      "to_station_id": "cn-wuxi-meiyuankaiyuan-temple",
       "direction": "both",
       "distance_km": 1.825,
       "extras": {
@@ -821,6 +834,23 @@
         "speed_kmh": 39.8,
         "a_s_per_km": 63.4,
         "b_s": 49.1,
+        "planner_time_source": "baidu-transit"
+      },
+      "source_id": "amap-subway-3202",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner"
+    },
+    {
+      "id": "cn-wuxi-seg-cn-wuxi-ruijing-road-4-cn-wuxi-huazhuang-4",
+      "line_id": "cn-wuxi-line-4",
+      "from_stop_id": "cn-wuxi-ruijing-road-4",
+      "to_stop_id": "cn-wuxi-huazhuang-4",
+      "from_station_id": "cn-wuxi-ruijing-road",
+      "to_station_id": "cn-wuxi-huazhuang",
+      "direction": "both",
+      "distance_km": 0.908,
+      "extras": {
+        "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
       },
       "source_id": "amap-subway-3202",
@@ -947,20 +977,20 @@
       "travel_time_source": "planner"
     },
     {
-      "id": "cn-wuxi-seg-cn-wuxi-south-changjiang-road-3-cn-wuxi-shuofang-airport-3",
+      "id": "cn-wuxi-seg-cn-wuxi-south-changjiang-road-3-cn-wuxi-sunan-shuofang-international-airport-3",
       "line_id": "cn-wuxi-line-3",
       "from_stop_id": "cn-wuxi-south-changjiang-road-3",
-      "to_stop_id": "cn-wuxi-shuofang-airport-3",
+      "to_stop_id": "cn-wuxi-sunan-shuofang-international-airport-3",
       "from_station_id": "cn-wuxi-south-changjiang-road",
-      "to_station_id": "cn-wuxi-shuofang-airport",
+      "to_station_id": "cn-wuxi-sunan-shuofang-international-airport",
       "direction": "both",
-      "distance_km": 3.334,
+      "distance_km": 3.335,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 47.3,
-        "a_s_per_km": 55.5,
-        "b_s": 68.9,
+        "speed_kmh": 44.8,
+        "a_s_per_km": 62,
+        "b_s": 61.2,
         "planner_time_source": "baidu-transit"
       },
       "source_id": "amap-subway-3202",
@@ -975,7 +1005,7 @@
       "from_station_id": "cn-wuxi-sumiao",
       "to_station_id": "cn-wuxi-qianqiao",
       "direction": "both",
-      "distance_km": 1.293,
+      "distance_km": 1.294,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -985,11 +1015,28 @@
       "travel_time_source": "planner"
     },
     {
-      "id": "cn-wuxi-seg-cn-wuxi-taihu-garden-3-cn-wuxi-xinguang-road-3",
+      "id": "cn-wuxi-seg-cn-wuxi-symphony-hall-4-cn-wuxi-xinan-4",
+      "line_id": "cn-wuxi-line-4",
+      "from_stop_id": "cn-wuxi-symphony-hall-4",
+      "to_stop_id": "cn-wuxi-xinan-4",
+      "from_station_id": "cn-wuxi-symphony-hall",
+      "to_station_id": "cn-wuxi-xinan",
+      "direction": "both",
+      "distance_km": 1.315,
+      "extras": {
+        "distance_source": "baidu-transit-distance",
+        "planner_time_source": "baidu-transit"
+      },
+      "source_id": "amap-subway-3202",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner"
+    },
+    {
+      "id": "cn-wuxi-seg-cn-wuxi-taihu-huayuan-3-cn-wuxi-xinguang-road-3",
       "line_id": "cn-wuxi-line-3",
-      "from_stop_id": "cn-wuxi-taihu-garden-3",
+      "from_stop_id": "cn-wuxi-taihu-huayuan-3",
       "to_stop_id": "cn-wuxi-xinguang-road-3",
-      "from_station_id": "cn-wuxi-taihu-garden",
+      "from_station_id": "cn-wuxi-taihu-huayuan",
       "to_station_id": "cn-wuxi-xinguang-road",
       "direction": "both",
       "distance_km": 1.348,
@@ -1128,7 +1175,7 @@
       "from_station_id": "cn-wuxi-wuhu-avenue",
       "to_station_id": "cn-wuxi-zhouxinyuan",
       "direction": "both",
-      "distance_km": 1.683,
+      "distance_km": 1.682,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -1203,7 +1250,7 @@
       "from_station_id": "cn-wuxi-wuxi-grand-theatre",
       "to_station_id": "cn-wuxi-wuhu-avenue",
       "direction": "both",
-      "distance_km": 1.186,
+      "distance_km": 1.187,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -1213,16 +1260,37 @@
       "travel_time_source": "planner"
     },
     {
-      "id": "cn-wuxi-seg-cn-wuxi-wuxi-new-district-railway-station-3-cn-wuxi-south-changjiang-road-3",
+      "id": "cn-wuxi-seg-cn-wuxi-wuxi-new-district-station-3-cn-wuxi-south-changjiang-road-3",
       "line_id": "cn-wuxi-line-3",
-      "from_stop_id": "cn-wuxi-wuxi-new-district-railway-station-3",
+      "from_stop_id": "cn-wuxi-wuxi-new-district-station-3",
       "to_stop_id": "cn-wuxi-south-changjiang-road-3",
-      "from_station_id": "cn-wuxi-wuxi-new-district-railway-station",
+      "from_station_id": "cn-wuxi-wuxi-new-district-station",
       "to_station_id": "cn-wuxi-south-changjiang-road",
       "direction": "both",
-      "distance_km": 1.526,
+      "distance_km": 1.222,
       "extras": {
         "distance_source": "baidu-transit-distance",
+        "planner_time_source": "baidu-transit"
+      },
+      "source_id": "amap-subway-3202",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner"
+    },
+    {
+      "id": "cn-wuxi-seg-cn-wuxi-wuxi-new-district-station-4-cn-wuxi-xishi-road-4",
+      "line_id": "cn-wuxi-line-4",
+      "from_stop_id": "cn-wuxi-wuxi-new-district-station-4",
+      "to_stop_id": "cn-wuxi-xishi-road-4",
+      "from_station_id": "cn-wuxi-wuxi-new-district-station",
+      "to_station_id": "cn-wuxi-xishi-road",
+      "direction": "both",
+      "distance_km": 0.979,
+      "extras": {
+        "distance_source": "baidu-transit-distance",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 29.9,
+        "a_s_per_km": 68.7,
+        "b_s": 50.9,
         "planner_time_source": "baidu-transit"
       },
       "source_id": "amap-subway-3202",
@@ -1281,6 +1349,23 @@
       "travel_time_source": "planner"
     },
     {
+      "id": "cn-wuxi-seg-cn-wuxi-wuxi-taihu-international-expo-center-4-cn-wuxi-ruijing-road-4",
+      "line_id": "cn-wuxi-line-4",
+      "from_stop_id": "cn-wuxi-wuxi-taihu-international-expo-center-4",
+      "to_stop_id": "cn-wuxi-ruijing-road-4",
+      "from_station_id": "cn-wuxi-wuxi-taihu-international-expo-center",
+      "to_station_id": "cn-wuxi-ruijing-road",
+      "direction": "both",
+      "distance_km": 1.248,
+      "extras": {
+        "distance_source": "baidu-transit-distance",
+        "planner_time_source": "baidu-transit"
+      },
+      "source_id": "amap-subway-3202",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner"
+    },
+    {
       "id": "cn-wuxi-seg-cn-wuxi-xiajiabian-4-cn-wuxi-lihudaqiao-4",
       "line_id": "cn-wuxi-line-4",
       "from_stop_id": "cn-wuxi-xiajiabian-4",
@@ -1329,6 +1414,23 @@
       },
       "source_id": "amap-subway-3202",
       "travel_time_seconds": 240,
+      "travel_time_source": "planner"
+    },
+    {
+      "id": "cn-wuxi-seg-cn-wuxi-xinan-4-cn-wuxi-wuxi-new-district-station-4",
+      "line_id": "cn-wuxi-line-4",
+      "from_stop_id": "cn-wuxi-xinan-4",
+      "to_stop_id": "cn-wuxi-wuxi-new-district-station-4",
+      "from_station_id": "cn-wuxi-xinan",
+      "to_station_id": "cn-wuxi-wuxi-new-district-station",
+      "direction": "both",
+      "distance_km": 2.057,
+      "extras": {
+        "distance_source": "baidu-transit-distance",
+        "planner_time_source": "baidu-transit"
+      },
+      "source_id": "amap-subway-3202",
+      "travel_time_seconds": 180,
       "travel_time_source": "planner"
     },
     {
@@ -1400,12 +1502,12 @@
       "travel_time_source": "planner"
     },
     {
-      "id": "cn-wuxi-seg-cn-wuxi-xufeng-3-cn-wuxi-taihu-garden-3",
+      "id": "cn-wuxi-seg-cn-wuxi-xufeng-3-cn-wuxi-taihu-huayuan-3",
       "line_id": "cn-wuxi-line-3",
       "from_stop_id": "cn-wuxi-xufeng-3",
-      "to_stop_id": "cn-wuxi-taihu-garden-3",
+      "to_stop_id": "cn-wuxi-taihu-huayuan-3",
       "from_station_id": "cn-wuxi-xufeng",
-      "to_station_id": "cn-wuxi-taihu-garden",
+      "to_station_id": "cn-wuxi-taihu-huayuan",
       "direction": "both",
       "distance_km": 1.063,
       "extras": {
@@ -1557,12 +1659,12 @@
       "travel_time_source": "planner"
     },
     {
-      "id": "cn-wuxi-seg-cn-wuxi-zhoujing-alley-3-cn-wuxi-wuxi-new-district-railway-station-3",
+      "id": "cn-wuxi-seg-cn-wuxi-zhoujingxiang-3-cn-wuxi-wuxi-new-district-station-3",
       "line_id": "cn-wuxi-line-3",
-      "from_stop_id": "cn-wuxi-zhoujing-alley-3",
-      "to_stop_id": "cn-wuxi-wuxi-new-district-railway-station-3",
-      "from_station_id": "cn-wuxi-zhoujing-alley",
-      "to_station_id": "cn-wuxi-wuxi-new-district-railway-station",
+      "from_stop_id": "cn-wuxi-zhoujingxiang-3",
+      "to_stop_id": "cn-wuxi-wuxi-new-district-station-3",
+      "from_station_id": "cn-wuxi-zhoujingxiang",
+      "to_station_id": "cn-wuxi-wuxi-new-district-station",
       "direction": "both",
       "distance_km": 1.838,
       "extras": {

@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-nanning",
-  "generated_at": "2026-10-24T10:21:52.325Z",
+  "generated_at": "2026-12-14T20:17:26.437Z",
   "source": [
     {
       "name": "Baidu Direction v2 transit",
       "url": "https://api.map.baidu.com/direction/v2/transit",
       "version": "2",
-      "retrieved_at": "2026-10-24T10:21:52.325Z",
+      "retrieved_at": "2026-12-14T20:17:26.437Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -326,11 +326,11 @@
       "distance_km": 0.659
     },
     {
-      "id": "cn-nanning-seg-cn-nanning-dongfenglu-2-cn-nanning-yuling-lu-2",
+      "id": "cn-nanning-seg-cn-nanning-dongfeng-lu-2-cn-nanning-yuling-lu-2",
       "line_id": "cn-nanning-line-2",
-      "from_stop_id": "cn-nanning-dongfenglu-2",
+      "from_stop_id": "cn-nanning-dongfeng-lu-2",
       "to_stop_id": "cn-nanning-yuling-lu-2",
-      "from_station_id": "cn-nanning-dongfenglu",
+      "from_station_id": "cn-nanning-dongfeng-lu",
       "to_station_id": "cn-nanning-yuling-lu",
       "direction": "both",
       "source_id": "nngdjt-subway-page",
@@ -448,6 +448,23 @@
       "distance_km": 0.667
     },
     {
+      "id": "cn-nanning-seg-cn-nanning-guangxi-minzu-university-1-cn-nanning-xixiangtang-coach-station-1",
+      "line_id": "cn-nanning-line-1",
+      "from_stop_id": "cn-nanning-guangxi-minzu-university-1",
+      "to_stop_id": "cn-nanning-xixiangtang-coach-station-1",
+      "from_station_id": "cn-nanning-guangxi-minzu-university",
+      "to_station_id": "cn-nanning-xixiangtang-coach-station",
+      "direction": "both",
+      "source_id": "nngdjt-subway-page",
+      "extras": {
+        "distance_source": "baidu-transit-distance",
+        "planner_time_source": "baidu-transit"
+      },
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 1.441
+    },
+    {
       "id": "cn-nanning-seg-cn-nanning-guangxi-planning-exhibition-hall-3-cn-nanning-qingge-lu-3",
       "line_id": "cn-nanning-line-3",
       "from_stop_id": "cn-nanning-guangxi-planning-exhibition-hall-3",
@@ -531,23 +548,6 @@
       "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "distance_km": 1.412
-    },
-    {
-      "id": "cn-nanning-seg-cn-nanning-guangxi-university-for-nationalites-1-cn-nanning-xixiangtang-coach-station-1",
-      "line_id": "cn-nanning-line-1",
-      "from_stop_id": "cn-nanning-guangxi-university-for-nationalites-1",
-      "to_stop_id": "cn-nanning-xixiangtang-coach-station-1",
-      "from_station_id": "cn-nanning-guangxi-university-for-nationalites",
-      "to_station_id": "cn-nanning-xixiangtang-coach-station",
-      "direction": "both",
-      "source_id": "nngdjt-subway-page",
-      "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
-      "distance_km": 1.441
     },
     {
       "id": "cn-nanning-seg-cn-nanning-guokai-dadao-5-cn-nanning-nahong-overpass-5",
@@ -775,11 +775,11 @@
       "distance_km": 1.914
     },
     {
-      "id": "cn-nanning-seg-cn-nanning-keyuandadao-3-cn-nanning-chuangye-lu-3",
+      "id": "cn-nanning-seg-cn-nanning-keyuan-dadao-3-cn-nanning-chuangye-lu-3",
       "line_id": "cn-nanning-line-3",
-      "from_stop_id": "cn-nanning-keyuandadao-3",
+      "from_stop_id": "cn-nanning-keyuan-dadao-3",
       "to_stop_id": "cn-nanning-chuangye-lu-3",
-      "from_station_id": "cn-nanning-keyuandadao",
+      "from_station_id": "cn-nanning-keyuan-dadao",
       "to_station_id": "cn-nanning-chuangye-lu",
       "direction": "both",
       "source_id": "nngdjt-subway-page",
@@ -970,12 +970,12 @@
       "distance_km": 0.867
     },
     {
-      "id": "cn-nanning-seg-cn-nanning-nafu-lu-2-cn-nanning-pingliang-interchange-2",
+      "id": "cn-nanning-seg-cn-nanning-nafu-lu-2-cn-nanning-pingliang-overpass-2",
       "line_id": "cn-nanning-line-2",
       "from_stop_id": "cn-nanning-nafu-lu-2",
-      "to_stop_id": "cn-nanning-pingliang-interchange-2",
+      "to_stop_id": "cn-nanning-pingliang-overpass-2",
       "from_station_id": "cn-nanning-nafu-lu",
-      "to_station_id": "cn-nanning-pingliang-interchange",
+      "to_station_id": "cn-nanning-pingliang-overpass",
       "direction": "both",
       "source_id": "nngdjt-subway-page",
       "extras": {
@@ -1212,11 +1212,11 @@
       "distance_km": 1.015
     },
     {
-      "id": "cn-nanning-seg-cn-nanning-pingliang-interchange-2-cn-nanning-tanze-2",
+      "id": "cn-nanning-seg-cn-nanning-pingliang-overpass-2-cn-nanning-tanze-2",
       "line_id": "cn-nanning-line-2",
-      "from_stop_id": "cn-nanning-pingliang-interchange-2",
+      "from_stop_id": "cn-nanning-pingliang-overpass-2",
       "to_stop_id": "cn-nanning-tanze-2",
-      "from_station_id": "cn-nanning-pingliang-interchange",
+      "from_station_id": "cn-nanning-pingliang-overpass",
       "to_station_id": "cn-nanning-tanze",
       "direction": "both",
       "source_id": "nngdjt-subway-page",
@@ -1233,12 +1233,12 @@
       "travel_time_source": "planner"
     },
     {
-      "id": "cn-nanning-seg-cn-nanning-qingchuan-1-cn-nanning-guangxi-university-for-nationalites-1",
+      "id": "cn-nanning-seg-cn-nanning-qingchuan-1-cn-nanning-guangxi-minzu-university-1",
       "line_id": "cn-nanning-line-1",
       "from_stop_id": "cn-nanning-qingchuan-1",
-      "to_stop_id": "cn-nanning-guangxi-university-for-nationalites-1",
+      "to_stop_id": "cn-nanning-guangxi-minzu-university-1",
       "from_station_id": "cn-nanning-qingchuan",
-      "to_station_id": "cn-nanning-guangxi-university-for-nationalites",
+      "to_station_id": "cn-nanning-guangxi-minzu-university",
       "direction": "both",
       "source_id": "nngdjt-subway-page",
       "extras": {
@@ -1441,12 +1441,12 @@
       "distance_km": 0.814
     },
     {
-      "id": "cn-nanning-seg-cn-nanning-wuxianghu-3-cn-nanning-pingliang-interchange-3",
+      "id": "cn-nanning-seg-cn-nanning-wuxianghu-3-cn-nanning-pingliang-overpass-3",
       "line_id": "cn-nanning-line-3",
       "from_stop_id": "cn-nanning-wuxianghu-3",
-      "to_stop_id": "cn-nanning-pingliang-interchange-3",
+      "to_stop_id": "cn-nanning-pingliang-overpass-3",
       "from_station_id": "cn-nanning-wuxianghu",
-      "to_station_id": "cn-nanning-pingliang-interchange",
+      "to_station_id": "cn-nanning-pingliang-overpass",
       "direction": "both",
       "source_id": "nngdjt-subway-page",
       "extras": {
@@ -1703,12 +1703,12 @@
       "distance_km": 1.24
     },
     {
-      "id": "cn-nanning-seg-cn-nanning-yudong-2-cn-nanning-dongfenglu-2",
+      "id": "cn-nanning-seg-cn-nanning-yudong-2-cn-nanning-dongfeng-lu-2",
       "line_id": "cn-nanning-line-2",
       "from_stop_id": "cn-nanning-yudong-2",
-      "to_stop_id": "cn-nanning-dongfenglu-2",
+      "to_stop_id": "cn-nanning-dongfeng-lu-2",
       "from_station_id": "cn-nanning-yudong",
-      "to_station_id": "cn-nanning-dongfenglu",
+      "to_station_id": "cn-nanning-dongfeng-lu",
       "direction": "both",
       "source_id": "nngdjt-subway-page",
       "extras": {

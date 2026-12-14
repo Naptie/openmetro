@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-changchun",
-  "generated_at": "2026-10-22T21:27:21.088Z",
+  "generated_at": "2026-12-14T19:39:21.500Z",
   "source": [],
   "records": [
     {
@@ -23,12 +23,12 @@
       "distance_km": 1.35
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-anxin-road-5-cn-changchun-weishan-road-5",
+      "id": "cn-changchun-seg-cn-changchun-anxin-lu-5-cn-changchun-weishan-lu-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-anxin-road-5",
-      "to_stop_id": "cn-changchun-weishan-road-5",
-      "from_station_id": "cn-changchun-anxin-road",
-      "to_station_id": "cn-changchun-weishan-road",
+      "from_stop_id": "cn-changchun-anxin-lu-5",
+      "to_stop_id": "cn-changchun-weishan-lu-5",
+      "from_station_id": "cn-changchun-anxin-lu",
+      "to_station_id": "cn-changchun-weishan-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -57,12 +57,12 @@
       "distance_km": 0.885
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-baoxiang-st-3-cn-changchun-ski-resort-3",
+      "id": "cn-changchun-seg-cn-changchun-baoxiang-st-3-cn-changchun-huaxuechang-3",
       "line_id": "cn-changchun-line-3",
       "from_stop_id": "cn-changchun-baoxiang-st-3",
-      "to_stop_id": "cn-changchun-ski-resort-3",
+      "to_stop_id": "cn-changchun-huaxuechang-3",
       "from_station_id": "cn-changchun-baoxiang-st",
-      "to_station_id": "cn-changchun-ski-resort",
+      "to_station_id": "cn-changchun-huaxuechang",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -74,12 +74,12 @@
       "distance_km": 1.288
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-beihai-rd-4-cn-changchun-occupation-technology-university-4",
+      "id": "cn-changchun-seg-cn-changchun-beihailu-4-cn-changchun-zhiye-jishu-daxue-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-beihai-rd-4",
-      "to_stop_id": "cn-changchun-occupation-technology-university-4",
-      "from_station_id": "cn-changchun-beihai-rd",
-      "to_station_id": "cn-changchun-occupation-technology-university",
+      "from_stop_id": "cn-changchun-beihailu-4",
+      "to_stop_id": "cn-changchun-zhiye-jishu-daxue-4",
+      "from_station_id": "cn-changchun-beihailu",
+      "to_station_id": "cn-changchun-zhiye-jishu-daxue",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -91,11 +91,11 @@
       "distance_km": 1.044
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-beiyatai-st-4-cn-changchun-puppet-regime-palace-museum-4",
+      "id": "cn-changchun-seg-cn-changchun-beiyataidajie-4-cn-changchun-puppet-regime-palace-museum-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-beiyatai-st-4",
+      "from_stop_id": "cn-changchun-beiyataidajie-4",
       "to_stop_id": "cn-changchun-puppet-regime-palace-museum-4",
-      "from_station_id": "cn-changchun-beiyatai-st",
+      "from_station_id": "cn-changchun-beiyataidajie",
       "to_station_id": "cn-changchun-puppet-regime-palace-museum",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -133,7 +133,7 @@
       "to_station_id": "cn-changchun-shengli-park",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -142,12 +142,12 @@
       "distance_km": 1.052
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-changchun-railway-station-3-cn-changchun-furong-bridge-3",
+      "id": "cn-changchun-seg-cn-changchun-changchun-railway-station-3-cn-changchun-furong-qiao-3",
       "line_id": "cn-changchun-line-3",
       "from_stop_id": "cn-changchun-changchun-railway-station-3",
-      "to_stop_id": "cn-changchun-furong-bridge-3",
+      "to_stop_id": "cn-changchun-furong-qiao-3",
       "from_station_id": "cn-changchun-changchun-railway-station",
-      "to_station_id": "cn-changchun-furong-bridge",
+      "to_station_id": "cn-changchun-furong-qiao",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -157,40 +157,6 @@
         "distance_source": "baidu-transit-distance"
       },
       "distance_km": 1.472
-    },
-    {
-      "id": "cn-changchun-seg-cn-changchun-changchun-railway-station-north-1-cn-changchun-changchun-railway-station-1",
-      "line_id": "cn-changchun-line-1",
-      "from_stop_id": "cn-changchun-changchun-railway-station-north-1",
-      "to_stop_id": "cn-changchun-changchun-railway-station-1",
-      "from_station_id": "cn-changchun-changchun-railway-station-north",
-      "to_station_id": "cn-changchun-changchun-railway-station",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 60,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 0.521
-    },
-    {
-      "id": "cn-changchun-seg-cn-changchun-changchun-railway-station-north-4-cn-changchun-beiyatai-st-4",
-      "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-changchun-railway-station-north-4",
-      "to_stop_id": "cn-changchun-beiyatai-st-4",
-      "from_station_id": "cn-changchun-changchun-railway-station-north",
-      "to_station_id": "cn-changchun-beiyatai-st",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 1.124
     },
     {
       "id": "cn-changchun-seg-cn-changchun-changchunxi-zhan-2-cn-changchun-xinglongpu-2",
@@ -227,6 +193,40 @@
       "distance_km": 1.554
     },
     {
+      "id": "cn-changchun-seg-cn-changchun-changchunzhan-bei-1-cn-changchun-changchun-railway-station-1",
+      "line_id": "cn-changchun-line-1",
+      "from_stop_id": "cn-changchun-changchunzhan-bei-1",
+      "to_stop_id": "cn-changchun-changchun-railway-station-1",
+      "from_station_id": "cn-changchun-changchunzhan-bei",
+      "to_station_id": "cn-changchun-changchun-railway-station",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 60,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 0.521
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-changchunzhan-bei-4-cn-changchun-beiyataidajie-4",
+      "line_id": "cn-changchun-line-4",
+      "from_stop_id": "cn-changchun-changchunzhan-bei-4",
+      "to_stop_id": "cn-changchun-beiyataidajie-4",
+      "from_station_id": "cn-changchun-changchunzhan-bei",
+      "to_station_id": "cn-changchun-beiyataidajie",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 1.124
+    },
+    {
       "id": "cn-changchun-seg-cn-changchun-changqing-2-cn-changchun-dongfang-square-2",
       "line_id": "cn-changchun-line-2",
       "from_stop_id": "cn-changchun-changqing-2",
@@ -242,6 +242,23 @@
         "distance_source": "baidu-transit-distance"
       },
       "distance_km": 1.28
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-changying-jiuzhi-bowuguan-5-cn-changchun-hongqi-jie-5",
+      "line_id": "cn-changchun-line-5",
+      "from_stop_id": "cn-changchun-changying-jiuzhi-bowuguan-5",
+      "to_stop_id": "cn-changchun-hongqi-jie-5",
+      "from_station_id": "cn-changchun-changying-jiuzhi-bowuguan",
+      "to_station_id": "cn-changchun-hongqi-jie",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 1.392
     },
     {
       "id": "cn-changchun-seg-cn-changchun-chaoyang-bridge-3-cn-changchun-jiefang-overpass-3",
@@ -278,12 +295,12 @@
       "distance_km": 1.085
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-dajing-road-5-cn-changchun-shengfuer-center-5",
+      "id": "cn-changchun-seg-cn-changchun-dajing-lu-5-cn-changchun-shengfu-er-zhongxin-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-dajing-road-5",
-      "to_stop_id": "cn-changchun-shengfuer-center-5",
-      "from_station_id": "cn-changchun-dajing-road",
-      "to_station_id": "cn-changchun-shengfuer-center",
+      "from_stop_id": "cn-changchun-dajing-lu-5",
+      "to_stop_id": "cn-changchun-shengfu-er-zhongxin-5",
+      "from_station_id": "cn-changchun-dajing-lu",
+      "to_station_id": "cn-changchun-shengfu-er-zhongxin",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -312,11 +329,11 @@
       "distance_km": 1.329
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-diantai-st-3-cn-changchun-qianjinxi-3",
+      "id": "cn-changchun-seg-cn-changchun-diantai-jie-3-cn-changchun-qianjinxi-3",
       "line_id": "cn-changchun-line-3",
-      "from_stop_id": "cn-changchun-diantai-st-3",
+      "from_stop_id": "cn-changchun-diantai-jie-3",
       "to_stop_id": "cn-changchun-qianjinxi-3",
-      "from_station_id": "cn-changchun-diantai-st",
+      "from_station_id": "cn-changchun-diantai-jie",
       "to_station_id": "cn-changchun-qianjinxi",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -329,12 +346,12 @@
       "distance_km": 0.688
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-diantai-st-5-cn-changchun-provincial-committee-party-school-5",
+      "id": "cn-changchun-seg-cn-changchun-diantai-jie-5-cn-changchun-shengwei-dangxiao-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-diantai-st-5",
-      "to_stop_id": "cn-changchun-provincial-committee-party-school-5",
-      "from_station_id": "cn-changchun-diantai-st",
-      "to_station_id": "cn-changchun-provincial-committee-party-school",
+      "from_stop_id": "cn-changchun-diantai-jie-5",
+      "to_stop_id": "cn-changchun-shengwei-dangxiao-5",
+      "from_station_id": "cn-changchun-diantai-jie",
+      "to_station_id": "cn-changchun-shengwei-dangxiao",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -346,11 +363,28 @@
       "distance_km": 1.637
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-dongdaqiao-bridge-4-cn-changchun-dongxin-lu-4",
+      "id": "cn-changchun-seg-cn-changchun-diyi-qiche-zhizaochang-7-cn-changchun-mengjiatun-7",
+      "line_id": "cn-changchun-line-7",
+      "from_stop_id": "cn-changchun-diyi-qiche-zhizaochang-7",
+      "to_stop_id": "cn-changchun-mengjiatun-7",
+      "from_station_id": "cn-changchun-diyi-qiche-zhizaochang",
+      "to_station_id": "cn-changchun-mengjiatun",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 1.859
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-dongdaqiao-4-cn-changchun-dongxin-lu-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-dongdaqiao-bridge-4",
+      "from_stop_id": "cn-changchun-dongdaqiao-4",
       "to_stop_id": "cn-changchun-dongxin-lu-4",
-      "from_station_id": "cn-changchun-dongdaqiao-bridge",
+      "from_station_id": "cn-changchun-dongdaqiao",
       "to_station_id": "cn-changchun-dongxin-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -397,12 +431,12 @@
       "distance_km": 1.173
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-dongling-south-street-7-cn-changchun-weihai-rd-7",
+      "id": "cn-changchun-seg-cn-changchun-dongling-nanjie-7-cn-changchun-weihai-lu-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-dongling-south-street-7",
-      "to_stop_id": "cn-changchun-weihai-rd-7",
-      "from_station_id": "cn-changchun-dongling-south-street",
-      "to_station_id": "cn-changchun-weihai-rd",
+      "from_stop_id": "cn-changchun-dongling-nanjie-7",
+      "to_stop_id": "cn-changchun-weihai-lu-7",
+      "from_station_id": "cn-changchun-dongling-nanjie",
+      "to_station_id": "cn-changchun-weihai-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -499,23 +533,6 @@
       "distance_km": 0.928
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-faw-7-cn-changchun-mengjiatun-7",
-      "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-faw-7",
-      "to_stop_id": "cn-changchun-mengjiatun-7",
-      "from_station_id": "cn-changchun-faw",
-      "to_station_id": "cn-changchun-mengjiatun",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 1.859
-    },
-    {
       "id": "cn-changchun-seg-cn-changchun-feiyue-guangchang-6-cn-changchun-ouya-maichang-6",
       "line_id": "cn-changchun-line-6",
       "from_stop_id": "cn-changchun-feiyue-guangchang-6",
@@ -533,12 +550,12 @@
       "distance_km": 1.525
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-feiyue-guangchang-7-cn-changchun-faw-7",
+      "id": "cn-changchun-seg-cn-changchun-feiyue-guangchang-7-cn-changchun-diyi-qiche-zhizaochang-7",
       "line_id": "cn-changchun-line-7",
       "from_stop_id": "cn-changchun-feiyue-guangchang-7",
-      "to_stop_id": "cn-changchun-faw-7",
+      "to_stop_id": "cn-changchun-diyi-qiche-zhizaochang-7",
       "from_station_id": "cn-changchun-feiyue-guangchang",
-      "to_station_id": "cn-changchun-faw",
+      "to_station_id": "cn-changchun-diyi-qiche-zhizaochang",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -550,29 +567,12 @@
       "distance_km": 1.258
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-former-site-museum-of-cfs-5-cn-changchun-hongqi-street-5",
-      "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-former-site-museum-of-cfs-5",
-      "to_stop_id": "cn-changchun-hongqi-street-5",
-      "from_station_id": "cn-changchun-former-site-museum-of-cfs",
-      "to_station_id": "cn-changchun-hongqi-street",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 156,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 1.392
-    },
-    {
-      "id": "cn-changchun-seg-cn-changchun-furong-bridge-3-cn-changchun-xian-bridge-3",
+      "id": "cn-changchun-seg-cn-changchun-furong-qiao-3-cn-changchun-xian-qiao-3",
       "line_id": "cn-changchun-line-3",
-      "from_stop_id": "cn-changchun-furong-bridge-3",
-      "to_stop_id": "cn-changchun-xian-bridge-3",
-      "from_station_id": "cn-changchun-furong-bridge",
-      "to_station_id": "cn-changchun-xian-bridge",
+      "from_stop_id": "cn-changchun-furong-qiao-3",
+      "to_stop_id": "cn-changchun-xian-qiao-3",
+      "from_station_id": "cn-changchun-furong-qiao",
+      "to_station_id": "cn-changchun-xian-qiao",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -635,15 +635,15 @@
       "distance_km": 1.906
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-gongnong-square-1-cn-changchun-fanrong-road-1",
+      "id": "cn-changchun-seg-cn-changchun-gongnong-guangchang-1-cn-changchun-fanrong-road-1",
       "line_id": "cn-changchun-line-1",
-      "from_stop_id": "cn-changchun-gongnong-square-1",
+      "from_stop_id": "cn-changchun-gongnong-guangchang-1",
       "to_stop_id": "cn-changchun-fanrong-road-1",
-      "from_station_id": "cn-changchun-gongnong-square",
+      "from_station_id": "cn-changchun-gongnong-guangchang",
       "to_station_id": "cn-changchun-fanrong-road",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -652,12 +652,12 @@
       "distance_km": 1.1
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-gongnong-square-7-cn-changchun-province-tax-bureau-7",
+      "id": "cn-changchun-seg-cn-changchun-gongnong-guangchang-7-cn-changchun-shengshuiwuju-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-gongnong-square-7",
-      "to_stop_id": "cn-changchun-province-tax-bureau-7",
-      "from_station_id": "cn-changchun-gongnong-square",
-      "to_station_id": "cn-changchun-province-tax-bureau",
+      "from_stop_id": "cn-changchun-gongnong-guangchang-7",
+      "to_stop_id": "cn-changchun-shengshuiwuju-7",
+      "from_station_id": "cn-changchun-gongnong-guangchang",
+      "to_station_id": "cn-changchun-shengshuiwuju",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -669,12 +669,12 @@
       "distance_km": 0.98
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-gongping-rd-4-cn-changchun-haikou-rd-4",
+      "id": "cn-changchun-seg-cn-changchun-gongpinglu-4-cn-changchun-haikou-lu-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-gongping-rd-4",
-      "to_stop_id": "cn-changchun-haikou-rd-4",
-      "from_station_id": "cn-changchun-gongping-rd",
-      "to_station_id": "cn-changchun-haikou-rd",
+      "from_stop_id": "cn-changchun-gongpinglu-4",
+      "to_stop_id": "cn-changchun-haikou-lu-4",
+      "from_station_id": "cn-changchun-gongpinglu",
+      "to_station_id": "cn-changchun-haikou-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -686,12 +686,12 @@
       "distance_km": 0.927
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-guanggu-dajie-6-cn-changchun-guigu-guangchang-6",
+      "id": "cn-changchun-seg-cn-changchun-guanggu-dajie-6-cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu-6",
       "line_id": "cn-changchun-line-6",
       "from_stop_id": "cn-changchun-guanggu-dajie-6",
-      "to_stop_id": "cn-changchun-guigu-guangchang-6",
+      "to_stop_id": "cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu-6",
       "from_station_id": "cn-changchun-guanggu-dajie",
-      "to_station_id": "cn-changchun-guigu-guangchang",
+      "to_station_id": "cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -737,12 +737,12 @@
       "distance_km": 0.591
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-guigu-guangchang-5-cn-changchun-diantai-st-5",
+      "id": "cn-changchun-seg-cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu-5-cn-changchun-diantai-jie-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-guigu-guangchang-5",
-      "to_stop_id": "cn-changchun-diantai-st-5",
-      "from_station_id": "cn-changchun-guigu-guangchang",
-      "to_station_id": "cn-changchun-diantai-st",
+      "from_stop_id": "cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu-5",
+      "to_stop_id": "cn-changchun-diantai-jie-5",
+      "from_station_id": "cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu",
+      "to_station_id": "cn-changchun-diantai-jie",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -754,11 +754,11 @@
       "distance_km": 1.496
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-guigu-guangchang-6-cn-changchun-baihuayuan-6",
+      "id": "cn-changchun-seg-cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu-6-cn-changchun-baihuayuan-6",
       "line_id": "cn-changchun-line-6",
-      "from_stop_id": "cn-changchun-guigu-guangchang-6",
+      "from_stop_id": "cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu-6",
       "to_stop_id": "cn-changchun-baihuayuan-6",
-      "from_station_id": "cn-changchun-guigu-guangchang",
+      "from_station_id": "cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu",
       "to_station_id": "cn-changchun-baihuayuan",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -788,12 +788,12 @@
       "distance_km": 2.508
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-haikou-rd-4-cn-changchun-pudong-rd-4",
+      "id": "cn-changchun-seg-cn-changchun-haikou-lu-4-cn-changchun-pudonglu-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-haikou-rd-4",
-      "to_stop_id": "cn-changchun-pudong-rd-4",
-      "from_station_id": "cn-changchun-haikou-rd",
-      "to_station_id": "cn-changchun-pudong-rd",
+      "from_stop_id": "cn-changchun-haikou-lu-4",
+      "to_stop_id": "cn-changchun-pudonglu-4",
+      "from_station_id": "cn-changchun-haikou-lu",
+      "to_station_id": "cn-changchun-pudonglu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 60,
@@ -839,11 +839,11 @@
       "distance_km": 0.903
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-hongqi-street-5-cn-changchun-wenhua-square-5",
+      "id": "cn-changchun-seg-cn-changchun-hongqi-jie-5-cn-changchun-wenhua-square-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-hongqi-street-5",
+      "from_stop_id": "cn-changchun-hongqi-jie-5",
       "to_stop_id": "cn-changchun-wenhua-square-5",
-      "from_station_id": "cn-changchun-hongqi-street",
+      "from_station_id": "cn-changchun-hongqi-jie",
       "to_station_id": "cn-changchun-wenhua-square",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -864,7 +864,7 @@
       "to_station_id": "cn-changchun-hongzuizi",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 60,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -890,12 +890,29 @@
       "distance_km": 2.346
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-huguang-rd-3-cn-changchun-diantai-st-3",
+      "id": "cn-changchun-seg-cn-changchun-huaxuechang-3-cn-changchun-changying-shijicheng-3",
+      "line_id": "cn-changchun-line-3",
+      "from_stop_id": "cn-changchun-huaxuechang-3",
+      "to_stop_id": "cn-changchun-changying-shijicheng-3",
+      "from_station_id": "cn-changchun-huaxuechang",
+      "to_station_id": "cn-changchun-changying-shijicheng",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 60,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 0.531
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-huguang-rd-3-cn-changchun-diantai-jie-3",
       "line_id": "cn-changchun-line-3",
       "from_stop_id": "cn-changchun-huguang-rd-3",
-      "to_stop_id": "cn-changchun-diantai-st-3",
+      "to_stop_id": "cn-changchun-diantai-jie-3",
       "from_station_id": "cn-changchun-huguang-rd",
-      "to_station_id": "cn-changchun-diantai-st",
+      "to_station_id": "cn-changchun-diantai-jie",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -907,12 +924,12 @@
       "distance_km": 1.576
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-huinan-street-7-cn-changchun-nanhu-square-jida-nanhu-campus-7",
+      "id": "cn-changchun-seg-cn-changchun-huinan-jie-7-cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-huinan-street-7",
-      "to_stop_id": "cn-changchun-nanhu-square-jida-nanhu-campus-7",
-      "from_station_id": "cn-changchun-huinan-street",
-      "to_station_id": "cn-changchun-nanhu-square-jida-nanhu-campus",
+      "from_stop_id": "cn-changchun-huinan-jie-7",
+      "to_stop_id": "cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu-7",
+      "from_station_id": "cn-changchun-huinan-jie",
+      "to_station_id": "cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -924,12 +941,12 @@
       "distance_km": 1.27
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-huizhan-street-7-cn-changchun-zhongdong-great-market-7",
+      "id": "cn-changchun-seg-cn-changchun-huizhan-dajie-7-cn-changchun-zhongdong-dashichang-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-huizhan-street-7",
-      "to_stop_id": "cn-changchun-zhongdong-great-market-7",
-      "from_station_id": "cn-changchun-huizhan-street",
-      "to_station_id": "cn-changchun-zhongdong-great-market",
+      "from_stop_id": "cn-changchun-huizhan-dajie-7",
+      "to_stop_id": "cn-changchun-zhongdong-dashichang-7",
+      "from_station_id": "cn-changchun-huizhan-dajie",
+      "to_station_id": "cn-changchun-zhongdong-dashichang",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -1009,15 +1026,15 @@
       "distance_km": 1.015
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-jiefang-ave-1-cn-changchun-northeast-normal-university-1",
+      "id": "cn-changchun-seg-cn-changchun-jiefang-avenue-1-cn-changchun-northeast-normal-university-1",
       "line_id": "cn-changchun-line-1",
-      "from_stop_id": "cn-changchun-jiefang-ave-1",
+      "from_stop_id": "cn-changchun-jiefang-avenue-1",
       "to_stop_id": "cn-changchun-northeast-normal-university-1",
-      "from_station_id": "cn-changchun-jiefang-ave",
+      "from_station_id": "cn-changchun-jiefang-avenue",
       "to_station_id": "cn-changchun-northeast-normal-university",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -1026,11 +1043,11 @@
       "distance_km": 1.587
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-jiefang-ave-2-cn-changchun-pingyang-st-2",
+      "id": "cn-changchun-seg-cn-changchun-jiefang-avenue-2-cn-changchun-pingyang-st-2",
       "line_id": "cn-changchun-line-2",
-      "from_stop_id": "cn-changchun-jiefang-ave-2",
+      "from_stop_id": "cn-changchun-jiefang-avenue-2",
       "to_stop_id": "cn-changchun-pingyang-st-2",
-      "from_station_id": "cn-changchun-jiefang-ave",
+      "from_station_id": "cn-changchun-jiefang-avenue",
       "to_station_id": "cn-changchun-pingyang-st",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -1094,12 +1111,12 @@
       "distance_km": 0.999
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-jilin-ave-4-cn-changchun-gongping-rd-4",
+      "id": "cn-changchun-seg-cn-changchun-jilin-ave-4-cn-changchun-gongpinglu-4",
       "line_id": "cn-changchun-line-4",
       "from_stop_id": "cn-changchun-jilin-ave-4",
-      "to_stop_id": "cn-changchun-gongping-rd-4",
+      "to_stop_id": "cn-changchun-gongpinglu-4",
       "from_station_id": "cn-changchun-jilin-ave",
-      "to_station_id": "cn-changchun-gongping-rd",
+      "to_station_id": "cn-changchun-gongpinglu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -1111,11 +1128,11 @@
       "distance_km": 1.033
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-jilin-tv-and-radio-center-3-cn-changchun-conference-and-exhibition-center-3",
+      "id": "cn-changchun-seg-cn-changchun-jilin-guangdian-3-cn-changchun-conference-and-exhibition-center-3",
       "line_id": "cn-changchun-line-3",
-      "from_stop_id": "cn-changchun-jilin-tv-and-radio-center-3",
+      "from_stop_id": "cn-changchun-jilin-guangdian-3",
       "to_stop_id": "cn-changchun-conference-and-exhibition-center-3",
-      "from_station_id": "cn-changchun-jilin-tv-and-radio-center",
+      "from_station_id": "cn-changchun-jilin-guangdian",
       "to_station_id": "cn-changchun-conference-and-exhibition-center",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -1247,11 +1264,11 @@
       "distance_km": 0.769
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-lingdong-road-7-cn-changchun-east-ring-rd-7",
+      "id": "cn-changchun-seg-cn-changchun-lingdong-lu-7-cn-changchun-east-ring-rd-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-lingdong-road-7",
+      "from_stop_id": "cn-changchun-lingdong-lu-7",
       "to_stop_id": "cn-changchun-east-ring-rd-7",
-      "from_station_id": "cn-changchun-lingdong-road",
+      "from_station_id": "cn-changchun-lingdong-lu",
       "to_station_id": "cn-changchun-east-ring-rd",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -1298,12 +1315,12 @@
       "distance_km": 0.838
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-mengjiatun-7-cn-changchun-huinan-street-7",
+      "id": "cn-changchun-seg-cn-changchun-mengjiatun-7-cn-changchun-huinan-jie-7",
       "line_id": "cn-changchun-line-7",
       "from_stop_id": "cn-changchun-mengjiatun-7",
-      "to_stop_id": "cn-changchun-huinan-street-7",
+      "to_stop_id": "cn-changchun-huinan-jie-7",
       "from_station_id": "cn-changchun-mengjiatun",
-      "to_station_id": "cn-changchun-huinan-street",
+      "to_station_id": "cn-changchun-huinan-jie",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -1340,7 +1357,7 @@
       "to_station_id": "cn-changchun-chaoyang-bridge",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 60,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -1366,12 +1383,12 @@
       "distance_km": 1.539
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-nanhu-park-7-cn-changchun-gongnong-square-7",
+      "id": "cn-changchun-seg-cn-changchun-nanhu-gongyuan-7-cn-changchun-gongnong-guangchang-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-nanhu-park-7",
-      "to_stop_id": "cn-changchun-gongnong-square-7",
-      "from_station_id": "cn-changchun-nanhu-park",
-      "to_station_id": "cn-changchun-gongnong-square",
+      "from_stop_id": "cn-changchun-nanhu-gongyuan-7",
+      "to_stop_id": "cn-changchun-gongnong-guangchang-7",
+      "from_station_id": "cn-changchun-nanhu-gongyuan",
+      "to_station_id": "cn-changchun-gongnong-guangchang",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -1383,15 +1400,15 @@
       "distance_km": 1.98
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-nanhu-square-jida-nanhu-campus-5-cn-changchun-former-site-museum-of-cfs-5",
+      "id": "cn-changchun-seg-cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu-5-cn-changchun-changying-jiuzhi-bowuguan-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-nanhu-square-jida-nanhu-campus-5",
-      "to_stop_id": "cn-changchun-former-site-museum-of-cfs-5",
-      "from_station_id": "cn-changchun-nanhu-square-jida-nanhu-campus",
-      "to_station_id": "cn-changchun-former-site-museum-of-cfs",
+      "from_stop_id": "cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu-5",
+      "to_stop_id": "cn-changchun-changying-jiuzhi-bowuguan-5",
+      "from_station_id": "cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu",
+      "to_station_id": "cn-changchun-changying-jiuzhi-bowuguan",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 155,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -1400,12 +1417,12 @@
       "distance_km": 1.383
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-nanhu-square-jida-nanhu-campus-7-cn-changchun-nanhu-park-7",
+      "id": "cn-changchun-seg-cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu-7-cn-changchun-nanhu-gongyuan-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-nanhu-square-jida-nanhu-campus-7",
-      "to_stop_id": "cn-changchun-nanhu-park-7",
-      "from_station_id": "cn-changchun-nanhu-square-jida-nanhu-campus",
-      "to_station_id": "cn-changchun-nanhu-park",
+      "from_stop_id": "cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu-7",
+      "to_stop_id": "cn-changchun-nanhu-gongyuan-7",
+      "from_station_id": "cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu",
+      "to_station_id": "cn-changchun-nanhu-gongyuan",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -1415,6 +1432,23 @@
         "distance_source": "baidu-transit-distance"
       },
       "distance_km": 0.805
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-nanhuanchenglu-4-cn-changchun-yishengjie-4",
+      "line_id": "cn-changchun-line-4",
+      "from_stop_id": "cn-changchun-nanhuanchenglu-4",
+      "to_stop_id": "cn-changchun-yishengjie-4",
+      "from_station_id": "cn-changchun-nanhuanchenglu",
+      "to_station_id": "cn-changchun-yishengjie",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 1.154
     },
     {
       "id": "cn-changchun-seg-cn-changchun-nanxi-shidi-gongyuan-6-cn-changchun-fuzhi-dalu-6",
@@ -1485,12 +1519,12 @@
       "distance_km": 0.764
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-north-ring-rd-1-cn-changchun-qingfeng-rd-1",
+      "id": "cn-changchun-seg-cn-changchun-north-ring-rd-1-cn-changchun-qingfeng-road-1",
       "line_id": "cn-changchun-line-1",
       "from_stop_id": "cn-changchun-north-ring-rd-1",
-      "to_stop_id": "cn-changchun-qingfeng-rd-1",
+      "to_stop_id": "cn-changchun-qingfeng-road-1",
       "from_station_id": "cn-changchun-north-ring-rd",
-      "to_station_id": "cn-changchun-qingfeng-rd",
+      "to_station_id": "cn-changchun-qingfeng-road",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 60,
@@ -1519,46 +1553,12 @@
       "distance_km": 1.197
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-northeast-normal-university-1-cn-changchun-gongnong-square-1",
+      "id": "cn-changchun-seg-cn-changchun-northeast-normal-university-1-cn-changchun-gongnong-guangchang-1",
       "line_id": "cn-changchun-line-1",
       "from_stop_id": "cn-changchun-northeast-normal-university-1",
-      "to_stop_id": "cn-changchun-gongnong-square-1",
+      "to_stop_id": "cn-changchun-gongnong-guangchang-1",
       "from_station_id": "cn-changchun-northeast-normal-university",
-      "to_station_id": "cn-changchun-gongnong-square",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 1.412
-    },
-    {
-      "id": "cn-changchun-seg-cn-changchun-occupation-technology-university-3-cn-changchun-jilin-tv-and-radio-center-3",
-      "line_id": "cn-changchun-line-3",
-      "from_stop_id": "cn-changchun-occupation-technology-university-3",
-      "to_stop_id": "cn-changchun-jilin-tv-and-radio-center-3",
-      "from_station_id": "cn-changchun-occupation-technology-university",
-      "to_station_id": "cn-changchun-jilin-tv-and-radio-center",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 1.054
-    },
-    {
-      "id": "cn-changchun-seg-cn-changchun-occupation-technology-university-4-cn-changchun-shirong-rd-4",
-      "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-occupation-technology-university-4",
-      "to_stop_id": "cn-changchun-shirong-rd-4",
-      "from_station_id": "cn-changchun-occupation-technology-university",
-      "to_station_id": "cn-changchun-shirong-rd",
+      "to_station_id": "cn-changchun-gongnong-guangchang",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -1567,7 +1567,7 @@
         "planner_time_source": "baidu-transit-direction",
         "distance_source": "baidu-transit-distance"
       },
-      "distance_km": 0.807
+      "distance_km": 1.412
     },
     {
       "id": "cn-changchun-seg-cn-changchun-olympic-park-8-cn-changchun-guangtong-rd-8",
@@ -1604,23 +1604,6 @@
       "distance_km": 0.944
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-party-school-of-cpc-5-cn-changchun-shunda-road-5",
-      "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-party-school-of-cpc-5",
-      "to_stop_id": "cn-changchun-shunda-road-5",
-      "from_station_id": "cn-changchun-party-school-of-cpc",
-      "to_station_id": "cn-changchun-shunda-road",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 0.967
-    },
-    {
       "id": "cn-changchun-seg-cn-changchun-pingyang-st-2-cn-changchun-nanguan-2",
       "line_id": "cn-changchun-line-2",
       "from_stop_id": "cn-changchun-pingyang-st-2",
@@ -1638,46 +1621,12 @@
       "distance_km": 0.999
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-province-tax-bureau-7-cn-changchun-dongling-south-street-7",
-      "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-province-tax-bureau-7",
-      "to_stop_id": "cn-changchun-dongling-south-street-7",
-      "from_station_id": "cn-changchun-province-tax-bureau",
-      "to_station_id": "cn-changchun-dongling-south-street",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 0.759
-    },
-    {
-      "id": "cn-changchun-seg-cn-changchun-provincial-committee-party-school-5-cn-changchun-nanhu-square-jida-nanhu-campus-5",
-      "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-provincial-committee-party-school-5",
-      "to_stop_id": "cn-changchun-nanhu-square-jida-nanhu-campus-5",
-      "from_station_id": "cn-changchun-provincial-committee-party-school",
-      "to_station_id": "cn-changchun-nanhu-square-jida-nanhu-campus",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 1.226
-    },
-    {
-      "id": "cn-changchun-seg-cn-changchun-pudong-rd-4-cn-changchun-weihai-rd-4",
+      "id": "cn-changchun-seg-cn-changchun-pudonglu-4-cn-changchun-weihai-lu-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-pudong-rd-4",
-      "to_stop_id": "cn-changchun-weihai-rd-4",
-      "from_station_id": "cn-changchun-pudong-rd",
-      "to_station_id": "cn-changchun-weihai-rd",
+      "from_stop_id": "cn-changchun-pudonglu-4",
+      "to_stop_id": "cn-changchun-weihai-lu-4",
+      "from_station_id": "cn-changchun-pudonglu",
+      "to_station_id": "cn-changchun-weihai-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -1706,12 +1655,12 @@
       "distance_km": 1.216
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-puppet-regime-palace-museum-4-cn-changchun-dongdaqiao-bridge-4",
+      "id": "cn-changchun-seg-cn-changchun-puppet-regime-palace-museum-4-cn-changchun-dongdaqiao-4",
       "line_id": "cn-changchun-line-4",
       "from_stop_id": "cn-changchun-puppet-regime-palace-museum-4",
-      "to_stop_id": "cn-changchun-dongdaqiao-bridge-4",
+      "to_stop_id": "cn-changchun-dongdaqiao-4",
       "from_station_id": "cn-changchun-puppet-regime-palace-museum",
-      "to_station_id": "cn-changchun-dongdaqiao-bridge",
+      "to_station_id": "cn-changchun-dongdaqiao",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -1765,7 +1714,7 @@
       "to_station_id": "cn-changchun-qianjin-st",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 60,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -1791,12 +1740,12 @@
       "distance_km": 1.563
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-qiche-gongyuan-7-cn-changchun-xihu-road-7",
+      "id": "cn-changchun-seg-cn-changchun-qiche-gongyuan-7-cn-changchun-xihu-dalu-7",
       "line_id": "cn-changchun-line-7",
       "from_stop_id": "cn-changchun-qiche-gongyuan-7",
-      "to_stop_id": "cn-changchun-xihu-road-7",
+      "to_stop_id": "cn-changchun-xihu-dalu-7",
       "from_station_id": "cn-changchun-qiche-gongyuan",
-      "to_station_id": "cn-changchun-xihu-road",
+      "to_station_id": "cn-changchun-xihu-dalu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 60,
@@ -1808,15 +1757,15 @@
       "distance_km": 0.875
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-qingfeng-rd-1-cn-changchun-yikuang-street-1",
+      "id": "cn-changchun-seg-cn-changchun-qingfeng-road-1-cn-changchun-yikuang-street-1",
       "line_id": "cn-changchun-line-1",
-      "from_stop_id": "cn-changchun-qingfeng-rd-1",
+      "from_stop_id": "cn-changchun-qingfeng-road-1",
       "to_stop_id": "cn-changchun-yikuang-street-1",
-      "from_station_id": "cn-changchun-qingfeng-rd",
+      "from_station_id": "cn-changchun-qingfeng-road",
       "to_station_id": "cn-changchun-yikuang-street",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 180,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -1825,12 +1774,12 @@
       "distance_km": 1.322
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-renmin-square-1-cn-changchun-jiefang-ave-1",
+      "id": "cn-changchun-seg-cn-changchun-renmin-guangchang-1-cn-changchun-jiefang-avenue-1",
       "line_id": "cn-changchun-line-1",
-      "from_stop_id": "cn-changchun-renmin-square-1",
-      "to_stop_id": "cn-changchun-jiefang-ave-1",
-      "from_station_id": "cn-changchun-renmin-square",
-      "to_station_id": "cn-changchun-jiefang-ave",
+      "from_stop_id": "cn-changchun-renmin-guangchang-1",
+      "to_stop_id": "cn-changchun-jiefang-avenue-1",
+      "from_station_id": "cn-changchun-renmin-guangchang",
+      "to_station_id": "cn-changchun-jiefang-avenue",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -1842,12 +1791,12 @@
       "distance_km": 1.142
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-renmin-square-5-cn-changchun-dajing-road-5",
+      "id": "cn-changchun-seg-cn-changchun-renmin-guangchang-5-cn-changchun-dajing-lu-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-renmin-square-5",
-      "to_stop_id": "cn-changchun-dajing-road-5",
-      "from_station_id": "cn-changchun-renmin-square",
-      "to_station_id": "cn-changchun-dajing-road",
+      "from_stop_id": "cn-changchun-renmin-guangchang-5",
+      "to_stop_id": "cn-changchun-dajing-lu-5",
+      "from_station_id": "cn-changchun-renmin-guangchang",
+      "to_station_id": "cn-changchun-dajing-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -1859,12 +1808,12 @@
       "distance_km": 0.818
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-saide-square-7-cn-changchun-huizhan-street-7",
+      "id": "cn-changchun-seg-cn-changchun-saide-guangchang-7-cn-changchun-huizhan-dajie-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-saide-square-7",
-      "to_stop_id": "cn-changchun-huizhan-street-7",
-      "from_station_id": "cn-changchun-saide-square",
-      "to_station_id": "cn-changchun-huizhan-street",
+      "from_stop_id": "cn-changchun-saide-guangchang-7",
+      "to_stop_id": "cn-changchun-huizhan-dajie-7",
+      "from_station_id": "cn-changchun-saide-guangchang",
+      "to_station_id": "cn-changchun-huizhan-dajie",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -1893,12 +1842,12 @@
       "distance_km": 1.356
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-shengfuer-center-5-cn-changchun-dongdaqiao-bridge-5",
+      "id": "cn-changchun-seg-cn-changchun-shengfu-er-zhongxin-5-cn-changchun-dongdaqiao-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-shengfuer-center-5",
-      "to_stop_id": "cn-changchun-dongdaqiao-bridge-5",
-      "from_station_id": "cn-changchun-shengfuer-center",
-      "to_station_id": "cn-changchun-dongdaqiao-bridge",
+      "from_stop_id": "cn-changchun-shengfu-er-zhongxin-5",
+      "to_stop_id": "cn-changchun-dongdaqiao-5",
+      "from_station_id": "cn-changchun-shengfu-er-zhongxin",
+      "to_station_id": "cn-changchun-dongdaqiao",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 60,
@@ -1910,21 +1859,55 @@
       "distance_km": 0.857
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-shengli-park-1-cn-changchun-renmin-square-1",
+      "id": "cn-changchun-seg-cn-changchun-shengli-park-1-cn-changchun-renmin-guangchang-1",
       "line_id": "cn-changchun-line-1",
       "from_stop_id": "cn-changchun-shengli-park-1",
-      "to_stop_id": "cn-changchun-renmin-square-1",
+      "to_stop_id": "cn-changchun-renmin-guangchang-1",
       "from_station_id": "cn-changchun-shengli-park",
-      "to_station_id": "cn-changchun-renmin-square",
+      "to_station_id": "cn-changchun-renmin-guangchang",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 180,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
         "distance_source": "baidu-transit-distance"
       },
       "distance_km": 1.298
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-shengshuiwuju-7-cn-changchun-dongling-nanjie-7",
+      "line_id": "cn-changchun-line-7",
+      "from_stop_id": "cn-changchun-shengshuiwuju-7",
+      "to_stop_id": "cn-changchun-dongling-nanjie-7",
+      "from_station_id": "cn-changchun-shengshuiwuju",
+      "to_station_id": "cn-changchun-dongling-nanjie",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 0.759
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-shengwei-dangxiao-5-cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu-5",
+      "line_id": "cn-changchun-line-5",
+      "from_stop_id": "cn-changchun-shengwei-dangxiao-5",
+      "to_stop_id": "cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu-5",
+      "from_station_id": "cn-changchun-shengwei-dangxiao",
+      "to_station_id": "cn-changchun-nanhu-guangchang-jida-nanhu-xiaoqu",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 1.226
     },
     {
       "id": "cn-changchun-seg-cn-changchun-shifayuan-6-cn-changchun-lanraohu-gongyuan-6",
@@ -1952,7 +1935,7 @@
       "to_station_id": "cn-changchun-jinxin-st",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -1961,12 +1944,12 @@
       "distance_km": 1.579
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-shirong-rd-4-cn-changchun-south-ring-rd-4",
+      "id": "cn-changchun-seg-cn-changchun-shironglu-4-cn-changchun-nanhuanchenglu-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-shirong-rd-4",
-      "to_stop_id": "cn-changchun-south-ring-rd-4",
-      "from_station_id": "cn-changchun-shirong-rd",
-      "to_station_id": "cn-changchun-south-ring-rd",
+      "from_stop_id": "cn-changchun-shironglu-4",
+      "to_stop_id": "cn-changchun-nanhuanchenglu-4",
+      "from_station_id": "cn-changchun-shironglu",
+      "to_station_id": "cn-changchun-nanhuanchenglu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -1976,6 +1959,23 @@
         "distance_source": "baidu-transit-distance"
       },
       "distance_km": 0.867
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-shiwei-dangxiao-5-cn-changchun-shunda-lu-5",
+      "line_id": "cn-changchun-line-5",
+      "from_stop_id": "cn-changchun-shiwei-dangxiao-5",
+      "to_stop_id": "cn-changchun-shunda-lu-5",
+      "from_station_id": "cn-changchun-shiwei-dangxiao",
+      "to_station_id": "cn-changchun-shunda-lu",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 0.967
     },
     {
       "id": "cn-changchun-seg-cn-changchun-shuangfeng-2-cn-changchun-changchunxi-zhan-2",
@@ -2012,12 +2012,12 @@
       "distance_km": 1.601
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-shunda-road-5-cn-changchun-yueda-road-5",
+      "id": "cn-changchun-seg-cn-changchun-shunda-lu-5-cn-changchun-yueda-lu-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-shunda-road-5",
-      "to_stop_id": "cn-changchun-yueda-road-5",
-      "from_station_id": "cn-changchun-shunda-road",
-      "to_station_id": "cn-changchun-yueda-road",
+      "from_stop_id": "cn-changchun-shunda-lu-5",
+      "to_stop_id": "cn-changchun-yueda-lu-5",
+      "from_station_id": "cn-changchun-shunda-lu",
+      "to_station_id": "cn-changchun-yueda-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 60,
@@ -2027,40 +2027,6 @@
         "distance_source": "baidu-transit-distance"
       },
       "distance_km": 0.655
-    },
-    {
-      "id": "cn-changchun-seg-cn-changchun-ski-resort-3-cn-changchun-changying-shijicheng-3",
-      "line_id": "cn-changchun-line-3",
-      "from_stop_id": "cn-changchun-ski-resort-3",
-      "to_stop_id": "cn-changchun-changying-shijicheng-3",
-      "from_station_id": "cn-changchun-ski-resort",
-      "to_station_id": "cn-changchun-changying-shijicheng",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 60,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 0.531
-    },
-    {
-      "id": "cn-changchun-seg-cn-changchun-south-ring-rd-4-cn-changchun-yisheng-st-4",
-      "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-south-ring-rd-4",
-      "to_stop_id": "cn-changchun-yisheng-st-4",
-      "from_station_id": "cn-changchun-south-ring-rd",
-      "to_station_id": "cn-changchun-yisheng-st",
-      "direction": "both",
-      "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
-      "extras": {
-        "planner_time_source": "baidu-transit-direction",
-        "distance_source": "baidu-transit-distance"
-      },
-      "distance_km": 1.154
     },
     {
       "id": "cn-changchun-seg-cn-changchun-tengyue-jie-6-cn-changchun-zhinong-dajie-6",
@@ -2080,11 +2046,11 @@
       "distance_km": 1.439
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-tiangong-rd-4-cn-changchun-fuzhi-dalu-4",
+      "id": "cn-changchun-seg-cn-changchun-tiangonglu-4-cn-changchun-fuzhi-dalu-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-tiangong-rd-4",
+      "from_stop_id": "cn-changchun-tiangonglu-4",
       "to_stop_id": "cn-changchun-fuzhi-dalu-4",
-      "from_station_id": "cn-changchun-tiangong-rd",
+      "from_station_id": "cn-changchun-tiangonglu",
       "to_station_id": "cn-changchun-fuzhi-dalu",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -2131,12 +2097,12 @@
       "distance_km": 0.776
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-tongzhi-street-5-cn-changchun-renmin-square-5",
+      "id": "cn-changchun-seg-cn-changchun-tongzhi-jie-5-cn-changchun-renmin-guangchang-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-tongzhi-street-5",
-      "to_stop_id": "cn-changchun-renmin-square-5",
-      "from_station_id": "cn-changchun-tongzhi-street",
-      "to_station_id": "cn-changchun-renmin-square",
+      "from_stop_id": "cn-changchun-tongzhi-jie-5",
+      "to_stop_id": "cn-changchun-renmin-guangchang-5",
+      "from_station_id": "cn-changchun-tongzhi-jie",
+      "to_station_id": "cn-changchun-renmin-guangchang",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2182,12 +2148,12 @@
       "distance_km": 0.662
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-weihai-rd-4-cn-changchun-beihai-rd-4",
+      "id": "cn-changchun-seg-cn-changchun-weihai-lu-4-cn-changchun-beihailu-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-weihai-rd-4",
-      "to_stop_id": "cn-changchun-beihai-rd-4",
-      "from_station_id": "cn-changchun-weihai-rd",
-      "to_station_id": "cn-changchun-beihai-rd",
+      "from_stop_id": "cn-changchun-weihai-lu-4",
+      "to_stop_id": "cn-changchun-beihailu-4",
+      "from_station_id": "cn-changchun-weihai-lu",
+      "to_station_id": "cn-changchun-beihailu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2199,12 +2165,12 @@
       "distance_km": 0.965
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-weihai-rd-7-cn-changchun-saide-square-7",
+      "id": "cn-changchun-seg-cn-changchun-weihai-lu-7-cn-changchun-saide-guangchang-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-weihai-rd-7",
-      "to_stop_id": "cn-changchun-saide-square-7",
-      "from_station_id": "cn-changchun-weihai-rd",
-      "to_station_id": "cn-changchun-saide-square",
+      "from_stop_id": "cn-changchun-weihai-lu-7",
+      "to_stop_id": "cn-changchun-saide-guangchang-7",
+      "from_station_id": "cn-changchun-weihai-lu",
+      "to_station_id": "cn-changchun-saide-guangchang",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2233,12 +2199,12 @@
       "distance_km": 1.038
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-weishan-road-5-cn-changchun-guigu-guangchang-5",
+      "id": "cn-changchun-seg-cn-changchun-weishan-lu-5-cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-weishan-road-5",
-      "to_stop_id": "cn-changchun-guigu-guangchang-5",
-      "from_station_id": "cn-changchun-weishan-road",
-      "to_station_id": "cn-changchun-guigu-guangchang",
+      "from_stop_id": "cn-changchun-weishan-lu-5",
+      "to_stop_id": "cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu-5",
+      "from_station_id": "cn-changchun-weishan-lu",
+      "to_station_id": "cn-changchun-guigu-guangchang-jida-zhongxin-xiaoqu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2258,7 +2224,7 @@
       "to_station_id": "cn-changchun-municipal-government",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 180,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -2284,12 +2250,12 @@
       "distance_km": 1.242
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-wenhua-square-2-cn-changchun-jiefang-ave-2",
+      "id": "cn-changchun-seg-cn-changchun-wenhua-square-2-cn-changchun-jiefang-avenue-2",
       "line_id": "cn-changchun-line-2",
       "from_stop_id": "cn-changchun-wenhua-square-2",
-      "to_stop_id": "cn-changchun-jiefang-ave-2",
+      "to_stop_id": "cn-changchun-jiefang-avenue-2",
       "from_station_id": "cn-changchun-wenhua-square",
-      "to_station_id": "cn-changchun-jiefang-ave",
+      "to_station_id": "cn-changchun-jiefang-avenue",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -2301,12 +2267,12 @@
       "distance_km": 1.474
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-wenhua-square-5-cn-changchun-tongzhi-street-5",
+      "id": "cn-changchun-seg-cn-changchun-wenhua-square-5-cn-changchun-tongzhi-jie-5",
       "line_id": "cn-changchun-line-5",
       "from_stop_id": "cn-changchun-wenhua-square-5",
-      "to_stop_id": "cn-changchun-tongzhi-street-5",
+      "to_stop_id": "cn-changchun-tongzhi-jie-5",
       "from_station_id": "cn-changchun-wenhua-square",
-      "to_station_id": "cn-changchun-tongzhi-street",
+      "to_station_id": "cn-changchun-tongzhi-jie",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2369,15 +2335,15 @@
       "distance_km": 1.837
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-xian-bridge-3-cn-changchun-nanchang-rd-3",
+      "id": "cn-changchun-seg-cn-changchun-xian-qiao-3-cn-changchun-nanchang-rd-3",
       "line_id": "cn-changchun-line-3",
-      "from_stop_id": "cn-changchun-xian-bridge-3",
+      "from_stop_id": "cn-changchun-xian-qiao-3",
       "to_stop_id": "cn-changchun-nanchang-rd-3",
-      "from_station_id": "cn-changchun-xian-bridge",
+      "from_station_id": "cn-changchun-xian-qiao",
       "to_station_id": "cn-changchun-nanchang-rd",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
+      "travel_time_seconds": 60,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -2420,12 +2386,12 @@
       "distance_km": 0.691
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-xihu-road-7-cn-changchun-xingan-road-7",
+      "id": "cn-changchun-seg-cn-changchun-xihu-dalu-7-cn-changchun-xing-an-lu-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-xihu-road-7",
-      "to_stop_id": "cn-changchun-xingan-road-7",
-      "from_station_id": "cn-changchun-xihu-road",
-      "to_station_id": "cn-changchun-xingan-road",
+      "from_stop_id": "cn-changchun-xihu-dalu-7",
+      "to_stop_id": "cn-changchun-xing-an-lu-7",
+      "from_station_id": "cn-changchun-xihu-dalu",
+      "to_station_id": "cn-changchun-xing-an-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2437,12 +2403,12 @@
       "distance_km": 1.66
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-xingan-road-7-cn-changchun-xingshun-road-7",
+      "id": "cn-changchun-seg-cn-changchun-xing-an-lu-7-cn-changchun-xingshun-lu-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-xingan-road-7",
-      "to_stop_id": "cn-changchun-xingshun-road-7",
-      "from_station_id": "cn-changchun-xingan-road",
-      "to_station_id": "cn-changchun-xingshun-road",
+      "from_stop_id": "cn-changchun-xing-an-lu-7",
+      "to_stop_id": "cn-changchun-xingshun-lu-7",
+      "from_station_id": "cn-changchun-xing-an-lu",
+      "to_station_id": "cn-changchun-xingshun-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 180,
@@ -2468,14 +2434,14 @@
         "planner_time_source": "baidu-transit-direction",
         "distance_source": "baidu-transit-distance"
       },
-      "distance_km": 1.287
+      "distance_km": 1.286
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-xingshun-road-7-cn-changchun-feiyue-guangchang-7",
+      "id": "cn-changchun-seg-cn-changchun-xingshun-lu-7-cn-changchun-feiyue-guangchang-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-xingshun-road-7",
+      "from_stop_id": "cn-changchun-xingshun-lu-7",
       "to_stop_id": "cn-changchun-feiyue-guangchang-7",
-      "from_station_id": "cn-changchun-xingshun-road",
+      "from_station_id": "cn-changchun-xingshun-lu",
       "to_station_id": "cn-changchun-feiyue-guangchang",
       "direction": "both",
       "source_id": "ccqg-getLines",
@@ -2539,12 +2505,12 @@
       "distance_km": 1.1
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-yikuang-street-1-cn-changchun-changchun-railway-station-north-1",
+      "id": "cn-changchun-seg-cn-changchun-yikuang-street-1-cn-changchun-changchunzhan-bei-1",
       "line_id": "cn-changchun-line-1",
       "from_stop_id": "cn-changchun-yikuang-street-1",
-      "to_stop_id": "cn-changchun-changchun-railway-station-north-1",
+      "to_stop_id": "cn-changchun-changchunzhan-bei-1",
       "from_station_id": "cn-changchun-yikuang-street",
-      "to_station_id": "cn-changchun-changchun-railway-station-north",
+      "to_station_id": "cn-changchun-changchunzhan-bei",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2607,12 +2573,12 @@
       "distance_km": 1.751
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-yisheng-st-4-cn-changchun-tiangong-rd-4",
+      "id": "cn-changchun-seg-cn-changchun-yishengjie-4-cn-changchun-tiangonglu-4",
       "line_id": "cn-changchun-line-4",
-      "from_stop_id": "cn-changchun-yisheng-st-4",
-      "to_stop_id": "cn-changchun-tiangong-rd-4",
-      "from_station_id": "cn-changchun-yisheng-st",
-      "to_station_id": "cn-changchun-tiangong-rd",
+      "from_stop_id": "cn-changchun-yishengjie-4",
+      "to_stop_id": "cn-changchun-tiangonglu-4",
+      "from_station_id": "cn-changchun-yishengjie",
+      "to_station_id": "cn-changchun-tiangonglu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2624,15 +2590,15 @@
       "distance_km": 1.269
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-yitong-river-3-cn-changchun-occupation-technology-university-3",
+      "id": "cn-changchun-seg-cn-changchun-yitong-river-3-cn-changchun-zhiye-jishu-daxue-3",
       "line_id": "cn-changchun-line-3",
       "from_stop_id": "cn-changchun-yitong-river-3",
-      "to_stop_id": "cn-changchun-occupation-technology-university-3",
+      "to_stop_id": "cn-changchun-zhiye-jishu-daxue-3",
       "from_station_id": "cn-changchun-yitong-river",
-      "to_station_id": "cn-changchun-occupation-technology-university",
+      "to_station_id": "cn-changchun-zhiye-jishu-daxue",
       "direction": "both",
       "source_id": "ccqg-getLines",
-      "travel_time_seconds": 120,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "extras": {
         "planner_time_source": "baidu-transit-direction",
@@ -2641,12 +2607,12 @@
       "distance_km": 1.3
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-yueda-road-5-cn-changchun-anxin-road-5",
+      "id": "cn-changchun-seg-cn-changchun-yueda-lu-5-cn-changchun-anxin-lu-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-yueda-road-5",
-      "to_stop_id": "cn-changchun-anxin-road-5",
-      "from_station_id": "cn-changchun-yueda-road",
-      "to_station_id": "cn-changchun-anxin-road",
+      "from_stop_id": "cn-changchun-yueda-lu-5",
+      "to_stop_id": "cn-changchun-anxin-lu-5",
+      "from_station_id": "cn-changchun-yueda-lu",
+      "to_station_id": "cn-changchun-anxin-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2675,12 +2641,46 @@
       "distance_km": 1.259
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-zhongdong-great-market-7-cn-changchun-lingdong-road-7",
+      "id": "cn-changchun-seg-cn-changchun-zhiye-jishu-daxue-3-cn-changchun-jilin-guangdian-3",
+      "line_id": "cn-changchun-line-3",
+      "from_stop_id": "cn-changchun-zhiye-jishu-daxue-3",
+      "to_stop_id": "cn-changchun-jilin-guangdian-3",
+      "from_station_id": "cn-changchun-zhiye-jishu-daxue",
+      "to_station_id": "cn-changchun-jilin-guangdian",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 1.054
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-zhiye-jishu-daxue-4-cn-changchun-shironglu-4",
+      "line_id": "cn-changchun-line-4",
+      "from_stop_id": "cn-changchun-zhiye-jishu-daxue-4",
+      "to_stop_id": "cn-changchun-shironglu-4",
+      "from_station_id": "cn-changchun-zhiye-jishu-daxue",
+      "to_station_id": "cn-changchun-shironglu",
+      "direction": "both",
+      "source_id": "ccqg-getLines",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "extras": {
+        "planner_time_source": "baidu-transit-direction",
+        "distance_source": "baidu-transit-distance"
+      },
+      "distance_km": 0.807
+    },
+    {
+      "id": "cn-changchun-seg-cn-changchun-zhongdong-dashichang-7-cn-changchun-lingdong-lu-7",
       "line_id": "cn-changchun-line-7",
-      "from_stop_id": "cn-changchun-zhongdong-great-market-7",
-      "to_stop_id": "cn-changchun-lingdong-road-7",
-      "from_station_id": "cn-changchun-zhongdong-great-market",
-      "to_station_id": "cn-changchun-lingdong-road",
+      "from_stop_id": "cn-changchun-zhongdong-dashichang-7",
+      "to_stop_id": "cn-changchun-lingdong-lu-7",
+      "from_station_id": "cn-changchun-zhongdong-dashichang",
+      "to_station_id": "cn-changchun-lingdong-lu",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 120,
@@ -2692,12 +2692,12 @@
       "distance_km": 1.143
     },
     {
-      "id": "cn-changchun-seg-cn-changchun-zhuoyue-street-5-cn-changchun-party-school-of-cpc-5",
+      "id": "cn-changchun-seg-cn-changchun-zhuoyue-dajie-5-cn-changchun-shiwei-dangxiao-5",
       "line_id": "cn-changchun-line-5",
-      "from_stop_id": "cn-changchun-zhuoyue-street-5",
-      "to_stop_id": "cn-changchun-party-school-of-cpc-5",
-      "from_station_id": "cn-changchun-zhuoyue-street",
-      "to_station_id": "cn-changchun-party-school-of-cpc",
+      "from_stop_id": "cn-changchun-zhuoyue-dajie-5",
+      "to_stop_id": "cn-changchun-shiwei-dangxiao-5",
+      "from_station_id": "cn-changchun-zhuoyue-dajie",
+      "to_station_id": "cn-changchun-shiwei-dangxiao",
       "direction": "both",
       "source_id": "ccqg-getLines",
       "travel_time_seconds": 60,

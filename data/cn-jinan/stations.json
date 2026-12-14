@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/stations.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-jinan",
-  "generated_at": "2026-10-11T11:12:43.771Z",
+  "generated_at": "2026-12-14T20:09:30.167Z",
   "source": [],
   "records": [
     {
@@ -1568,44 +1568,6 @@
       }
     },
     {
-      "id": "cn-jinan-jichangnan",
-      "name": "机场南",
-      "names": {
-        "zh": "机场南",
-        "en": "Jichangnan"
-      },
-      "location": {
-        "lon": 117.210757,
-        "lat": 36.85161,
-        "crs": "gcj02"
-      },
-      "schematic": {
-        "x": 1497,
-        "y": 518,
-        "crs": "schematic"
-      },
-      "status": "operating",
-      "source_ids": [
-        {
-          "source": "amap-subway-3701",
-          "id": "机场南"
-        },
-        {
-          "source": "amap-subway-3701",
-          "id": "BV09307153"
-        }
-      ],
-      "extras": {
-        "pinyin": "JiChang Nan",
-        "lines": [
-          "3号线"
-        ],
-        "location_source": "subway",
-        "location_provider": "amap_subway",
-        "names_source": "source"
-      }
-    },
-    {
       "id": "cn-jinan-jiluolu",
       "name": "济泺路",
       "names": {
@@ -1720,6 +1682,44 @@
       }
     },
     {
+      "id": "cn-jinan-jinan-international-airport-south",
+      "name": "机场南",
+      "names": {
+        "zh": "机场南",
+        "en": "Jinan International Airport South"
+      },
+      "location": {
+        "lon": 117.210757,
+        "lat": 36.85161,
+        "crs": "gcj02"
+      },
+      "schematic": {
+        "x": 1497,
+        "y": 518,
+        "crs": "schematic"
+      },
+      "status": "operating",
+      "source_ids": [
+        {
+          "source": "amap-subway-3701",
+          "id": "机场南"
+        },
+        {
+          "source": "amap-subway-3701",
+          "id": "BV09307153"
+        }
+      ],
+      "extras": {
+        "pinyin": "JiChang Nan",
+        "lines": [
+          "3号线"
+        ],
+        "location_source": "subway",
+        "location_provider": "amap_subway",
+        "names_source": "source"
+      }
+    },
+    {
       "id": "cn-jinan-jinan-maternity-and-child-care-hospital-east-area",
       "name": "市妇幼东院",
       "names": {
@@ -1758,11 +1758,11 @@
       }
     },
     {
-      "id": "cn-jinan-jinan-railway-station-bei",
+      "id": "cn-jinan-jinan-railway-station-north",
       "name": "济南站北",
       "names": {
         "zh": "济南站北",
-        "en": "Jinan Railway Station Bei"
+        "en": "Jinan Railway Station North"
       },
       "location": {
         "lon": 116.985296,
@@ -1789,44 +1789,6 @@
         "pinyin": "JiNan Zhan Bei",
         "lines": [
           "2号线"
-        ],
-        "location_source": "subway",
-        "location_provider": "amap_subway",
-        "names_source": "source"
-      }
-    },
-    {
-      "id": "cn-jinan-jinan-west-railway-station",
-      "name": "济南西站",
-      "names": {
-        "zh": "济南西站",
-        "en": "Jinan West Railway Station"
-      },
-      "location": {
-        "lon": 116.893758,
-        "lat": 36.669486,
-        "crs": "gcj02"
-      },
-      "schematic": {
-        "x": 209,
-        "y": 945,
-        "crs": "schematic"
-      },
-      "status": "operating",
-      "source_ids": [
-        {
-          "source": "amap-subway-3701",
-          "id": "济南西站"
-        },
-        {
-          "source": "amap-subway-3701",
-          "id": "BV10820995"
-        }
-      ],
-      "extras": {
-        "pinyin": "ji nan xi zhan",
-        "lines": [
-          "1号线"
         ],
         "location_source": "subway",
         "location_provider": "amap_subway",
@@ -1904,6 +1866,44 @@
         "pinyin": "JiNan DongZhan (JiYang Xian)",
         "lines": [
           "济阳线"
+        ],
+        "location_source": "subway",
+        "location_provider": "amap_subway",
+        "names_source": "source"
+      }
+    },
+    {
+      "id": "cn-jinan-jinanxi-railway-station",
+      "name": "济南西站",
+      "names": {
+        "zh": "济南西站",
+        "en": "Jinanxi Railway Station"
+      },
+      "location": {
+        "lon": 116.893758,
+        "lat": 36.669486,
+        "crs": "gcj02"
+      },
+      "schematic": {
+        "x": 209,
+        "y": 945,
+        "crs": "schematic"
+      },
+      "status": "operating",
+      "source_ids": [
+        {
+          "source": "amap-subway-3701",
+          "id": "济南西站"
+        },
+        {
+          "source": "amap-subway-3701",
+          "id": "BV10820995"
+        }
+      ],
+      "extras": {
+        "pinyin": "ji nan xi zhan",
+        "lines": [
+          "1号线"
         ],
         "location_source": "subway",
         "location_provider": "amap_subway",
@@ -2444,11 +2444,11 @@
       }
     },
     {
-      "id": "cn-jinan-licheng-no-2-high-school-tangye-campus-sky-shuttle",
+      "id": "cn-jinan-licheng-no-2-highschool-tangyecampus-sky-shuttle",
       "name": "历城二中唐冶校区(云巴)",
       "names": {
         "zh": "历城二中唐冶校区(云巴)",
-        "en": "Licheng No.2 High School Tangye Campus (sky Shuttle)"
+        "en": "Licheng No.2 Highschool Tangyecampus (sky Shuttle)"
       },
       "location": {
         "lon": 117.229278,
@@ -3586,11 +3586,11 @@
       }
     },
     {
-      "id": "cn-jinan-shandong-polytechnic-sky-shuttle",
+      "id": "cn-jinan-shandong-polytechnic-yunba",
       "name": "山东职业学院(云巴)",
       "names": {
         "zh": "山东职业学院(云巴)",
-        "en": "Shandong Polytechnic (sky Shuttle)"
+        "en": "Shandong Polytechnic (yunba)"
       },
       "location": {
         "lon": 117.325931,

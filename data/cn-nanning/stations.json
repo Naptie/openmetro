@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/stations.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-nanning",
-  "generated_at": "2026-10-24T10:20:50.619Z",
+  "generated_at": "2026-12-14T20:16:23.004Z",
   "source": [],
   "records": [
     {
@@ -966,11 +966,11 @@
       }
     },
     {
-      "id": "cn-nanning-dongfenglu",
+      "id": "cn-nanning-dongfeng-lu",
       "name": "东风路",
       "names": {
         "zh": "东风路",
-        "en": "Dongfenglu"
+        "en": "Dongfeng LU"
       },
       "location": {
         "lon": 108.352286,
@@ -1417,6 +1417,75 @@
       }
     },
     {
+      "id": "cn-nanning-guangxi-minzu-university",
+      "name": "民族大学",
+      "names": {
+        "zh": "民族大学",
+        "en": "Guangxi Minzu University"
+      },
+      "location": {
+        "lon": 108.233018,
+        "lat": 22.837229,
+        "crs": "gcj02"
+      },
+      "schematic": {
+        "x": 277,
+        "y": 350,
+        "crs": "schematic"
+      },
+      "status": "operating",
+      "source_ids": [
+        {
+          "source": "nngdjt-subway-page",
+          "id": "663079288528967"
+        },
+        {
+          "source": "amap-subway-4501",
+          "id": "900000058314021"
+        }
+      ],
+      "extras": {
+        "pinyin": "MinZu DaXue",
+        "official_name": "民族大学",
+        "official_station_id": "663079288528967",
+        "official_station_codes": [
+          "900000058314021"
+        ],
+        "description": "民族大学站是南宁轨道交通 1 号线西起第5个车站，东面与清川站相邻，西面与西乡塘客运站相邻。车站沿大学东路呈东西走向敷设，位于大学东路与新村大道交叉路口处，横跨新村大道。车站西北边有西乡塘卫生院、麒麟云都；西南边有广西交通运输学校，南宁外国语学校；东北边有广西民族大学，相思湖国际大酒店；东南边有广西机电职业技术学院，广西社会主义学院。车站为地下两层建筑，岛式站台，并共设3个出入口，其中A口设有一台无障碍电梯。",
+        "exits": [
+          "A口",
+          "B口",
+          "D口"
+        ],
+        "exit_landmarks": {
+          "A口": [
+            "大学西路",
+            "夏均路",
+            "新村大道",
+            "西宁路",
+            "麒麟云都",
+            "西乡塘卫生院"
+          ],
+          "B口": [
+            "大学西路",
+            "西明二路",
+            "南宁外国语学校",
+            "新村大道",
+            "西乡塘小学"
+          ],
+          "D口": [
+            "大学东路",
+            "相思湖西路",
+            "广西民族大学",
+            "新村大道",
+            "相思湖"
+          ]
+        },
+        "facilities_image": "https://www.nngdjt.com/resources/image/2026/08/25/841679784980549.jpg",
+        "location_source": "subway"
+      }
+    },
+    {
       "id": "cn-nanning-guangxi-planning-exhibition-hall",
       "name": "广西规划馆",
       "names": {
@@ -1703,75 +1772,6 @@
         },
         "transfer_note": "车站为地下三层建筑，采用“T”型换乘方式，两站的最近端通过站厅相连，乘客可上至站厅层，根据导向标识选择1号线或5号线方向，通过换乘通道前往相应站台搭乘列车，一般换乘时间约2-3分钟。",
         "facilities_image": "https://www.nngdjt.com/resources/image/2026/08/25/841690864640069.jpg",
-        "location_source": "subway"
-      }
-    },
-    {
-      "id": "cn-nanning-guangxi-university-for-nationalites",
-      "name": "民族大学",
-      "names": {
-        "zh": "民族大学",
-        "en": "Guangxi University for Nationalites"
-      },
-      "location": {
-        "lon": 108.233018,
-        "lat": 22.837229,
-        "crs": "gcj02"
-      },
-      "schematic": {
-        "x": 277,
-        "y": 350,
-        "crs": "schematic"
-      },
-      "status": "operating",
-      "source_ids": [
-        {
-          "source": "nngdjt-subway-page",
-          "id": "663079288528967"
-        },
-        {
-          "source": "amap-subway-4501",
-          "id": "900000058314021"
-        }
-      ],
-      "extras": {
-        "pinyin": "MinZu DaXue",
-        "official_name": "民族大学",
-        "official_station_id": "663079288528967",
-        "official_station_codes": [
-          "900000058314021"
-        ],
-        "description": "民族大学站是南宁轨道交通 1 号线西起第5个车站，东面与清川站相邻，西面与西乡塘客运站相邻。车站沿大学东路呈东西走向敷设，位于大学东路与新村大道交叉路口处，横跨新村大道。车站西北边有西乡塘卫生院、麒麟云都；西南边有广西交通运输学校，南宁外国语学校；东北边有广西民族大学，相思湖国际大酒店；东南边有广西机电职业技术学院，广西社会主义学院。车站为地下两层建筑，岛式站台，并共设3个出入口，其中A口设有一台无障碍电梯。",
-        "exits": [
-          "A口",
-          "B口",
-          "D口"
-        ],
-        "exit_landmarks": {
-          "A口": [
-            "大学西路",
-            "夏均路",
-            "新村大道",
-            "西宁路",
-            "麒麟云都",
-            "西乡塘卫生院"
-          ],
-          "B口": [
-            "大学西路",
-            "西明二路",
-            "南宁外国语学校",
-            "新村大道",
-            "西乡塘小学"
-          ],
-          "D口": [
-            "大学东路",
-            "相思湖西路",
-            "广西民族大学",
-            "新村大道",
-            "相思湖"
-          ]
-        },
-        "facilities_image": "https://www.nngdjt.com/resources/image/2026/08/25/841679784980549.jpg",
         "location_source": "subway"
       }
     },
@@ -2619,11 +2619,11 @@
       }
     },
     {
-      "id": "cn-nanning-keyuandadao",
+      "id": "cn-nanning-keyuan-dadao",
       "name": "科园大道",
       "names": {
         "zh": "科园大道",
-        "en": "Keyuandadao"
+        "en": "Keyuan DADAO"
       },
       "location": {
         "lon": 108.2693,
@@ -3831,7 +3831,7 @@
       "name": "市博物馆",
       "names": {
         "zh": "市博物馆",
-        "en": "Nanning Museum"
+        "en": "NANNING Museum"
       },
       "location": {
         "lon": 108.376107,
@@ -3891,7 +3891,7 @@
       "name": "三十三中",
       "names": {
         "zh": "三十三中",
-        "en": "Nanning No.33 High School"
+        "en": "Nanning NO.33 High School"
       },
       "location": {
         "lon": 108.302241,
@@ -4221,11 +4221,11 @@
       }
     },
     {
-      "id": "cn-nanning-pingliang-interchange",
+      "id": "cn-nanning-pingliang-overpass",
       "name": "平良立交",
       "names": {
         "zh": "平良立交",
-        "en": "Pingliang Interchange"
+        "en": "Pingliang Overpass"
       },
       "location": {
         "lon": 108.383758,

@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/transfers.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-wuxi",
-  "generated_at": "2026-10-23T21:35:48.669Z",
+  "generated_at": "2026-12-14T20:40:01.652Z",
   "source": [
     {
       "name": "Baidu Direction v2 transit",
       "url": "https://api.map.baidu.com/direction/v2/transit",
       "version": "2",
-      "retrieved_at": "2026-10-23T21:35:48.669Z",
+      "retrieved_at": "2026-12-14T20:40:01.652Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -23,9 +23,9 @@
       "to_line_id": "cn-wuxi-line-4",
       "from_stop_id": "cn-wuxi-civic-center-1",
       "to_stop_id": "cn-wuxi-civic-center-4",
-      "walk_time_seconds": 262,
+      "walk_time_seconds": 193,
       "source_id": "baidu-transit",
-      "walk_distance_meters": 312,
+      "walk_distance_meters": 231,
       "extras": {
         "walk_source": "baidu-transit"
       }
@@ -180,6 +180,34 @@
       "walk_time_seconds": 193,
       "source_id": "baidu-transit",
       "walk_distance_meters": 231,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-wuxi-wuxi-new-district-station-3-cn-wuxi-wuxi-new-district-station-4",
+      "station_id": "cn-wuxi-wuxi-new-district-station",
+      "from_line_id": "cn-wuxi-line-3",
+      "to_line_id": "cn-wuxi-line-4",
+      "from_stop_id": "cn-wuxi-wuxi-new-district-station-3",
+      "to_stop_id": "cn-wuxi-wuxi-new-district-station-4",
+      "walk_time_seconds": 299,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 358,
+      "extras": {
+        "walk_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "xfer-cn-wuxi-wuxi-new-district-station-4-cn-wuxi-wuxi-new-district-station-3",
+      "station_id": "cn-wuxi-wuxi-new-district-station",
+      "from_line_id": "cn-wuxi-line-4",
+      "to_line_id": "cn-wuxi-line-3",
+      "from_stop_id": "cn-wuxi-wuxi-new-district-station-4",
+      "to_stop_id": "cn-wuxi-wuxi-new-district-station-3",
+      "walk_time_seconds": 299,
+      "source_id": "baidu-transit",
+      "walk_distance_meters": 358,
       "extras": {
         "walk_source": "baidu-transit"
       }

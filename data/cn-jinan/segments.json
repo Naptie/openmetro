@@ -2,13 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-jinan",
-  "generated_at": "2026-10-11T11:16:33.416Z",
+  "generated_at": "2026-12-14T20:16:31.731Z",
   "source": [
     {
-      "name": "Baidu Direction Lite transit",
-      "url": "https://api.map.baidu.com/directionlite/v1/transit",
-      "version": "1",
-      "retrieved_at": "2026-10-11T11:16:33.416Z",
+      "name": "Baidu Direction v2 transit",
+      "url": "https://api.map.baidu.com/direction/v2/transit",
+      "version": "2",
+      "retrieved_at": "2026-12-14T20:16:31.731Z",
       "license": "custom",
       "license_url": null,
       "attribution": "Baidu Maps",
@@ -42,17 +42,13 @@
       "to_station_id": "cn-jinan-central-business-district",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.688,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 14.5,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-aoti-donglu-4-cn-jinan-olympic-sports-center-4",
@@ -186,7 +182,7 @@
       "to_station_id": "cn-jinan-chunyi-lu",
       "direction": "both",
       "source_id": "amap-subway-3701",
-      "travel_time_seconds": 180,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "distance_km": 1.115,
       "extras": {
@@ -220,17 +216,13 @@
       "to_station_id": "cn-jinan-maoling-shan",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 60,
+      "travel_time_source": "planner",
       "distance_km": 0.644,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 12.3,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 60,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-chuangxingu-1-cn-jinan-gongyanyuan-1",
@@ -338,9 +330,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 14.1,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 17.3,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 120,
@@ -355,7 +347,7 @@
       "to_station_id": "cn-jinan-kechuang-cheng",
       "direction": "both",
       "source_id": "amap-subway-3701",
-      "travel_time_seconds": 180,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "distance_km": 0.769,
       "extras": {
@@ -372,7 +364,7 @@
       "to_station_id": "cn-jinan-tangxuan-lu",
       "direction": "both",
       "source_id": "amap-subway-3701",
-      "travel_time_seconds": 240,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "distance_km": 1.964,
       "extras": {
@@ -389,13 +381,17 @@
       "to_station_id": "cn-jinan-shagou",
       "direction": "both",
       "source_id": "amap-subway-3701",
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
       "distance_km": 0.63,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 18,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-jinan-seg-cn-jinan-chunyi-lu-YB-cn-jinan-chunxuan-lu-YB",
@@ -406,13 +402,17 @@
       "to_station_id": "cn-jinan-chunxuan-lu",
       "direction": "both",
       "source_id": "amap-subway-3701",
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
       "distance_km": 0.786,
       "extras": {
         "distance_source": "haversine",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 20.4,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 60,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-jinan-seg-cn-jinan-chunyuan-lu-YB-cn-jinan-jinan-maternity-and-child-care-hospital-east-area-YB",
@@ -423,17 +423,13 @@
       "to_station_id": "cn-jinan-jinan-maternity-and-child-care-hospital-east-area",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.691,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 15.2,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-cuizhai-JY-cn-jinan-yellow-river-convention-and-exhibition-center-JY",
@@ -555,12 +551,12 @@
       }
     },
     {
-      "id": "cn-jinan-seg-cn-jinan-fangte-1-cn-jinan-jinan-west-railway-station-1",
+      "id": "cn-jinan-seg-cn-jinan-fangte-1-cn-jinan-jinanxi-railway-station-1",
       "line_id": "cn-jinan-line-1",
       "from_stop_id": "cn-jinan-fangte-1",
-      "to_stop_id": "cn-jinan-jinan-west-railway-station-1",
+      "to_stop_id": "cn-jinan-jinanxi-railway-station-1",
       "from_station_id": "cn-jinan-fangte",
-      "to_station_id": "cn-jinan-jinan-west-railway-station",
+      "to_station_id": "cn-jinan-jinanxi-railway-station",
       "direction": "both",
       "source_id": "amap-subway-3701",
       "travel_time_seconds": 120,
@@ -597,17 +593,13 @@
       "to_station_id": "cn-jinan-xujiazhuang",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.072,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 16.3,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-gold-industrial-park-4-cn-jinan-linjiazhuang-4",
@@ -783,23 +775,6 @@
       }
     },
     {
-      "id": "cn-jinan-seg-cn-jinan-jichangnan-3-cn-jinan-linkong-3",
-      "line_id": "cn-jinan-line-3",
-      "from_stop_id": "cn-jinan-jichangnan-3",
-      "to_stop_id": "cn-jinan-linkong-3",
-      "from_station_id": "cn-jinan-jichangnan",
-      "to_station_id": "cn-jinan-linkong",
-      "direction": "both",
-      "source_id": "amap-subway-3701",
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner",
-      "distance_km": 2.434,
-      "extras": {
-        "distance_source": "baidu-transit-distance",
-        "planner_time_source": "baidu-transit"
-      }
-    },
-    {
       "id": "cn-jinan-seg-cn-jinan-jiluolu-2-cn-jinan-shengchanlu-2",
       "line_id": "cn-jinan-line-2",
       "from_stop_id": "cn-jinan-jiluolu-2",
@@ -829,9 +804,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 15.5,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 19.5,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 120,
@@ -850,64 +825,60 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 16.6,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 21.2,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 60,
-      "travel_time_source": "planner"
-    },
-    {
-      "id": "cn-jinan-seg-cn-jinan-jinan-maternity-and-child-care-hospital-east-area-YB-cn-jinan-shandong-polytechnic-sky-shuttle-YB",
-      "line_id": "cn-jinan-line-yb",
-      "from_stop_id": "cn-jinan-jinan-maternity-and-child-care-hospital-east-area-YB",
-      "to_stop_id": "cn-jinan-shandong-polytechnic-sky-shuttle-YB",
-      "from_station_id": "cn-jinan-jinan-maternity-and-child-care-hospital-east-area",
-      "to_station_id": "cn-jinan-shandong-polytechnic-sky-shuttle",
-      "direction": "both",
-      "source_id": "amap-subway-3701",
-      "distance_km": 1.021,
-      "extras": {
-        "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 17.8,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
-        "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner"
-    },
-    {
-      "id": "cn-jinan-seg-cn-jinan-jinan-railway-station-bei-2-cn-jinan-jiluolu-2",
-      "line_id": "cn-jinan-line-2",
-      "from_stop_id": "cn-jinan-jinan-railway-station-bei-2",
-      "to_stop_id": "cn-jinan-jiluolu-2",
-      "from_station_id": "cn-jinan-jinan-railway-station-bei",
-      "to_station_id": "cn-jinan-jiluolu",
-      "direction": "both",
-      "source_id": "amap-subway-3701",
       "travel_time_seconds": 120,
+      "travel_time_source": "planner"
+    },
+    {
+      "id": "cn-jinan-seg-cn-jinan-jinan-international-airport-south-3-cn-jinan-linkong-3",
+      "line_id": "cn-jinan-line-3",
+      "from_stop_id": "cn-jinan-jinan-international-airport-south-3",
+      "to_stop_id": "cn-jinan-linkong-3",
+      "from_station_id": "cn-jinan-jinan-international-airport-south",
+      "to_station_id": "cn-jinan-linkong",
+      "direction": "both",
+      "source_id": "amap-subway-3701",
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
-      "distance_km": 1.298,
+      "distance_km": 2.434,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
       }
     },
     {
-      "id": "cn-jinan-seg-cn-jinan-jinan-west-railway-station-1-cn-jinan-dayang-1",
-      "line_id": "cn-jinan-line-1",
-      "from_stop_id": "cn-jinan-jinan-west-railway-station-1",
-      "to_stop_id": "cn-jinan-dayang-1",
-      "from_station_id": "cn-jinan-jinan-west-railway-station",
-      "to_station_id": "cn-jinan-dayang",
+      "id": "cn-jinan-seg-cn-jinan-jinan-maternity-and-child-care-hospital-east-area-YB-cn-jinan-shandong-polytechnic-yunba-YB",
+      "line_id": "cn-jinan-line-yb",
+      "from_stop_id": "cn-jinan-jinan-maternity-and-child-care-hospital-east-area-YB",
+      "to_stop_id": "cn-jinan-shandong-polytechnic-yunba-YB",
+      "from_station_id": "cn-jinan-jinan-maternity-and-child-care-hospital-east-area",
+      "to_station_id": "cn-jinan-shandong-polytechnic-yunba",
       "direction": "both",
       "source_id": "amap-subway-3701",
       "travel_time_seconds": 180,
       "travel_time_source": "planner",
-      "distance_km": 2.046,
+      "distance_km": 1.021,
+      "extras": {
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
+      }
+    },
+    {
+      "id": "cn-jinan-seg-cn-jinan-jinan-railway-station-north-2-cn-jinan-jiluolu-2",
+      "line_id": "cn-jinan-line-2",
+      "from_stop_id": "cn-jinan-jinan-railway-station-north-2",
+      "to_stop_id": "cn-jinan-jiluolu-2",
+      "from_station_id": "cn-jinan-jinan-railway-station-north",
+      "to_station_id": "cn-jinan-jiluolu",
+      "direction": "both",
+      "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 1.298,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -939,17 +910,13 @@
       "to_station_id": "cn-jinan-xiangquan-jie",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
       "distance_km": 2.357,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 18.6,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-jinandong-railway-station-jiyang-line-JY-cn-jinan-cuizhai-JY",
@@ -971,6 +938,23 @@
       },
       "travel_time_seconds": 1140,
       "travel_time_source": "planner"
+    },
+    {
+      "id": "cn-jinan-seg-cn-jinan-jinanxi-railway-station-1-cn-jinan-dayang-1",
+      "line_id": "cn-jinan-line-1",
+      "from_stop_id": "cn-jinan-jinanxi-railway-station-1",
+      "to_stop_id": "cn-jinan-dayang-1",
+      "from_station_id": "cn-jinan-jinanxi-railway-station",
+      "to_station_id": "cn-jinan-dayang",
+      "direction": "both",
+      "source_id": "amap-subway-3701",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
+      "distance_km": 2.046,
+      "extras": {
+        "distance_source": "baidu-transit-distance",
+        "planner_time_source": "baidu-transit"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-jinanxi-railway-station-west-square-4-cn-jinan-chunfeng-yuedong-gongyuan-4",
@@ -1019,17 +1003,13 @@
       "to_station_id": "cn-jinan-qilusoft-park",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.096,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 16.3,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-kechuang-cheng-YB-cn-jinan-chunbo-lu-sky-shuttle-YB",
@@ -1057,7 +1037,7 @@
       "to_station_id": "cn-jinan-chunxiu-lu",
       "direction": "both",
       "source_id": "amap-subway-3701",
-      "travel_time_seconds": 120,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "distance_km": 0.884,
       "extras": {
@@ -1078,12 +1058,12 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 17.7,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 22.9,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 180,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner"
     },
     {
@@ -1184,9 +1164,9 @@
       "extras": {
         "distance_source": "baidu-transit-distance",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 16.1,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
+        "speed_kmh": 16,
+        "a_s_per_km": 84.2,
+        "b_s": 155.9,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 120,
@@ -1205,9 +1185,9 @@
       "extras": {
         "distance_source": "baidu-transit-distance",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 17.6,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
+        "speed_kmh": 19.1,
+        "a_s_per_km": 84.2,
+        "b_s": 155.9,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 120,
@@ -1231,11 +1211,11 @@
       }
     },
     {
-      "id": "cn-jinan-seg-cn-jinan-licheng-no-2-high-school-tangye-campus-sky-shuttle-YB-cn-jinan-pengjiazhuang-sky-shuttle-YB",
+      "id": "cn-jinan-seg-cn-jinan-licheng-no-2-highschool-tangyecampus-sky-shuttle-YB-cn-jinan-pengjiazhuang-sky-shuttle-YB",
       "line_id": "cn-jinan-line-yb",
-      "from_stop_id": "cn-jinan-licheng-no-2-high-school-tangye-campus-sky-shuttle-YB",
+      "from_stop_id": "cn-jinan-licheng-no-2-highschool-tangyecampus-sky-shuttle-YB",
       "to_stop_id": "cn-jinan-pengjiazhuang-sky-shuttle-YB",
-      "from_station_id": "cn-jinan-licheng-no-2-high-school-tangye-campus-sky-shuttle",
+      "from_station_id": "cn-jinan-licheng-no-2-highschool-tangyecampus-sky-shuttle",
       "to_station_id": "cn-jinan-pengjiazhuang-sky-shuttle",
       "direction": "both",
       "source_id": "amap-subway-3701",
@@ -1256,7 +1236,7 @@
       "to_station_id": "cn-jinan-tangye-sky-shuttle",
       "direction": "both",
       "source_id": "amap-subway-3701",
-      "travel_time_seconds": 60,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner",
       "distance_km": 0.416,
       "extras": {
@@ -1358,17 +1338,13 @@
       "to_station_id": "cn-jinan-qilihelu-south",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
       "distance_km": 1.46,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 16.9,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-mengjiazhuang-3-cn-jinan-longdong-3",
@@ -1489,9 +1465,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 14.5,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 18,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 120,
@@ -1540,17 +1516,13 @@
       "to_station_id": "cn-jinan-shanda-nanlu-east",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.555,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 12.3,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-qilipu-2-cn-jinan-zhudian-2",
@@ -1578,17 +1550,13 @@
       "to_station_id": "cn-jinan-tianluo-lu",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
       "distance_km": 1.383,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 16.9,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-qingyuan-dajie-8-cn-jinan-xiuyuan-he-8",
@@ -1599,13 +1567,17 @@
       "to_station_id": "cn-jinan-xiuyuan-he",
       "direction": "both",
       "source_id": "amap-subway-3701",
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner",
       "distance_km": 1.257,
       "extras": {
         "distance_source": "baidu-transit-distance",
+        "time_estimate": "distance_time_affine",
+        "speed_kmh": 16.9,
+        "a_s_per_km": 122.9,
+        "b_s": 108.8,
         "planner_time_source": "baidu-transit"
-      }
+      },
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner"
     },
     {
       "id": "cn-jinan-seg-cn-jinan-quancheng-park-4-cn-jinan-shandong-sports-center-4",
@@ -1635,7 +1607,7 @@
       "source_id": "amap-subway-3701",
       "travel_time_seconds": 120,
       "travel_time_source": "planner",
-      "distance_km": 1.182,
+      "distance_km": 9.305,
       "extras": {
         "distance_source": "baidu-transit-distance",
         "planner_time_source": "baidu-transit"
@@ -1667,17 +1639,13 @@
       "to_station_id": "cn-jinan-shandong-university",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.583,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 17.9,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-shandalu-south-4-cn-jinan-shanshi-donglu-4",
@@ -1748,25 +1716,21 @@
       }
     },
     {
-      "id": "cn-jinan-seg-cn-jinan-shandong-polytechnic-sky-shuttle-YB-cn-jinan-zhuangke-YB",
+      "id": "cn-jinan-seg-cn-jinan-shandong-polytechnic-yunba-YB-cn-jinan-zhuangke-YB",
       "line_id": "cn-jinan-line-yb",
-      "from_stop_id": "cn-jinan-shandong-polytechnic-sky-shuttle-YB",
+      "from_stop_id": "cn-jinan-shandong-polytechnic-yunba-YB",
       "to_stop_id": "cn-jinan-zhuangke-YB",
-      "from_station_id": "cn-jinan-shandong-polytechnic-sky-shuttle",
+      "from_station_id": "cn-jinan-shandong-polytechnic-yunba",
       "to_station_id": "cn-jinan-zhuangke",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
       "distance_km": 1.068,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 18.1,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-shandong-sports-center-4-cn-jinan-bayi-lijiaoqiao-4",
@@ -1847,9 +1811,9 @@
       "source_id": "amap-subway-3701",
       "travel_time_seconds": 120,
       "travel_time_source": "planner",
-      "distance_km": 1.051,
+      "distance_km": 1.027,
       "extras": {
-        "distance_source": "baidu-transit-distance",
+        "distance_source": "haversine",
         "planner_time_source": "baidu-transit"
       }
     },
@@ -1862,17 +1826,13 @@
       "to_station_id": "cn-jinan-xingcun-lijiaoqiao-east",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.898,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 21.4,
-        "a_s_per_km": 106.5,
-        "b_s": 116.5,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-shanshi-donglu-4-cn-jinan-qianfo-mountain-4",
@@ -1934,17 +1894,13 @@
       "to_station_id": "cn-jinan-kaituo-lu",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.248,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 16.1,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-shijidadao-chunxuanlu-YB-cn-jinan-chunhui-lu-YB",
@@ -1959,12 +1915,12 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 20.5,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 27.8,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 120,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner"
     },
     {
@@ -2027,20 +1983,16 @@
       "to_station_id": "cn-jinan-licheng-wenbo-center",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 60,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-jinan-cn-jinan-tangxuan-lu-YB-inner",
+        "cn-jinan-cn-jinan-licheng-wenbo-center-YB-inner"
+      ],
       "distance_km": 0.399,
       "extras": {
-        "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 11.3,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6
-      },
-      "travel_time_seconds": 127,
-      "travel_time_source": "estimated",
-      "travel_time_derived_from": [
-        "distance_haversine",
-        "affine_time_model"
-      ]
+        "distance_source": "haversine"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-tangye-4-cn-jinan-tangye-gongyuan-4",
@@ -2072,12 +2024,12 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 20.1,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 27,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 180,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner"
     },
     {
@@ -2140,17 +2092,13 @@
       "to_station_id": "cn-jinan-ancheng-jie",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 0.763,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 14.6,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-wangfuzhuang-1-cn-jinan-yufuhe-1",
@@ -2212,17 +2160,13 @@
       "to_station_id": "cn-jinan-fenghuang-beilu",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.581,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 17.8,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-wenlvcheng-4-cn-jinan-gold-industrial-park-4",
@@ -2254,9 +2198,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 14.7,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 18.3,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 120,
@@ -2275,9 +2219,9 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 19.3,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 25.6,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 180,
@@ -2309,17 +2253,13 @@
       "to_station_id": "cn-jinan-wangsheren-lijiaoqiao",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
       "distance_km": 1.52,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 17.7,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 180,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-xijuye-he-YB-cn-jinan-dazheng-lu-YB",
@@ -2334,12 +2274,12 @@
       "extras": {
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 19.2,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
+        "speed_kmh": 25.4,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4,
         "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 180,
+      "travel_time_seconds": 120,
       "travel_time_source": "planner"
     },
     {
@@ -2419,17 +2359,13 @@
       "to_station_id": "cn-jinan-shiji-dadao",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.028,
       "extras": {
         "distance_source": "baidu-transit-distance",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 15.9,
-        "a_s_per_km": 151.8,
-        "b_s": 77.8,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 120,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-xuma-YB-cn-jinan-chunyuan-lu-YB",
@@ -2440,17 +2376,13 @@
       "to_station_id": "cn-jinan-chunyuan-lu",
       "direction": "both",
       "source_id": "amap-subway-3701",
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
       "distance_km": 1.041,
       "extras": {
         "distance_source": "haversine",
-        "time_estimate": "distance_time_affine",
-        "speed_kmh": 17.9,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6,
         "planner_time_source": "baidu-transit"
-      },
-      "travel_time_seconds": 60,
-      "travel_time_source": "planner"
+      }
     },
     {
       "id": "cn-jinan-seg-cn-jinan-xuma-YB-cn-jinan-dazheng-lu-YB",
@@ -2465,12 +2397,12 @@
         "role": "loop_closure",
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 12.3,
-        "a_s_per_km": 128.1,
-        "b_s": 75.6
+        "speed_kmh": 14.7,
+        "a_s_per_km": 83.7,
+        "b_s": 73.4
       },
       "distance_km": 0.458,
-      "travel_time_seconds": 134,
+      "travel_time_seconds": 112,
       "travel_time_source": "estimated",
       "travel_time_derived_from": [
         "distance_haversine",
@@ -2512,12 +2444,12 @@
       }
     },
     {
-      "id": "cn-jinan-seg-cn-jinan-yikanglu-2-cn-jinan-jinan-railway-station-bei-2",
+      "id": "cn-jinan-seg-cn-jinan-yikanglu-2-cn-jinan-jinan-railway-station-north-2",
       "line_id": "cn-jinan-line-2",
       "from_stop_id": "cn-jinan-yikanglu-2",
-      "to_stop_id": "cn-jinan-jinan-railway-station-bei-2",
+      "to_stop_id": "cn-jinan-jinan-railway-station-north-2",
       "from_station_id": "cn-jinan-yikanglu",
-      "to_station_id": "cn-jinan-jinan-railway-station-bei",
+      "to_station_id": "cn-jinan-jinan-railway-station-north",
       "direction": "both",
       "source_id": "amap-subway-3701",
       "travel_time_seconds": 120,
@@ -2614,12 +2546,12 @@
       }
     },
     {
-      "id": "cn-jinan-seg-cn-jinan-zhenguan-jie-YB-cn-jinan-licheng-no-2-high-school-tangye-campus-sky-shuttle-YB",
+      "id": "cn-jinan-seg-cn-jinan-zhenguan-jie-YB-cn-jinan-licheng-no-2-highschool-tangyecampus-sky-shuttle-YB",
       "line_id": "cn-jinan-line-yb",
       "from_stop_id": "cn-jinan-zhenguan-jie-YB",
-      "to_stop_id": "cn-jinan-licheng-no-2-high-school-tangye-campus-sky-shuttle-YB",
+      "to_stop_id": "cn-jinan-licheng-no-2-highschool-tangyecampus-sky-shuttle-YB",
       "from_station_id": "cn-jinan-zhenguan-jie",
-      "to_station_id": "cn-jinan-licheng-no-2-high-school-tangye-campus-sky-shuttle",
+      "to_station_id": "cn-jinan-licheng-no-2-highschool-tangyecampus-sky-shuttle",
       "direction": "both",
       "source_id": "amap-subway-3701",
       "travel_time_seconds": 120,
@@ -2639,7 +2571,7 @@
       "to_station_id": "cn-jinan-chunjing-lu",
       "direction": "both",
       "source_id": "amap-subway-3701",
-      "travel_time_seconds": 120,
+      "travel_time_seconds": 180,
       "travel_time_source": "planner",
       "distance_km": 0.858,
       "extras": {

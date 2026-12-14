@@ -2,8 +2,19 @@
   "$schema": "https://raw.githubusercontent.com/Naptie/openmetro/main/schemas/v1/segments.schema.json",
   "schema_version": "1.0",
   "network_id": "cn-suzhou",
-  "generated_at": "2026-09-28T04:11:22.603Z",
-  "source": [],
+  "generated_at": "2026-12-14T20:36:12.937Z",
+  "source": [
+    {
+      "name": "Baidu Direction v2 transit",
+      "url": "https://api.map.baidu.com/direction/v2/transit",
+      "version": "2",
+      "retrieved_at": "2026-12-14T20:36:12.937Z",
+      "license": "custom",
+      "license_url": null,
+      "attribution": "Baidu Maps",
+      "notes": "Third-party route planner used only to gap-fill weak/missing segment times, distances and transfer walks. Official operator values are never overwritten."
+    }
+  ],
   "records": [
     {
       "id": "cn-suzhou-seg-cn-suzhou-baidang-north-7-cn-suzhou-banjing-7",
@@ -16,7 +27,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 305,
+      "travel_time_seconds": 296,
       "travel_time_source": "source",
       "distance_km": 3.37,
       "source_id": "sz-mtr-station-detail"
@@ -32,7 +43,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 132,
+      "travel_time_seconds": 131,
       "travel_time_source": "source",
       "distance_km": 1.438,
       "source_id": "sz-mtr-station-detail"
@@ -80,7 +91,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 110,
+      "travel_time_seconds": 108,
       "travel_time_source": "source",
       "distance_km": 0.997,
       "source_id": "sz-mtr-station-detail"
@@ -94,12 +105,13 @@
       "to_station_id": "cn-suzhou-hubeilu",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 109,
-      "travel_time_source": "source",
-      "distance_km": 0.987,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 60,
+      "travel_time_source": "planner",
+      "distance_km": 0.952,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-banjing-7-cn-suzhou-yangjing-7",
@@ -110,12 +122,13 @@
       "to_station_id": "cn-suzhou-yangjing",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 112,
-      "travel_time_source": "source",
-      "distance_km": 0.772,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 0.784,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-baodailu-3-cn-suzhou-yingchunlu-3",
@@ -224,7 +237,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 230,
+      "travel_time_seconds": 212,
       "travel_time_source": "source",
       "distance_km": 1.307,
       "source_id": "sz-mtr-station-detail"
@@ -320,7 +333,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 143,
+      "travel_time_seconds": 145,
       "travel_time_source": "source",
       "distance_km": 1.553,
       "source_id": "sz-mtr-station-detail"
@@ -352,7 +365,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 118,
+      "travel_time_seconds": 116,
       "travel_time_source": "source",
       "distance_km": 0.983,
       "source_id": "sz-mtr-station-detail"
@@ -368,7 +381,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 107,
+      "travel_time_seconds": 105,
       "travel_time_source": "source",
       "distance_km": 0.696,
       "source_id": "sz-mtr-station-detail"
@@ -400,7 +413,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 111,
+      "travel_time_seconds": 112,
       "travel_time_source": "source",
       "distance_km": 1.069,
       "source_id": "sz-mtr-station-detail"
@@ -480,7 +493,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 230,
+      "travel_time_seconds": 236,
       "travel_time_source": "source",
       "distance_km": 2.986,
       "source_id": "sz-mtr-station-detail"
@@ -606,12 +619,13 @@
       "to_station_id": "cn-suzhou-hongzhuang",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 156,
-      "travel_time_source": "source",
-      "distance_km": 1.32,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 180,
+      "travel_time_source": "planner",
+      "distance_km": 1.083,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-fengting-dadao-3-cn-suzhou-gexiangjie-3",
@@ -640,7 +654,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 225,
+      "travel_time_seconds": 217,
       "travel_time_source": "source",
       "distance_km": 2.425,
       "source_id": "sz-mtr-station-detail"
@@ -880,7 +894,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 113,
+      "travel_time_seconds": 112,
       "travel_time_source": "source",
       "distance_km": 0.998,
       "source_id": "sz-mtr-station-detail"
@@ -894,12 +908,13 @@
       "to_station_id": "cn-suzhou-huangtiandang",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 97,
-      "travel_time_source": "source",
-      "distance_km": 0.708,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 0.636,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-hengshan-3-cn-suzhou-hengtang-3",
@@ -944,7 +959,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 149,
+      "travel_time_seconds": 148,
       "travel_time_source": "source",
       "distance_km": 1.396,
       "source_id": "sz-mtr-station-detail"
@@ -976,7 +991,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 159,
+      "travel_time_seconds": 170,
       "travel_time_source": "source",
       "distance_km": 1.257,
       "source_id": "sz-mtr-station-detail"
@@ -1024,7 +1039,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 220,
+      "travel_time_seconds": 219,
       "travel_time_source": "source",
       "distance_km": 2.976,
       "source_id": "sz-mtr-station-detail"
@@ -1056,7 +1071,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 128,
+      "travel_time_seconds": 127,
       "travel_time_source": "source",
       "distance_km": 1.262,
       "source_id": "sz-mtr-station-detail"
@@ -1072,7 +1087,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 127,
+      "travel_time_seconds": 117,
       "travel_time_source": "source",
       "distance_km": 0.935,
       "source_id": "sz-mtr-station-detail"
@@ -1120,7 +1135,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 127,
+      "travel_time_seconds": 119,
       "travel_time_source": "source",
       "distance_km": 0.915,
       "source_id": "sz-mtr-station-detail"
@@ -1184,7 +1199,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 145,
+      "travel_time_seconds": 144,
       "travel_time_source": "source",
       "distance_km": 1.48,
       "source_id": "sz-mtr-station-detail"
@@ -1216,7 +1231,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 116,
+      "travel_time_seconds": 117,
       "travel_time_source": "source",
       "distance_km": 1.132,
       "source_id": "sz-mtr-station-detail"
@@ -1248,7 +1263,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 126,
+      "travel_time_seconds": 125,
       "travel_time_source": "source",
       "distance_km": 1.379,
       "source_id": "sz-mtr-station-detail"
@@ -1296,7 +1311,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 126,
+      "travel_time_seconds": 116,
       "travel_time_source": "source",
       "distance_km": 0.861,
       "source_id": "sz-mtr-station-detail"
@@ -1360,7 +1375,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 117,
+      "travel_time_seconds": 116,
       "travel_time_source": "source",
       "distance_km": 0.889,
       "source_id": "sz-mtr-station-detail"
@@ -1376,7 +1391,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 104,
+      "travel_time_seconds": 103,
       "travel_time_source": "source",
       "distance_km": 0.86,
       "source_id": "sz-mtr-station-detail"
@@ -1440,7 +1455,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 161,
+      "travel_time_seconds": 156,
       "travel_time_source": "source",
       "distance_km": 1.081,
       "source_id": "sz-mtr-station-detail"
@@ -1456,7 +1471,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 109,
+      "travel_time_seconds": 88,
       "travel_time_source": "source",
       "distance_km": 1.028,
       "source_id": "sz-mtr-station-detail"
@@ -1550,12 +1565,13 @@
       "to_station_id": "cn-suzhou-gongqing",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
       "travel_time_seconds": 120,
-      "travel_time_source": "source",
-      "distance_km": 1.304,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_source": "planner",
+      "distance_km": 1.316,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-laodonglu-2-cn-suzhou-xujianglu-2",
@@ -1584,7 +1600,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 134,
+      "travel_time_seconds": 132,
       "travel_time_source": "source",
       "distance_km": 1.486,
       "source_id": "sz-mtr-station-detail"
@@ -1598,12 +1614,13 @@
       "to_station_id": "cn-suzhou-lindunlu",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 111,
-      "travel_time_source": "source",
-      "distance_km": 0.81,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 0.862,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-leqiao-4-cn-suzhou-sanyuanfang-4",
@@ -1808,7 +1825,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 110,
+      "travel_time_seconds": 107,
       "travel_time_source": "source",
       "distance_km": 0.801,
       "source_id": "sz-mtr-station-detail"
@@ -1888,7 +1905,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 130,
+      "travel_time_seconds": 132,
       "travel_time_source": "source",
       "distance_km": 1.119,
       "source_id": "sz-mtr-station-detail"
@@ -1952,7 +1969,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 125,
+      "travel_time_seconds": 126,
       "travel_time_source": "source",
       "distance_km": 1.176,
       "source_id": "sz-mtr-station-detail"
@@ -2019,11 +2036,11 @@
         "map_corridor": "7延线",
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 34,
-        "a_s_per_km": 66.8,
-        "b_s": 60.5
+        "speed_kmh": 34.2,
+        "a_s_per_km": 63.9,
+        "b_s": 64.3
       },
-      "travel_time_seconds": 164,
+      "travel_time_seconds": 163,
       "travel_time_source": "estimated",
       "distance_km": 1.55,
       "travel_time_derived_from": [
@@ -2040,12 +2057,13 @@
       "to_station_id": "cn-suzhou-jinfenglu",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 131,
-      "travel_time_source": "source",
-      "distance_km": 1.143,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 1.101,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-nanmen-4-cn-suzhou-renminqiaosouth-4",
@@ -2074,7 +2092,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 118,
+      "travel_time_seconds": 116,
       "travel_time_source": "source",
       "distance_km": 1.126,
       "source_id": "sz-mtr-station-detail"
@@ -2090,7 +2108,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 123,
+      "travel_time_seconds": 122,
       "travel_time_source": "source",
       "distance_km": 1.066,
       "source_id": "sz-mtr-station-detail"
@@ -2154,7 +2172,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 148,
+      "travel_time_seconds": 147,
       "travel_time_source": "source",
       "distance_km": 1.677,
       "source_id": "sz-mtr-station-detail"
@@ -2170,7 +2188,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 147,
+      "travel_time_seconds": 142,
       "travel_time_source": "source",
       "distance_km": 1.493,
       "source_id": "sz-mtr-station-detail"
@@ -2250,7 +2268,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 160,
+      "travel_time_seconds": 161,
       "travel_time_source": "source",
       "distance_km": 1.727,
       "source_id": "sz-mtr-station-detail"
@@ -2362,7 +2380,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 155,
+      "travel_time_seconds": 156,
       "travel_time_source": "source",
       "distance_km": 1.761,
       "source_id": "sz-mtr-station-detail"
@@ -2378,7 +2396,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 112,
+      "travel_time_seconds": 113,
       "travel_time_source": "source",
       "distance_km": 0.824,
       "source_id": "sz-mtr-station-detail"
@@ -2394,7 +2412,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 135,
+      "travel_time_seconds": 136,
       "travel_time_source": "source",
       "distance_km": 1.171,
       "source_id": "sz-mtr-station-detail"
@@ -2442,7 +2460,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 108,
+      "travel_time_seconds": 107,
       "travel_time_source": "source",
       "distance_km": 0.78,
       "source_id": "sz-mtr-station-detail"
@@ -2477,11 +2495,11 @@
         "map_corridor": "6延线",
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 28.7,
-        "a_s_per_km": 52.8,
-        "b_s": 68.6
+        "speed_kmh": 29,
+        "a_s_per_km": 53.2,
+        "b_s": 66.6
       },
-      "travel_time_seconds": 118,
+      "travel_time_seconds": 117,
       "travel_time_source": "estimated",
       "distance_km": 0.941,
       "travel_time_derived_from": [
@@ -2708,7 +2726,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 100,
+      "travel_time_seconds": 102,
       "travel_time_source": "source",
       "distance_km": 0.883,
       "source_id": "sz-mtr-station-detail"
@@ -2756,7 +2774,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 134,
+      "travel_time_seconds": 129,
       "travel_time_source": "source",
       "distance_km": 1.168,
       "source_id": "sz-mtr-station-detail"
@@ -2772,7 +2790,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 119,
+      "travel_time_seconds": 120,
       "travel_time_source": "source",
       "distance_km": 0.917,
       "source_id": "sz-mtr-station-detail"
@@ -2820,7 +2838,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 99,
+      "travel_time_seconds": 98,
       "travel_time_source": "source",
       "distance_km": 0.922,
       "source_id": "sz-mtr-station-detail"
@@ -2884,7 +2902,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 107,
+      "travel_time_seconds": 105,
       "travel_time_source": "source",
       "distance_km": 0.845,
       "source_id": "sz-mtr-station-detail"
@@ -2932,7 +2950,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 179,
+      "travel_time_seconds": 178,
       "travel_time_source": "source",
       "distance_km": 2.133,
       "source_id": "sz-mtr-station-detail"
@@ -2946,12 +2964,15 @@
       "to_station_id": "cn-suzhou-yuyao",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine"
       },
-      "travel_time_seconds": 101,
-      "travel_time_source": "source",
-      "distance_km": 0.676,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 60,
+      "travel_time_source": "last_train",
+      "travel_time_derived_from": [
+        "cn-suzhou-cn-suzhou-sunwu-jinianyuan-8-to-0867-down",
+        "cn-suzhou-cn-suzhou-yuyao-8-to-0867-down"
+      ],
+      "distance_km": 0.636
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-suoshanqiao-west-3-cn-suzhou-hengshan-3",
@@ -2980,7 +3001,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 152,
+      "travel_time_seconds": 149,
       "travel_time_source": "source",
       "distance_km": 1.901,
       "source_id": "sz-mtr-station-detail"
@@ -3028,7 +3049,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 118,
+      "travel_time_seconds": 116,
       "travel_time_source": "source",
       "distance_km": 1.074,
       "source_id": "sz-mtr-station-detail"
@@ -3044,7 +3065,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 148,
+      "travel_time_seconds": 147,
       "travel_time_source": "source",
       "distance_km": 1.55,
       "source_id": "sz-mtr-station-detail"
@@ -3172,7 +3193,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 169,
+      "travel_time_seconds": 180,
       "travel_time_source": "source",
       "distance_km": 1.578,
       "source_id": "sz-mtr-station-detail"
@@ -3284,7 +3305,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 134,
+      "travel_time_seconds": 132,
       "travel_time_source": "source",
       "distance_km": 1.321,
       "source_id": "sz-mtr-station-detail"
@@ -3298,12 +3319,13 @@
       "to_station_id": "cn-suzhou-guangji-nanlu",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 128,
-      "travel_time_source": "source",
-      "distance_km": 0.915,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 0.953,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-tongyuanlu-south-3-cn-suzhou-shupulunorth-3",
@@ -3332,7 +3354,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 151,
+      "travel_time_seconds": 156,
       "travel_time_source": "source",
       "distance_km": 1.474,
       "source_id": "sz-mtr-station-detail"
@@ -3524,7 +3546,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 160,
+      "travel_time_seconds": 159,
       "travel_time_source": "source",
       "distance_km": 2.085,
       "source_id": "sz-mtr-station-detail"
@@ -3538,12 +3560,13 @@
       "to_station_id": "cn-suzhou-baidang-north",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 106,
-      "travel_time_source": "source",
-      "distance_km": 0.923,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 60,
+      "travel_time_source": "planner",
+      "distance_km": 0.898,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-xietang-5-cn-suzhou-suzhou-olympic-sports-centre-5",
@@ -3572,7 +3595,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 140,
+      "travel_time_seconds": 139,
       "travel_time_source": "source",
       "distance_km": 1.537,
       "source_id": "sz-mtr-station-detail"
@@ -3588,7 +3611,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 136,
+      "travel_time_seconds": 135,
       "travel_time_source": "source",
       "distance_km": 1.354,
       "source_id": "sz-mtr-station-detail"
@@ -3636,7 +3659,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 152,
+      "travel_time_seconds": 150,
       "travel_time_source": "source",
       "distance_km": 1.779,
       "source_id": "sz-mtr-station-detail"
@@ -3700,7 +3723,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 128,
+      "travel_time_seconds": 132,
       "travel_time_source": "source",
       "distance_km": 1.129,
       "source_id": "sz-mtr-station-detail"
@@ -3764,7 +3787,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 127,
+      "travel_time_seconds": 129,
       "travel_time_source": "source",
       "distance_km": 1.208,
       "source_id": "sz-mtr-station-detail"
@@ -3831,11 +3854,11 @@
         "map_corridor": "7延线",
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 29.4,
-        "a_s_per_km": 66.8,
-        "b_s": 60.5
+        "speed_kmh": 29.2,
+        "a_s_per_km": 63.9,
+        "b_s": 64.3
       },
-      "travel_time_seconds": 132,
+      "travel_time_seconds": 133,
       "travel_time_source": "estimated",
       "distance_km": 1.077,
       "travel_time_derived_from": [
@@ -3980,12 +4003,13 @@
       "to_station_id": "cn-suzhou-jicuiqiao",
       "direction": "both",
       "extras": {
-        "station_detail": true
+        "distance_source": "haversine",
+        "planner_time_source": "baidu-transit"
       },
-      "travel_time_seconds": 152,
-      "travel_time_source": "source",
-      "distance_km": 1.503,
-      "source_id": "sz-mtr-station-detail"
+      "travel_time_seconds": 120,
+      "travel_time_source": "planner",
+      "distance_km": 1.504,
+      "source_id": "baidu-transit"
     },
     {
       "id": "cn-suzhou-seg-cn-suzhou-yangyu-xiang-1-cn-suzhou-leqiao-1",
@@ -4014,7 +4038,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 148,
+      "travel_time_seconds": 149,
       "travel_time_source": "source",
       "distance_km": 1.227,
       "source_id": "sz-mtr-station-detail"
@@ -4110,7 +4134,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 141,
+      "travel_time_seconds": 136,
       "travel_time_source": "source",
       "distance_km": 0.96,
       "source_id": "sz-mtr-station-detail"
@@ -4190,7 +4214,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 143,
+      "travel_time_seconds": 145,
       "travel_time_source": "source",
       "distance_km": 1.249,
       "source_id": "sz-mtr-station-detail"
@@ -4222,7 +4246,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 113,
+      "travel_time_seconds": 112,
       "travel_time_source": "source",
       "distance_km": 1.126,
       "source_id": "sz-mtr-station-detail"
@@ -4286,7 +4310,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 137,
+      "travel_time_seconds": 136,
       "travel_time_source": "source",
       "distance_km": 1.083,
       "source_id": "sz-mtr-station-detail"
@@ -4318,7 +4342,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 105,
+      "travel_time_seconds": 107,
       "travel_time_source": "source",
       "distance_km": 0.98,
       "source_id": "sz-mtr-station-detail"
@@ -4337,11 +4361,11 @@
         "map_corridor": "7延线",
         "distance_source": "haversine",
         "time_estimate": "distance_time_affine",
-        "speed_kmh": 38.4,
-        "a_s_per_km": 66.8,
-        "b_s": 60.5
+        "speed_kmh": 38.7,
+        "a_s_per_km": 63.9,
+        "b_s": 64.3
       },
-      "travel_time_seconds": 209,
+      "travel_time_seconds": 207,
       "travel_time_source": "estimated",
       "distance_km": 2.228,
       "travel_time_derived_from": [
@@ -4360,7 +4384,7 @@
       "extras": {
         "station_detail": true
       },
-      "travel_time_seconds": 104,
+      "travel_time_seconds": 102,
       "travel_time_source": "source",
       "distance_km": 0.923,
       "source_id": "sz-mtr-station-detail"
